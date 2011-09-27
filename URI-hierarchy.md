@@ -12,24 +12,51 @@ The internal encoding is UTF-8 with spaces changed to underscores. We don't URI-
 
 `/`: the root object, possibly the starting point for spreading confidence and for garbage collection
 
-- `/assertions`: Assertions
-    - Assertions are specified by several concepts (the first of which acts as a relation), separated by `/_` before each concept URI.
-    - Examples:
-        - `/assertion/_/relation/IsA/_/concept/en/dog/_/concept/en/animal`
-        - `/assertion/_/relation/UsedFor/_/concept/zh_TW/枕頭/_/concept/zh_TW/睡覺`
-        - `/assertion/_/concept/en/eat/_/concept/en/cow/_/concept/en/grass`
+### `/assertions`: Assertions
+- Assertions are specified by several concepts (the first of which acts as a relation), separated by `/_` before each concept URI.
+- Examples:
+    - `/assertion/_/relation/IsA/_/concept/en/dog/_/concept/en/animal`
+    - `/assertion/_/relation/UsedFor/_/concept/zh_TW/枕頭/_/concept/zh_TW/睡覺`
+    - `/assertion/_/concept/en/eat/_/concept/en/cow/_/concept/en/grass`
 
-- `/concept`: Concepts, specified by a *language* and a *name*
-    - `/concept/en`: English concepts
-        - `/concept/en/coffee` (for example): the concept "coffee" in English
-        - `/concept/en/for`: the preposition "for", probably being used as a relation
-    - `/concept/zh_TW`: Traditional Chinese concepts as used in Taiwan
+### `/concept`: Concepts
+Specified by a *language* and a *name*.
 
-- `/frame`: text patterns, specified by a *name* only
-    - `/frame/{1}_is_used_for_{2}` (for example)
+- `/concept/en`: English concepts
+    - `/concept/en/coffee` (for example): the concept "coffee" in English
+    - `/concept/en/for`: the preposition "for", probably being used as a relation
+- `/concept/zh_TW`: Traditional Chinese concepts as used in Taiwan
 
-- `/relation`: language-independent relations, specified by a *name* only
-    - `/relation/UsedFor` (for example): the "used for" relation, across all languages
+### `/conjunction`: conjunctions between sources 
+See below for how sources are specified. The sources in a conjunction are separated by `/_`.
 
-- `/text`: plain text that fills a frame and can be turned into concepts, specified by a *name* only
-    - `/text/en/a_dog`: the phrase "a dog"
+- `/conjunction/_/source/web/en.wiktionary.org/_/source/rule/wiktionary_scraper` (for example): we read things from Wiktionary with a scraper
+
+### `/frame`: text patterns
+Specified by a *name* only.
+
+- `/frame/{1}_is_used_for_{2}` (for example)
+
+### `/relation`: language-independent relations
+Specified by a *name* only.
+
+- `/relation/UsedFor` (for example): the "used for" relation, across all languages
+
+
+### `/source`: knowledge sources
+Specified by an arbitrary hierarchy, examples of which are shown here.
+
+- `/source/contributor`: crowd-sourced contributors.
+    - `/source/contributor/omcs/bedume`: contributors from the OMCS database
+    - `/source/contributor/petgame/3362`: contributors from the NTU pet game
+- `/source/web`: Web sites
+    - `/source/web/en.wiktionary.org`: a Web site, considered as a whole
+- `/source/activity`: an interface used by contributors
+    - `/source/activity/analogyspace`
+- `/source/rule`: a derivation rule, ideally packaged with the code
+    - `/source/rule/wiktionary_scraper`
+
+### `/text`: plain text that fills a frame and can be turned into concepts
+Specified by a *name* only.
+
+- `/text/en/a_dog`: the phrase "a dog"
