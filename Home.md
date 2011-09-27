@@ -1,0 +1,1 @@
+Welcome to the conceptnet5 wiki!
