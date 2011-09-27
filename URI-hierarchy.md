@@ -10,21 +10,26 @@ The internal encoding is UTF-8 with spaces changed to underscores. We don't URI-
 
 ## The hierarchy
 
-- `/`: the root object, possibly the starting point for spreading confidence and for garbage collection
-  - `/assertions`: Assertions
+`/`: the root object, possibly the starting point for spreading confidence and for garbage collection
+
+- `/assertions`: Assertions
     - Assertions are specified by several concepts (the first of which acts as a relation), separated by `/_` before each concept URI.
     - Examples:
-      - `/assertion/_/relation/IsA/_/concept/en/dog/_/concept/en/animal`
-      - `/assertion/_/relation/UsedFor/_/concept/zh_TW/枕頭/_/concept/zh_TW/睡覺`
-      - `/assertion/_/concept/en/eat/_/concept/en/cow/_/concept/en/grass`
-  - `/concept`: Concepts, specified by a *language* and a *name*
+        - `/assertion/_/relation/IsA/_/concept/en/dog/_/concept/en/animal`
+        - `/assertion/_/relation/UsedFor/_/concept/zh_TW/枕頭/_/concept/zh_TW/睡覺`
+        - `/assertion/_/concept/en/eat/_/concept/en/cow/_/concept/en/grass`
+
+- `/concept`: Concepts, specified by a *language* and a *name*
     - `/concept/en`: English concepts
-      - `/concept/en/coffee` (for example): the concept "coffee" in English
-      - `/concept/en/for`: the preposition "for", probably being used as a relation
+        - `/concept/en/coffee` (for example): the concept "coffee" in English
+        - `/concept/en/for`: the preposition "for", probably being used as a relation
     - `/concept/zh_TW`: Traditional Chinese concepts as used in Taiwan
-  - `/frame`: text patterns, specified by a *name* only
+
+- `/frame`: text patterns, specified by a *name* only
     - `/frame/{1}_is_used_for_{2}` (for example)
-  - `/relation`: language-independent relations, specified by a *name* only
+
+- `/relation`: language-independent relations, specified by a *name* only
     - `/relation/UsedFor` (for example): the "used for" relation, across all languages
-  - `/text`: plain text that fills a frame and can be turned into concepts, specified by a *name* only
+
+- `/text`: plain text that fills a frame and can be turned into concepts, specified by a *name* only
     - `/text/en/a_dog`: the phrase "a dog"
