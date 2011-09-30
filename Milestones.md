@@ -1,0 +1,1 @@
+- The 10,000th node was added to ConceptNet 5 at 3:30 PM on 9/30/2011, while importing the Taiwanese pet game data.
