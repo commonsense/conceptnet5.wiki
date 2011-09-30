@@ -8,16 +8,20 @@ For example, one concept URI is `/concept/en/coffee`. The type is "concept". The
 
 The internal encoding is UTF-8 with spaces changed to underscores. We don't URI-encode things on this end (such as changing apostrophes to `%27`), though someone accessing our API will have to do that.
 
+## List encoding
+
+When a URI needs to contain a list of components, these components are encoded as JSON. For example, a conjunction might have a list of conjuncts, containing `/source/contributor/omcs/rspeer` and `/source/activity/commons2-question`. The resulting URI is:
+    /conjunction/["/source/contributor/omcs/rspeer","/source/activity/commons2-question"]
+
 ## The hierarchy
 
 `/`: the root object, possibly the starting point for spreading confidence and for garbage collection
 
 ### `/assertions`: Assertions
-- Assertions are specified by several concepts (the first of which acts as a relation), separated by `/_` before each concept URI.
+- Assertions are specified by several concepts (the first of which acts as a relation) in a JSON list.
 - Examples:
-    - `/assertion/_/relation/IsA/_/concept/en/dog/_/concept/en/animal`
-    - `/assertion/_/relation/UsedFor/_/concept/zh_TW/枕頭/_/concept/zh_TW/睡覺`
-    - `/assertion/_/concept/en/eat/_/concept/en/cow/_/concept/en/grass`
+    - `/assertion/["/relation/IsA","/concept/en/dog","/concept/en/animal"]`
+    - `/assertion/["/relation/UsedFor","/concept/zh_TW/枕頭","/concept/zh_TW/睡覺"]
 
 ### `/concept`: Concepts
 Specified by a *language* and a *name*.
@@ -30,7 +34,7 @@ Specified by a *language* and a *name*.
 ### `/conjunction`: conjunctions between sources 
 See below for how sources are specified. The sources in a conjunction are separated by `/_`.
 
-- `/conjunction/_/source/web/en.wiktionary.org/_/source/rule/wiktionary_scraper` (for example): we read things from Wiktionary with a scraper
+- `/conjunction/["/source/web/en.wiktionary.org","/source/rule/wiktionary_scraper"]` (for example): we read things from Wiktionary with a scraper
 
 ### `/frame`: text patterns
 Specified by a *name* only.
@@ -55,8 +59,3 @@ Specified by an arbitrary hierarchy, examples of which are shown here.
     - `/source/activity/analogyspace`
 - `/source/rule`: a derivation rule, ideally packaged with the code
     - `/source/rule/wiktionary_scraper`
-
-### `/text`: plain text that fills a frame and can be turned into concepts
-Specified by a *name* only.
-
-- `/text/en/a_dog`: the phrase "a dog"
