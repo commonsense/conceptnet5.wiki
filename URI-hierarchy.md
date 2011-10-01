@@ -21,7 +21,7 @@ When a URI needs to contain a list of components, these components are encoded a
 - Assertions are specified by several concepts (the first of which acts as a relation) in a JSON list.
 - Examples:
     - `/assertion/["/relation/IsA","/concept/en/dog","/concept/en/animal"]`
-    - `/assertion/["/relation/UsedFor","/concept/zh_TW/枕頭","/concept/zh_TW/睡覺"]
+    - `/assertion/["/relation/UsedFor","/concept/zh_TW/枕頭","/concept/zh_TW/睡覺"]`
 
 ### `/concept`: Concepts
 Specified by a *language* and a *name*.
