@@ -20,6 +20,25 @@ Here's how you do it in Python:
 
     g.V.filter{it.score > 1}
 
-### PageRank
+### Spreading activation
 
-Probably involves this: https://github.com/tinkerpop/gremlin/wiki/Using-JUNG
+This is getting rather complicated:
+
+
+    Gremlin.defineStep('spread', [Vertex, Pipe], { def threshold ->
+      _().sideEffect{nodeWeight = it.score}
+      .outE.filter{
+        edgeWeight = it.weight;
+        edgeWeight > 0
+      }
+      .inV.sideEffect{
+        if (it.activation == null) it.activation = 0;
+        it.activation += nodeWeight * edgeWeight;
+      }
+      .aggregate.filter{
+        it.score = it.activation;
+        it.activation = 0;
+        it.score > threshold
+      }
+    })
+    g.v(0).spread(0.001)
