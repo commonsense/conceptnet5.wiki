@@ -5,4 +5,4 @@ These are the underlying edges used to implement the ConceptNet 5 hypergraph. Th
 - `justifies` -- If you believe *source*, you believe *target*. *source* and *target* may be a person, process, or assertion. *source* may also be a conjunction of multiple of these.
 - `conjunct` -- *source* is a member of the conjunction *target*.
 - `normalized` -- *target* is a simplified way to express *source*, which should help reduce sparsity.
-- `sameAs` -- maps to `rdf:sameAs`. These two nodes are different ways to describe the same thing or set of things. Everything that is true of *source* is true of *target*, and they're only represented in different nodes for convenience.
+- `sameAs` -- maps to `owl:sameAs`. These two nodes are different ways to describe the same thing or set of things. Everything that is true of *source* is true of *target*, and they're only represented in different nodes for convenience.
