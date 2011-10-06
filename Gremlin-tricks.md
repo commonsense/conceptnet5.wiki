@@ -6,6 +6,12 @@ Set the `.normalized` value of all nodes at the end of a *normalized* edge to tr
 
     g.V.out('normalized').sideEffect{it.normalized = true}
 
+"Trash" all nodes in a dataset, so as to start it over without interference:
+
+   g.V.filter{it.dataset == 'reverb/en'}.sideEffect{it.uri = '/trash'+it.uri}
+
+* This simply adds "/trash" to the beginning of each URI. Actually removing nodes can come later.
+
 ### Run a simple Gremlin query from Python
 The query I'll run gets the first 20 edges from the root:
 
