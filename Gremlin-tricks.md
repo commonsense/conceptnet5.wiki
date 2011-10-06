@@ -8,7 +8,7 @@ Set the `.normalized` value of all nodes at the end of a *normalized* edge to tr
 
 "Trash" all nodes in a dataset, so as to start it over without interference:
 
-   g.V.filter{it.dataset == 'reverb/en'}.sideEffect{it.uri = '/trash'+it.uri}
+    g.V.filter{it.dataset == 'reverb/en'}.sideEffect{it.uri = '/trash'+it.uri}
 
 * This simply adds "/trash" to the beginning of each URI. Actually removing nodes can come later.
 
