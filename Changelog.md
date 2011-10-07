@@ -1,3 +1,7 @@
+## 2011 October 7
+
+Abandoned Neo4j after yet another out-of-memory crash. Using MongoDB instead.
+
 ## 2011 October 5
 
 Concepts may now have extra slashes in them, forming ambiguous and unambiguous concepts.
