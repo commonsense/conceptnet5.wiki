@@ -5,14 +5,14 @@ Rob intends to start chugging through these sources faster when there's a way to
 ## Source checklist
 
   - OMCS Chinese: done
-  - ReVerb: running (slowly)
+  - ReVerb: done
   - Wikipedia links (Hooyoung?)
   - DBPedia categories (Justin)
-  - Verbosity
+  - Verbosity: done
   - OMCS English (ConceptNet 4)
   - OMCS Japanese
   - OMCS Portuguese
-  - Wiktionary translations
+  - Wiktionary translations: preparing
   - GoalNet, from WikiHow and OMICS
   - Rule-based extractions from ConceptNet 4
   - WordNet
