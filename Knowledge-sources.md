@@ -1,18 +1,20 @@
 Here's a checklist of sources we may include when building ConceptNet 5.
 
-Rob intends to start chugging through these sources faster when there's a way to pour in data through Gremlin instead of through the relatively slow REST API.
-
 ## Source checklist
 
-  - OMCS Chinese: done
-  - ReVerb: done
+### Done 
+
+  - OMCS Chinese
+  - ReVerb
+  - Verbosity
+
+### Currently chugging
+  - OMCS English, Portuguese, Japanese, Dutch, Korean, French (ConceptNet 4)
+  - Wiktionary translations
+
+### Not ready yet
   - Wikipedia links (Hooyoung?)
   - DBPedia categories (Justin)
-  - Verbosity: done
-  - OMCS English (ConceptNet 4)
-  - OMCS Japanese
-  - OMCS Portuguese
-  - Wiktionary translations: preparing
   - GoalNet, from WikiHow and OMICS
   - Rule-based extractions from ConceptNet 4
   - WordNet
