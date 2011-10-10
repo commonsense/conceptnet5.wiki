@@ -11,11 +11,11 @@ Here's a checklist of sources we may include when building ConceptNet 5.
 ### Currently chugging
   - OMCS English, Portuguese, Japanese, Dutch, Korean, French (ConceptNet 4)
   - Wiktionary translations
+  - GoalNet, from WikiHow and OMICS
 
 ### Not ready yet
   - Wikipedia links (Hooyoung?)
   - DBPedia categories (Justin)
-  - GoalNet, from WikiHow and OMICS
   - Rule-based extractions from ConceptNet 4
   - WordNet
 
