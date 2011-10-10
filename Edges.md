@@ -6,3 +6,4 @@ These are the underlying edges used to implement the ConceptNet 5 hypergraph. Th
 - `conjunct` -- *source* is a member of the conjunction *target*.
 - `normalized` -- *target* is a simplified way to express *source*, which should help reduce sparsity.
 - `sameAs` -- maps to `owl:sameAs`. These two nodes are different ways to describe the same thing or set of things. Everything that is true of *source* is true of *target*, and they're only represented in different nodes for convenience.
+- `sense` -- *target* is a word sense of *source*. (Should possibly be reversed?)
