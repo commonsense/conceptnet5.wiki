@@ -1,2 +1,1 @@
-- The 10,000th node was added to ConceptNet 5 at 3:30 PM on 9/30/2011, while importing the Taiwanese pet game data.
-- This was increased up to 600,000 nodes on 10/2/2011 as the import finished.
+- On 10/9/2011 we calculated a reliability score for about 5 million nodes.
