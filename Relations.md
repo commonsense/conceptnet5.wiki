@@ -5,7 +5,7 @@ ConceptNet 5, unlike previous versions, has an open domain of relations. This al
 ConceptNet has a set of interlingual relations. Their URIs start with `/relation`, and per tradition they are given a descriptive name in CamelCased English text, unless there's a compelling RDF name to use. These relations are presumed to be able to apply to concepts in many languages.
 
 - `/relation/IsA`: the hypernym relation. When something is an *arg1*, it is an *arg2*.
-  - `/relation/rdf:type`: *arg1* is a single instance of *arg2*. We consider this a subtype of `IsA`.
+  - `/relation/InstanceOf`: *arg1* is a single instance of *arg2*. We consider this a subtype of `IsA`, and we also align it with the Semantic Web relation `rdf:type`.
 - `/relation/PartOf`: *arg1* is, or can be, an integral part of *arg2*.
 - `/relation/DirectObjectOf`: A lexical relationship, specifying that *arg1* can be the object of the verb *arg2*.
   - Often implies other semantic relationships, but this is the job of a learning rule to discover.
