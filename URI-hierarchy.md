@@ -24,7 +24,7 @@ For example, a conjunction might have a list of conjuncts, containing `/source/c
 
 We guarantee that the special components `/[`, `/,`, and `/]` will always appear next to another slash or at the end of the string, so that other things are not mistaken for these components. If a list item begins with `http://...` because it is an external Semantic Web node, we represent it in the URI as `/http://...`.
 
-(We used to do this with strings between quotation marks, and some documentation may stil reflect this. The quoting/escaping issues involved were *absurd*.)
+(We used to do this with strings between quotation marks, and some documentation may stil reflect this. The quoting/escaping issues involved once we started nesting these URIs inside each other were *absurd*.)
 
 ## The hierarchy
 
