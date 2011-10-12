@@ -1,1 +1,2 @@
-- On 10/9/2011 we calculated a reliability score for about 5 million nodes.
+- On 10/9/2011 we imported and calculated a reliability score for about 5 million nodes.
+- As of 10/11/2011 there are over 10 million nodes in the database, and the data is close to being able to be released.
