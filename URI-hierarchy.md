@@ -1,3 +1,9 @@
+## This page is wrong!
+
+The system of 
+
+## But here's the documentation anyway
+
 Nodes in ConceptNet have URIs. A URI should tell you:
 
 - what kind of object you're looking at
@@ -10,8 +16,14 @@ The internal encoding is UTF-8 with spaces changed to underscores. We don't URI-
 
 ## List encoding
 
-When a URI needs to contain a list of components, these components are encoded as JSON. For example, a conjunction might have a list of conjuncts, containing `/source/contributor/omcs/rspeer` and `/source/activity/commons2-question`. The resulting URI is:
-    /conjunction/["/source/contributor/omcs/rspeer","/source/activity/commons2-question"]
+When a URI needs to contain a list of components, it is a *tree-structured URI*. The special URI components `/[` and `/]` mark the beginning and end of a list, and the items in the list are separated by `/,`.
+
+For example, a conjunction might have a list of conjuncts, containing `/source/contributor/omcs/rspeer` and `/source/activity/commons2-question`. The resulting URI is:
+    /conjunction/[/source/contributor/omcs/rspeer/,/source/activity/commons2-question/]
+
+We guarantee that the special components `/[`, `/,`, and `/]` will always appear next to another slash or at the end of the string, so that other things are not mistaken for these components. If a list item begins with `http://...` because it is an external Semantic Web node, we represent it in the URI as `/http://...`.
+
+(We used to do this with strings between quotation marks, and some documentation may stil reflect this. The quoting/escaping issues involved were *absurd*.)
 
 ## The hierarchy
 
@@ -20,8 +32,8 @@ When a URI needs to contain a list of components, these components are encoded a
 ### `/assertions`: Assertions
 - Assertions are specified by several concepts (the first of which acts as a relation) in a JSON list.
 - Examples:
-    - `/assertion/["/relation/IsA","/concept/en/dog","/concept/en/animal"]`
-    - `/assertion/["/relation/UsedFor","/concept/zh_TW/枕頭","/concept/zh_TW/睡覺"]`
+    - `/assertion/[/relation/IsA/,/concept/en/dog/,/concept/en/animal/]`
+    - `/assertion/[/relation/UsedFor/,/concept/zh_TW/枕頭/,/concept/zh_TW/睡覺/]`
 
 ### `/concept`: Concepts
 Specified by a *language* and a *name*.
@@ -34,7 +46,7 @@ Specified by a *language* and a *name*.
 ### `/conjunction`: conjunctions between sources 
 See below for how sources are specified. The sources in a conjunction are separated by `/_`.
 
-- `/conjunction/["/source/web/en.wiktionary.org","/source/rule/wiktionary_scraper"]` (for example): we read things from Wiktionary with a scraper
+- `/conjunction/[/source/web/en.wiktionary.org/,/source/rule/wiktionary_scraper/]` (for example): we read things from Wiktionary with a scraper
 
 ### `/frame`: text patterns
 Specified by a *name* only.
