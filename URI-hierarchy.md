@@ -19,6 +19,7 @@ The internal encoding is UTF-8 with spaces changed to underscores. We don't URI-
 When a URI needs to contain a list of components, it is a *tree-structured URI*. The special URI components `/[` and `/]` mark the beginning and end of a list, and the items in the list are separated by `/,`.
 
 For example, a conjunction might have a list of conjuncts, containing `/source/contributor/omcs/rspeer` and `/source/activity/commons2-question`. The resulting URI is:
+
     /conjunction/[/source/contributor/omcs/rspeer/,/source/activity/commons2-question/]
 
 We guarantee that the special components `/[`, `/,`, and `/]` will always appear next to another slash or at the end of the string, so that other things are not mistaken for these components. If a list item begins with `http://...` because it is an external Semantic Web node, we represent it in the URI as `/http://...`.
