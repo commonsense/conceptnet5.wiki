@@ -1,9 +1,3 @@
-## This page is wrong!
-
-The system of 
-
-## But here's the documentation anyway
-
 Nodes in ConceptNet have URIs. A URI should tell you:
 
 - what kind of object you're looking at
