@@ -4,7 +4,7 @@ Nodes in ConceptNet have URIs. A URI should tell you:
 - important defining properties of it, such as its language or its text ("name")
 - (if you prepend a server name) what URL to go to to get information about it
 
-For example, one concept URI is `/concept/en/coffee`. The type is "concept". The type defines that the parts that come next are the language (`en`) and the concept name (`concept`).
+For example, one concept URI is `/concept/en/coffee`. The type is "concept". The type defines that the parts that come next are the language (`en`) and the concept name (`concept`). You can look it up at http://conceptnet5.media.mit.edu/data/concept/en/coffee.
 
 The internal encoding is UTF-8 with spaces changed to underscores. We don't URI-encode things on this end (such as changing apostrophes to `%27`), though someone accessing our API will have to do that.
 
