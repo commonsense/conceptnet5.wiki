@@ -2,7 +2,7 @@ Nodes in ConceptNet have URIs. A URI should tell you:
 
 - what kind of object you're looking at
 - important defining properties of it, such as its language or its text ("name")
-- (if you prepend a server name) what URL to go to to get information about it, when we put up our API
+- (if you prepend a server name) what URL to go to to get information about it
 
 For example, one concept URI is `/concept/en/coffee`. The type is "concept". The type defines that the parts that come next are the language (`en`) and the concept name (`concept`).
 
