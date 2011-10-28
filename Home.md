@@ -3,7 +3,7 @@
 * [[Knowledge sources]]
 * [[API]] - the REST API for accessing ConceptNet 5 data
 * [[Changelog]] - Add a section here when you make a major change
-* [[Milestones]] - cool things we've accomplished
+* [[Learning machinery we need]]
 
 ## Documentation on the corpus
 
