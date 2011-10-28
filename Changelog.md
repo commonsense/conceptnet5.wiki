@@ -1,3 +1,11 @@
+## 2011 October 28
+
+This changelog is way out of date. Some updates:
+
+Everything is running on MongoDB, and there's a JSONWriterGraph object that will output the nodes and edges it constructs to JSON files. These files can be batch-imported to MongoDB quickly.
+
+You need a file called "secrets.sh" in your JSON data directory, containing the database username and password. You also need an equivalent file called "secrets.py" to access the database.
+
 ## 2011 October 7
 
 Abandoned Neo4j after yet another out-of-memory crash. Using MongoDB instead.
