@@ -10,12 +10,14 @@ Here's a checklist of sources we may include when building ConceptNet 5.
   - Verbosity
   - Wiktionary translations
   - WordNet (word senses should possibly be revised)
+  - DBPedia's type relationships
 
 ### Currently chugging
   - DBPedia's main ontology (which is enormous). I think we got a truncated version of it in the last iteration?
 
 ### On hold
   - GoalNet, from WikiHow and OMICS. We're missing some structure here; we need to be able to tell which list of steps corresponds to a particular plan, not just the steps for all plans together.
+  - Full DBPedia. Maybe what we really want is just the nodes and simple is-a relationships, and an interface for extracting further information from DBPedia?
 
 ### Not ready yet
   - Wikipedia links (Hooyoung?)
