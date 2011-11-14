@@ -24,4 +24,20 @@ Index B indexes the edges adjacent to each node separately for each edge type. "
 
 A score code is a string representation of a floating-point number, designed so that sorting the score codes in ascending order will sort the numbers in descending order.
 
-(Working on the spec.)
+An operation that accomplishes this is:
+
+- **To encode**: convert the score to an IEEE float. Take its 2's complement. Convert to hexadecimal.
+- **To decode**: Convert to binary. Take the 2's complement. Read as an IEEE float.
+
+For example:
+
+    Decimal     IEEE hex       Complement
+    3.5         0x40600000     0xbf9fffff
+    3.14159...  0x40490fdb     0xbfb6f024
+    0           0x00000000     0xffffffff
+
+When we sort by the complement, 3.5 will sort before *pi*, which will sort before 0.
+
+Note that this only sorts correctly when negative scores are not allowed (or clipped to zero). The codes will always start with a digit 8 through f.
+
+Only the hex digits are used as the score code, so an edge with a score of *pi* would get a scoreCode of `bfb6f024`.
