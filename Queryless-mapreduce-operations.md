@@ -6,10 +6,15 @@ Is it possible to make this into a simpler operation, independent of the databas
     * Map:
         * if it's a node, `<URI> => ('Node', score)`
         * if it's an edge, `<startURI> => ('edge', type, endURI, score)`
-        * Also emit that as a node: `<endURI> => ('Node', score)`
         * Score is 0 unless the start is the root node, in which case it's 1
 
 * Aggregate weight at each node, leaving edges alone:
+    * Map:
+        * For each node:
+            * Output `<URI> => ('Node', 0 or 1)'.
+        * For each edge:
+            * Output `<endURI> => ('Node', score)`.
+            * Output the edge: `<startURI> => ('edge', type, endURI, score)`.
     * Reduce: 
         * For each node:
             * If it's a conjunction, combine weights using parallel reduce
@@ -19,8 +24,8 @@ Is it possible to make this into a simpler operation, independent of the databas
             * Output the edge as-is
 
 * Spreading activation:
+    * Sort = true
     * Reduce:
-        * Split an iterator. Queue until you get the node score. Store it and output `<URI> => ('Node', 0)`.
+        * Assert that the node score comes first. Store it and output `<URI> => ('Node', score)`.
         * For each edge:
             * Output that edge with the node score as its new score.
-            * Output `<endURI> => ('Node', score)`.
