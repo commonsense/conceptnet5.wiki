@@ -1,5 +1,6 @@
 ##ConceptNet5's Web API
-written by Christopher Fry and Yen-Ling Kuo
+written by Christopher Fry, Yen-Ling Kuo, and Julian Chaidez
+
 ###Beginning
 The beginning of these url's is: http://conceptnet5.media.mit.edu. This url will show an "about" page for ConceptNet5.
 ###Format
