@@ -14,4 +14,4 @@
 
 * [[Learning machinery we need]]
 * In progress: the [[lexicographic edge index]]
-* In progress: [[Query-less MapReduce operations]]
+* In progress: [[Queryless MapReduce operations]]
