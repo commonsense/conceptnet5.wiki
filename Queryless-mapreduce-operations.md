@@ -1,6 +1,6 @@
 The map-reduce operations that compute reliability scores over the graph, at the moment, are very slow, perhaps because each output requires a separate query. They also seem to require MongoDB operations that are not strictly necessary, given that they're mostly intermediate steps that don't need to be stored.
 
-Is it possible to make this into a simpler operation, independent of the database, that we can map-reduce using Disco?
+Is it possible to make this into a simpler operation, independent of the database, that we can map-reduce using <s>Disco</s> [reductio](http://github.com/rspeer/reductio)?
 
 * Pre-process the data:
     * Map:
