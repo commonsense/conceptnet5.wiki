@@ -12,6 +12,8 @@ ConceptNet has a set of interlingual relations. Their URIs start with `/relation
   - Indirect objects are more fiddly and language specific: `/concept/en/to` would be an example of where to find indirect objects.
 - `/relation/SubjectOf`: A lexical relationship, specifying that *arg1* can be the subject of the verb *arg2*.
 - `/relation/HasProperty`: *arg2* describes a property that *arg1* has.
+- `/relation/HasPrerequisite`: In order to do *arg1*, you need *arg2*.
+- `/relation/TranslationOf`: *arg1* and *arg2* are words in different languages that often refer to the same concept. (Particularly useful if word senses are involved.)
 
 ## Concepts are relations
 
