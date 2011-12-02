@@ -11,7 +11,7 @@ Is it possible to make this into a simpler operation, independent of the databas
 * Aggregate weight at each node, leaving edges alone:
     * Map:
         * For each node:
-            * Output `<URI> => ('Node', 0 or 1)'.
+            * Output `<URI> => ('Node', score)`.
         * For each edge:
             * Output `<endURI> => ('Node', score)`.
             * Output the edge: `<startURI> => ('edge', type, endURI, score)`.
