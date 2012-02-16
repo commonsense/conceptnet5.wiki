@@ -6,6 +6,7 @@ Pretty much everything we do is vulnerable to complexity creep. Here's a rule of
 ### NLP
 
 We've got `nlp/english.py`. We need some other languages.
+
 * **Bite-sized task**: adapt the Japanese support in `simplenlp` to ConceptNet 5, to create `nlp/japanese.py`
 * Create something that works for European languages in general
   * Snowball stemmers?
@@ -14,6 +15,7 @@ We've got `nlp/english.py`. We need some other languages.
 * **Term-long project**: handle Arabic. Try to make something that can deal with a range of Arabic usage, ranging from the formal style of dictionaries to the underspecified style people would actually use to communicate.
 
 ### Source data
+
 * Extract more data from heuristics over Wikipedia.
 * **Bite-sized task**: We use a third-party free-text parser called ReVerb to get some information from Wikipedia. They've released a fancy new version. Make it work for us.
   * More complex task: When are ReVerb statements most likely to be useful, in what contexts? Distinguish "Barack Obama is president of the United States (since 2008)", a useful statement, from "Hillary Clinton is president of the United States (in the comic book universe Earth-555)", an actively useless statement.
