@@ -1,0 +1,54 @@
+## Tasks for spring 2012
+Some of these are big open-ended projects. Some of them are meant to be bite-sized tasks.
+
+Pretty much everything we do is vulnerable to complexity creep. Here's a rule of thumb: if a bite-sized task takes you more than a week, it's probably become too complex to be worth it.
+
+### NLP
+
+We've got `nlp/english.py`. We need some other languages.
+* **Bite-sized task**: adapt the Japanese support in `simplenlp` to ConceptNet 5, to create `nlp/japanese.py`
+* Create something that works for European languages in general
+  * Snowball stemmers?
+  * Or learn root words from Wiktionary?
+  * Combined with new text extractors, this could be a term-long project
+* **Term-long project**: handle Arabic. Try to make something that can deal with a range of Arabic usage, ranging from the formal style of dictionaries to the underspecified style people would actually use to communicate.
+
+### Source data
+* Extract more data from heuristics over Wikipedia.
+* **Bite-sized task**: We use a third-party free-text parser called ReVerb to get some information from Wikipedia. They've released a fancy new version. Make it work for us.
+  * More complex task: When are ReVerb statements most likely to be useful, in what contexts? Distinguish "Barack Obama is president of the United States (since 2008)", a useful statement, from "Hillary Clinton is president of the United States (in the comic book universe Earth-555)", an actively useless statement.
+* Collect data from the multilingual versions of DBPedia, and filter it appropriately.
+
+### Machine learning
+All of these are probably long-term projects.
+
+* Large-scale SVD (AnalogySpace), possibly using random projections
+  * Can we run a distributed SVD?
+* API for finding similarities
+* Locality-sensitive hashing, for finding similarities in sub-linear time
+  * Rob has taken a stab at this. It might be impossible on our data, or more likely it might require more sophisticated math.
+* Aligning word senses (there's a paper by Francesco Pereira on doing this with Wiktionary/WordNet)
+* Clustering of related word senses into single objects
+
+### Reliability scoring / CORONA
+I have an overall vision of how to assign scores called CORONA. Here it is very briefly:
+
+* **The downward step**: Reliability propagate across "justification" edges, from the root to other nodes. Nodes that have better connections to the root are more reliable.
+* **The upward step**: Propagate *backwards* across justification edges, to assign credit to good sources and penalize bad ones.
+
+The downward step is crucial. The upward step would be nice to have but we can get by without it for a while.
+
+Right now we have an implementation of the downward step that can be distributed across multiple worker processes (`run_corona.py`). Great! Two problems with it:
+
+* **Bite-size task**: Right now it kind of runs forever. How do you rewrite this so it calculates a correct value for every node and then stops?
+* When a single node is updated, how do you propagate to only the nodes that are affected by that change?
+* Can we make an upward step out of this same idea? How do you alternate the upward and downward steps so that they converge?
+* You can probably expand this into a larger project about distributed computing
+
+### User interaction
+* There's some half-finished code for people to provide feedback on assertions.
+  * Make it a nice interface.
+  * **Bite-sized project**: Make it actually create new justifications.
+  * Create a way for people to tell us who they are, to make better justifications. OpenID?
+* Allow for more detailed feedback (for example, people should be able to mark statements as erroneous, or interesting, or indicative of parser errors, or relevant to a particular domain)
+* Make a random sample of assertions. Make an interface where people can say whether they make sense.
