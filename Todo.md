@@ -3,6 +3,11 @@ Some of these are big open-ended projects. Some of them are meant to be bite-siz
 
 Pretty much everything we do is vulnerable to complexity creep. Here's a rule of thumb: if a bite-sized task takes you more than a week, it's probably become too complex to be worth it.
 
+### API
+
+* **Term-long project**: find out what people want to use ConceptNet 5 for and make it possible in the API. Keep the API up to date with new features.
+* Make it easier for people to set up their own copies of ConceptNet.
+
 ### NLP
 
 We've got `nlp/english.py`. We need some other languages.
@@ -13,11 +18,6 @@ We've got `nlp/english.py`. We need some other languages.
   * Or learn root words from Wiktionary?
   * Combined with new text extractors, this could be a term-long project
 * **Term-long project**: handle Arabic. Try to make something that can deal with a range of Arabic usage, ranging from the formal style of dictionaries to the underspecified style people would actually use to communicate.
-
-### API
-
-* **Term-long project**: find out what people want to use ConceptNet 5 for and make it possible in the API. Keep the API up to date with new abilities.
-* Make it easier for people to set up their own copies of ConceptNet.
 
 ### Source data
 
