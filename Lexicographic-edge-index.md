@@ -1,3 +1,8 @@
+**This is for historical interest only.** This was an elaborate workaround to a fundamental limitation of MapReduce, but it didn't really solve the problem.
+
+
+***
+
 We use MongoDB's MapReduce operations to calculate scores for our nodes and edges. Each MapReduce output comes with a single index, on `_id`. Adding any other indices is an extremely time- and memory-consuming operation, but we need indexes to be able to look up the scored edges surrounding each node.
 
 So let's borrow a weird idea from CouchDB: we'll make all our queries into range queries on the single index `_id`, by repeating edges with multiple IDs and having the IDs lexicographically sort themselves into the order we want.
