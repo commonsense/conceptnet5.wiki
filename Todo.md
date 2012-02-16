@@ -14,6 +14,11 @@ We've got `nlp/english.py`. We need some other languages.
   * Combined with new text extractors, this could be a term-long project
 * **Term-long project**: handle Arabic. Try to make something that can deal with a range of Arabic usage, ranging from the formal style of dictionaries to the underspecified style people would actually use to communicate.
 
+### API
+
+* **Term-long project**: find out what people want to use ConceptNet 5 for and make it possible in the API. Keep the API up to date with new abilities.
+* Make it easier for people to set up their own copies.
+
 ### Source data
 
 * Extract more data from heuristics over Wikipedia.
