@@ -17,7 +17,7 @@ We've got `nlp/english.py`. We need some other languages.
 ### API
 
 * **Term-long project**: find out what people want to use ConceptNet 5 for and make it possible in the API. Keep the API up to date with new abilities.
-* Make it easier for people to set up their own copies.
+* Make it easier for people to set up their own copies of ConceptNet.
 
 ### Source data
 
