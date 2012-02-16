@@ -12,6 +12,5 @@
 
 ## Development
 
+* [[TODO]]
 * [[Learning machinery we need]]
-* In progress: the [[lexicographic edge index]]
-* In progress: [[Queryless MapReduce operations]]
