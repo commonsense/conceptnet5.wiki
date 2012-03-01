@@ -10,9 +10,12 @@ Pretty much everything we do is vulnerable to complexity creep. Here's a rule of
 
 ### NLP
 
-We've got `nlp/english.py`. We need some other languages.
+The basic NLP in ConceptNet 5 has been split into a separate module called [metanl](https://github.com/commonsense/metanl).
 
-* **Bite-sized task**: adapt the Japanese support in `simplenlp` to ConceptNet 5, to create `nlp/japanese.py`
+We've got `metanl/english.py`. We need some other languages. The neat thing about NLP is that you don't actually have to know the language to be able to get a computer to deal with it.
+
+* **Bite-sized task**: We have the beginning of `metanl/japanese.py`, particularly a class that will call the very useful external tool `mecab` to stem and tag Japanese. But it doesn't have top-level functions like `english.py` does. Write some equivalent functions where you can.
+* We have a lot of data in Brazilian Portuguese. We have Brazilians who are interested in ConceptNet 5. Getting some rudimentary Portuguese support would be useful.
 * Create something that works for European languages in general
   * Snowball stemmers?
   * Or learn root words from Wiktionary?
