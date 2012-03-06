@@ -3,6 +3,11 @@ Some of these are big open-ended projects. Some of them are meant to be bite-siz
 
 Pretty much everything we do is vulnerable to complexity creep. Here's a rule of thumb: if a bite-sized task takes you more than a week, it's probably become too complex to be worth it.
 
+### Graph
+
+* Add convenience methods for exploring the graph from the Python prompt.
+* Add a method that iterates over all nodes with a certain prefix, or all edges from nodes with a certain prefix. Break this down into multiple queries, or else the DB might forget about your query before you're done iterating!
+
 ### API
 
 * **Term-long project**: find out what people want to use ConceptNet 5 for and make it possible in the API. Keep the API up to date with new features.
