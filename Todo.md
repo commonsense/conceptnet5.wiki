@@ -30,7 +30,8 @@ We've got `metanl/english.py`. We need some other languages. The neat thing abou
 ### Source data
 
 * Extract more data from heuristics over Wikipedia.
-* **Bite-sized task**: We use a third-party free-text parser called ReVerb to get some information from Wikipedia. They've released a fancy new version. Make it work for us.
+* We use a third-party free-text parser called ReVerb to get some information from Wikipedia. They've released a fancy new version. Make it work for us.
+  * Filter these statements so that a reasonable number of them are statements we want to keep. Figure out what constitutes a good score coming out of ReVerb and whether we have additional criteria.
   * More complex task: When are ReVerb statements most likely to be useful, in what contexts? Distinguish "Barack Obama is president of the United States (since 2008)", a useful statement, from "Hillary Clinton is president of the United States (in the comic book universe Earth-555)", an actively useless statement.
 * Collect data from the multilingual versions of DBPedia, and filter it appropriately.
 
