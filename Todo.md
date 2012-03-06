@@ -43,7 +43,10 @@ All of these are probably long-term projects.
 * API for finding similarities
 * Locality-sensitive hashing, for finding similarities in sub-linear time
   * Rob has taken a stab at this. It might be impossible on our data, or more likely it might require more sophisticated math.
-* Aligning word senses (there's a paper by Francesco Pereira on doing this with Wiktionary/WordNet)
+* Aligning word senses, particularly between Wiktionary and WordNet. Some people have made a start on this task.
+  * Ubiquitous Knowledge Processing Lab: http://akbc.xrce.xerox.com/IMG/pdf/akbc2010_EW_CameraReady-2.pdf
+    * Presentation: http://www.ukp.tu-darmstadt.de/fileadmin/user_upload/Group_UKP/people/ChM/2011-11-11_IJCNLP_2011.pdf
+  * Pereira?
 * Clustering of related word senses into single objects
 
 ### Reliability scoring / CORONA
