@@ -19,6 +19,7 @@ The basic NLP in ConceptNet 5 has been split into a separate module called [meta
 
 We've got `metanl/english.py`. We need some other languages. The neat thing about NLP is that you don't actually have to know the language to be able to get a computer to deal with it.
 
+* **Bite-sized task**: adapt the DBPedia extractor to work with other languages of DBPedia without applying English-specific NLP. This involves making something like the `normalize_topic` function in english.py, but leaving the words mostly unchanged and not using English-specific normalization. Try it out on a data dump of DBPedia in another language.
 * **Bite-sized task**: We have the beginning of `metanl/japanese.py`, particularly a class that will call the very useful external tool `mecab` to stem and tag Japanese. But it doesn't have top-level functions like `english.py` does. Write some equivalent functions where you can.
 * We have a lot of data in Brazilian Portuguese. We have Brazilians who are interested in ConceptNet 5. Getting some rudimentary Portuguese support would be useful.
 * Create something that works for European languages in general
@@ -43,7 +44,7 @@ All of these are probably long-term projects.
 * API for finding similarities
 * Locality-sensitive hashing, for finding similarities in sub-linear time
   * Rob has taken a stab at this. It might be impossible on our data, or more likely it might require more sophisticated math.
-* Aligning word senses, particularly between Wiktionary and WordNet. Some people have made a start on this task.
+* Aligning word senses, particularly between Wiktionary and WordNet. Some people have made a start on this task. We should try to implement it.
   * Ubiquitous Knowledge Processing Lab: http://akbc.xrce.xerox.com/IMG/pdf/akbc2010_EW_CameraReady-2.pdf
     * Presentation: http://www.ukp.tu-darmstadt.de/fileadmin/user_upload/Group_UKP/people/ChM/2011-11-11_IJCNLP_2011.pdf
   * Pereira?
