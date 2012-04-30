@@ -7,7 +7,7 @@ Version 5.1 has a new, simpler representation of nodes and edges, making it suit
 
 ## Using ConceptNet 5
 
-* [[API]] - the REST API for accessing ConceptNet 5 data
+* [[API 5.0]] - the REST API for accessing ConceptNet 5 data
 * [[Changelog]] - Add a section here when you make a major change
 
 ## Documentation on the corpus
