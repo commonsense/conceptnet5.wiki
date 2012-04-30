@@ -1,4 +1,4 @@
-Here's a checklist of sources we may include when building ConceptNet 5.
+Here's a checklist of sources we include or may someday include when building ConceptNet 5.
 
 ## Source checklist
 
