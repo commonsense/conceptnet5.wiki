@@ -37,7 +37,7 @@ The relation is either a language-independent **/r/** relation or a language-spe
 ## Edge URIs
 Edges can differ in many ways, so unlike assertions, there's no compact decsription of the edge that is sufficiently smaller than the data structure for the edge itself.
 
-Instead, we hash all the data that makes an edge unique, creating a URI such as **/e/d4983ab61dd4e4050b29377716fe37fa0704771b**.
+Instead, we hash all the data that makes an edge unique, creating a URI such as **/e/d4983ab61dd4e4050b29377716fe37fa0704771b**. These URIs are a more compact way of deduplicating edges, and you can also sort by them to get a pseudorandom selection of edges.
 
 To make an edge URI, create a list containing the assertion URI, the context, and the list of conjoined sources that justify the edge in alphabetical order, and separate all their URIs with spaces, giving a string like `/a/[/r/UsedFor/,/c/en/book/,/c/en/learn/] /ctx/all /s/activity/omcs/omcs1,_possibly_free_text /s/contributor/omcs/annedog`. Then take the SHA-1 hexadecimal digest of this string.
 
