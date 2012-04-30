@@ -18,7 +18,7 @@ Here's a checklist of sources we may include when building ConceptNet 5.
   - Full DBPedia. Maybe what we really want is just the nodes and simple is-a relationships, and an interface for extracting further information from DBPedia?
 
 ## Potential future sources
-- generalized ReVerb links (such as "hasObject")
+- generalized ReVerb links (such as "TakesObject")
 - Wikipedia links
 - Rule-based extractions from ConceptNet 4
 - XKCD color survey
