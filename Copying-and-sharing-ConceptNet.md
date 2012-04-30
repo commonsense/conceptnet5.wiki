@@ -14,4 +14,4 @@ The full version of ConceptNet 5 is thus available under the [CC BY-SA 3.0](http
 
 > This work includes data from ConceptNet 5, which was compiled by the Commonsense Computing Initiative. ConceptNet 5 Core is freely available under the Creative Commons Attribution-ShareAlike license (CC BY SA 3.0) from http://conceptnet5.media.mit.edu.
 > 
-> The included data was created by contributors to Commonsense Computing projects, contributors to Wikimedia projects, Princeton University's WordNet, and DBPedia.
+> The included data was created by contributors to Commonsense Computing projects, contributors to Wikimedia projects, Games with a Purpose, Princeton University's WordNet, and DBPedia.
