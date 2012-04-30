@@ -11,7 +11,7 @@ The different kinds of objects are distinguished by the first element of the pat
 * **/ctx/**: contexts in which assertions can be true, if they're language independent. Most assertions are in **/ctx/all**. A language-specific concept can also be used as a context.
 * **/d/**: datasets
 * **/e/**: unique, arbitrary IDs for edges. Edges that assert the same thing combine to form assertions.
-* **/l/**: license terms for redistributing the information in an edge. The two licenses in ConceptNet are **/l/CC/By** for Creative Commons Attribution, and **/l/CC/By-SA** for the more restrictive Attribution-ShareAlike license. See [[License terms]].
+* **/l/**: license terms for redistributing the information in an edge. The two licenses in ConceptNet are **/l/CC/By** for Creative Commons Attribution, and **/l/CC/By-SA** for the more restrictive Attribution-ShareAlike license. See [[Copying and sharing ConceptNet]].
 * **/r/**: language-independent relations, such as **/r/IsA**
 * **/s/**: knowledge sources, which can be human contributors, Web sites, or automated processes
 
