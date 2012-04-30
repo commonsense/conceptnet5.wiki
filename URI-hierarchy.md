@@ -37,4 +37,8 @@ The relation is either a language-independent **/r/** relation or a language-spe
 ## Edge URIs
 Edges can differ in many ways, so unlike assertions, there's no compact decsription of the edge that is sufficiently smaller than the data structure for the edge itself.
 
-Instead, we hash all the data that makes an edge unique. Create a list containing the assertion URI, the context, and the list of conjoined sources that justify the edge, and separate all their URIs with `|`; then take the SHA-1 hexadecimal digest of this string. See the `make_edge` function in [edges.py](https://github.com/commonsense/conceptnet5/blob/solr/conceptnet5/edges.py) for an implementation.
+Instead, we hash all the data that makes an edge unique, creating a URI such as **/e/d4983ab61dd4e4050b29377716fe37fa0704771b**.
+
+To make an edge URI, create a list containing the assertion URI, the context, and the list of conjoined sources that justify the edge in alphabetical order, and separate all their URIs with spaces, giving a string like `/a/[/r/UsedFor/,/c/en/book/,/c/en/learn/] /ctx/all /s/activity/omcs/omcs1,_possibly_free_text /s/contributor/omcs/annedog`. Then take the SHA-1 hexadecimal digest of this string.
+
+See the `make_edge` function in [edges.py](https://github.com/commonsense/conceptnet5/blob/solr/conceptnet5/edges.py) for an implementation.
