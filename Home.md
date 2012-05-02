@@ -12,6 +12,7 @@ Version 5.1 has a new, simpler representation of nodes and edges, making it suit
 
 * [[Knowledge sources]]
 * [[Changelog]]
+* [[Known bugs]]
 
 ## Development
 
