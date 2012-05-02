@@ -6,7 +6,7 @@ Version 5.1 has a new, simpler representation of nodes and edges, making it suit
 * [[Fields]] of information represented on each edge
 * [[URI hierarchy]] - how we know what `/c/en/coffee` means
 * [[Relations]] - Each assertion has a relation. These are the kinds of relations we're using so far, and what they mean.
-* [[API]]
+* [[API]] - will be up soon. For now the [[API 5.0]] is still running.
 * [[Downloading]]
 
 ## Documentation on the corpus
