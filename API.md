@@ -22,7 +22,7 @@ To get 50 facts about bagels, including when "bagel" appears in phrases such as 
 The base URL for searching is http://conceptnet5.media.mit.edu/data/5.1/search. You add GET arguments to this to specify what to search for.
 
 The following arguments are supported:
-* {**id, uri, rel, start, end, dataset, license**}=*URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields]] start with the given path.
+* {**id, uri, rel, start, end, context, dataset, license**}=*URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields]] start with the given path.
 * **nodes**=*URI*: returns edges whose **rel**, **start**, or **end** start with the given URI.
 * {**startLemmas, endLemmas, relLemmas**}=*word*: returns edges containing the given lemmatized word anywhere in their **start**, **end**, or **rel** respectively.
 * **text**=*word*: matches any of **startLemmas**, **endLemmas**, or **relLemmas**.
