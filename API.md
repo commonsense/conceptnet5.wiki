@@ -41,3 +41,9 @@ The result is a JSON data structure containing:
 and a factor for how good a match it is for your query, according to Solr. The results are sorted by descending score.
 
 ### Filters
+The **filter** parameter lets you see only certain kinds of edges:
+
+* **filter=core**: Only get edges from the ConceptNet 5 Core (not from ShareAlike resources).
+* **filter=core-assertions**: We search for *edges* by default, and there can be many edges representing the same assertion. The **core-assertions** filter returns one result per assertion, whose weight is the total score of all the included edges. These are represented as virtual edges from the dataset **/d/conceptnet/5/combined-core**.
+
+We only create aggregated assertions in the ConceptNet 5 Core, and they are updated less frequently than the edge list.
