@@ -16,7 +16,7 @@ You can set the following GET arguments to modify the returned results:
 
 To get the 6th through 10th highest-weight edges for "toast", you could go to: http://conceptnet5.media.mit.edu/data/5.1/c/en/toast?offset=5&limit=5
 
-To get 50 facts about bagels, including when "bagel" appears in phrases such as "onion bagel": http://new-caledonia.media.mit.edu:5002/search?text=bagel
+To get 50 facts about bagels, including when "bagel" appears in phrases such as "onion bagel": http://conceptnet5.media.mit.edu/data/5.1/search?text=bagel
 
 ## Search
 The base URL for searching is http://conceptnet5.media.mit.edu/data/5.1/search. You add GET arguments to this to specify what to search for.
