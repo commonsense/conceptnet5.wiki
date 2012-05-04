@@ -4,7 +4,7 @@ There are two methods for accessing data through the ConceptNet 5.1 API: **looku
 
 ## Lookup
 
-To look up an object by its URI, go to http://conceptnet5.media.mit.edu/data/5.1 followed by the URI. For example, the concept "toast", with URI **/c/en/toast**, can be found at: http://conceptnet5.media.mit.edu/data/5.1/c/en/toast
+To look up an object by its [[URI|URI hierarchy]], go to http://conceptnet5.media.mit.edu/data/5.1 followed by the URI. For example, the concept "toast", with URI **/c/en/toast**, can be found at: http://conceptnet5.media.mit.edu/data/5.1/c/en/toast
 
 You can set the following GET arguments to modify the returned results:
 
