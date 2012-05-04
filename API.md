@@ -16,7 +16,7 @@ You can set the following GET arguments to modify the returned results:
 
 To get the 6th through 10th highest-weight edges for "toast", you could go to: http://conceptnet5.media.mit.edu/data/5.1/c/en/toast?offset=5&limit=5
 
-To get 50 facts about bagels, including when "bagel" appears in phrases such as "onion bagel": http://conceptnet5.media.mit.edu/data/5.1/search?text=bagel
+To see 50 statements submitted by user "rspeer", go to: http://conceptnet5.media.mit.edu/data/5.1/s/contributor/omcs/rspeer
 
 ## Search
 The base URL for searching is http://conceptnet5.media.mit.edu/data/5.1/search. You add GET arguments to this to specify what to search for.
@@ -33,8 +33,12 @@ The following arguments are supported:
 * **features**=*str*: Takes in a feature string (an assertion with one open slot), and returns edges having exactly that string as one of their features. Look at the *features* field of returned results for examples.
 * **filter**=*core*|*core-assertions*: filter the returned results -- see "Filters" below.
 
-For example, to find 10 things that are parts of a car, you can do this:
+### Examples
+
+To find 10 things that are parts of a car, you can do this:
 http://conceptnet5.media.mit.edu/data/5.1/search?rel=/r/PartOf&end=/c/en/car&limit=10
+
+To get 50 facts about bagels, including when "bagel" appears in phrases such as "onion bagel": http://conceptnet5.media.mit.edu/data/5.1/search?text=bagel
 
 ## Result format
 The result is a JSON data structure containing:
