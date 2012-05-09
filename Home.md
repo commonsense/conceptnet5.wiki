@@ -11,6 +11,7 @@ Version 5.1 has a new, simpler representation of nodes and edges, making it suit
 
 ## Documentation on the corpus
 
+* [[Copying and sharing ConceptNet]]
 * [[Knowledge sources]]
 * [[Changelog]]
 * [[Known bugs]]
