@@ -1,4 +1,4 @@
-There are two methods for accessing data through the ConceptNet 5.1 API: **lookup** and **search**.
+There are three methods for accessing data through the ConceptNet 5.1 API: **lookup**, **search**, and **association**.
 * **Lookup** is for when you know the URI of an object in ConceptNet, and want to see a list of edges that include it.
 * **Search** finds a list of edges that match certain criteria.
 * **Association** is for finding concepts similar to a particular concept or a list of concepts.
@@ -75,14 +75,14 @@ Every term in the term list will be normalized according to the language you spe
 
 ### Examples
 
-To see 20 things that indicate happiness:
-http://conceptnet5.media.mit.edu/data/5.1/assoc/c/en/happy?limit=20
-
-To see 20 things *in English* that indicate happiness:
-http://conceptnet5.media.mit.edu/data/5.1/assoc/c/en/happy?limit=20&filter=/c/en
-
 To measure how similar cats and dogs are:
 http://conceptnet5.media.mit.edu/data/5.1/assoc/c/en/cat?filter=/c/en/dog&limit=1
+
+To see 20 terms with the most positive affect:
+http://conceptnet5.media.mit.edu/data/5.1/assoc/list/en/happy,sad@-1?limit=20
+
+To see 20 things *in English* with the most positive affect:
+http://conceptnet5.media.mit.edu/data/5.1/assoc/c/en/happy,sad@-1?limit=20&filter=/c/en
 
 To see terms associated with breakfast foods:
 http://conceptnet5.media.mit.edu/data/5.1/assoc/list/en/toast,cereal,juice,egg
