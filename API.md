@@ -1,6 +1,7 @@
 There are two methods for accessing data through the ConceptNet 5.1 API: **lookup** and **search**.
 * **Lookup** is for when you know the URI of an object in ConceptNet, and want to see a list of edges that include it.
 * **Search** finds a list of edges that match certain criteria.
+* **Association** is for finding concepts similar to a particular concept or a list of concepts.
 
 ## Lookup
 
@@ -55,3 +56,33 @@ The **filter** parameter lets you see only certain kinds of edges:
 * **filter=core-assertions**: We search for *edges* by default, and there can be many edges representing the same assertion. The **core-assertions** filter returns one result per assertion, whose weight is the total score of all the included edges. These are represented as virtual edges from the dataset **/d/conceptnet/5/combined-core**.
 
 We only create aggregated assertions in the ConceptNet 5 Core, and they are updated less frequently than the edge list.
+
+## Association
+The base URL is http://conceptnet5.media.mit.edu/data/5.1/assoc . This URL can be followed by:
+
+* A concept URI, in which case it will show you the most similar concepts to that concept.
+* A path of the form `/list/<language>/<term list>`, which finds the most similar concepts to a list of terms, as described below.
+
+You can set the following GET arguments to modify the returned results:
+
+* **limit**=*n*: change the number of results from the default of 10.
+* **filter**=*URI*: return only results that start with the given URI. For example, *filter=/c/en* returns results in English.
+
+### Term lists
+A term list is a comma-separated list of components. A component is a word or phrase in natural language, optionally followed by an @ sign and a weight, which changes the relative importance of that concept from its default of 1. For example, the term list "dog,dog food@0.5" counts an association with the phrase "dog food" half as much as it counts an association with "dog".
+
+Every term in the term list will be normalized according to the language you specify, so for example **/list/en/dogs** is the same as **/list/en/dog**.
+
+### Examples
+
+To see 20 things that indicate happiness:
+http://conceptnet5.media.mit.edu/data/5.1/assoc/c/en/happy?limit=20
+
+To see 20 things *in English* that indicate happiness:
+http://conceptnet5.media.mit.edu/data/5.1/assoc/c/en/happy?limit=20&filter=/c/en
+
+To measure how similar cats and dogs are:
+http://conceptnet5.media.mit.edu/data/5.1/assoc/c/en/cat?filter=/c/en/dog&limit=1
+
+To see terms associated with breakfast foods:
+http://conceptnet5.media.mit.edu/data/5.1/assoc/list/en/toast,cereal,juice,egg
