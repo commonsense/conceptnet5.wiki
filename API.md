@@ -82,7 +82,7 @@ To see 20 terms with the most positive affect:
 http://conceptnet5.media.mit.edu/data/5.1/assoc/list/en/happy,sad@-1?limit=20
 
 To see 20 things *in English* with the most positive affect:
-http://conceptnet5.media.mit.edu/data/5.1/assoc/c/en/happy,sad@-1?limit=20&filter=/c/en
+http://conceptnet5.media.mit.edu/data/5.1/assoc/list/en/happy,sad@-1?limit=20&filter=/c/en
 
 To see terms associated with breakfast foods:
 http://conceptnet5.media.mit.edu/data/5.1/assoc/list/en/toast,cereal,juice,egg
