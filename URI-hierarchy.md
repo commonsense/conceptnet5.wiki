@@ -35,7 +35,7 @@ The relation, start, and end are all represented in a bracketed list in the URI.
 The relation is either a language-independent **/r/** relation or a language-specific **/c/** concept. The start and end can be concepts or assertions. (They can even conceivably be relations, if we add an upper ontology describing how relations relate to each other.)
 
 ## Edge URIs
-Edges can differ in many ways, so unlike assertions, there's no compact decsription of the edge that is sufficiently smaller than the data structure for the edge itself.
+Edges can differ in many ways, so unlike assertions, there's no compact description of the edge that is sufficiently smaller than the data structure for the edge itself.
 
 Instead, we hash all the data that makes an edge unique, creating a URI such as **/e/d4983ab61dd4e4050b29377716fe37fa0704771b**. These URIs are a more compact way of deduplicating edges, and you can also sort by them to get a pseudorandom selection of edges.
 
