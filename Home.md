@@ -8,7 +8,7 @@ Version 5.1 has a new, simpler representation of nodes and edges, making it suit
 * [[Relations]] - Each assertion has a relation. These are the kinds of relations we're using so far, and what they mean.
 * [[Web API|API]]
 * [[Downloading]]
-* [[Running your own copy]] using Solr
+* [[Running your own copy]] using Solr and Python
 
 ## Documentation on the corpus
 
