@@ -1,6 +1,6 @@
 ## ConceptNet 5.1
 
-Version 5.1 has a new, simpler representation of nodes and edges than ConceptNet 4.0 or 5.0, making it suitable to represent ConceptNet 5 with downloadable flat files.
+Version 5.1 has a new, simpler representation of nodes and edges than ConceptNet 4.0 or 5.0, making it suitable to represent ConceptNet 5 with downloadable flat files and efficient search indexes.
 
 The current version, 5.1.1, is an incremental update that maintains full API compatibility with 5.1.
 
