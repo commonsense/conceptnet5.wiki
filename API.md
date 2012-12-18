@@ -9,9 +9,9 @@ To look up an object by its [[URI|URI hierarchy]], go to http://conceptnet5.medi
 
 You can set the following GET arguments to modify the returned results:
 
-* **limit**=*n*: change the number of results from the default of 50.
-* **offset**=*n*: skip the first *n* results.
-* **filter**=*core*|*core-assertions*: filter the returned results -- see "Filters" below.
+* **limit** = *n*: change the number of results from the default of 50.
+* **offset** = *n*: skip the first *n* results.
+* **filter** = *core* or *core-assertions*: filter the returned results -- see "Filters" below.
 
 ### Examples
 
@@ -23,16 +23,16 @@ To see 50 statements submitted by user "rspeer", go to: http://conceptnet5.media
 The base URL for searching is http://conceptnet5.media.mit.edu/data/5.1/search. You add GET arguments to this to specify what to search for.
 
 The following arguments are supported:
-* {**id, uri, rel, start, end, context, dataset, license**}=*URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields]] start with the given path.
-* **nodes**=*URI*: returns edges whose **rel**, **start**, or **end** start with the given URI.
-* {**startLemmas, endLemmas, relLemmas**}=*word*: returns edges containing the given lemmatized word anywhere in their **start**, **end**, or **rel** respectively.
-* **text**=*word*: matches any of **startLemmas**, **endLemmas**, or **relLemmas**.
-* **surfaceText**=*word*: matches edges with the given word in their surface text. The word is *not* lemmatized, but it is a case-insensitive match.
-* **minWeight**=*weight*: filters for edges whose weight is at least *weight*.
-* **limit**=*n*: change the number of results from the default of 50.
-* **offset**=*n*: skip the first *n* results.
-* **features**=*str*: Takes in a feature string (an assertion with one open slot), and returns edges having exactly that string as one of their features. Look at the *features* field of returned results for examples.
-* **filter**=*core*|*core-assertions*: filter the returned results -- see "Filters" below.
+* { **id**, **uri**, **rel**, **start**, **end**, **context**, **dataset**, **license** } = *URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields]] start with the given path.
+* **nodes** = *URI*: returns edges whose **rel**, **start**, or **end** start with the given URI.
+* { **startLemmas**, **endLemmas**, **relLemmas** } = *word*: returns edges containing the given lemmatized word anywhere in their **start**, **end**, or **rel** respectively.
+* **text** = *word*: matches any of **startLemmas**, **endLemmas**, or **relLemmas**.
+* **surfaceText** = *word*: matches edges with the given word in their surface text. The word is *not* lemmatized, but it is a case-insensitive match.
+* **minWeight** = *weight*: filters for edges whose weight is at least *weight*.
+* **limit** = *n*: change the number of results from the default of 50.
+* **offset** = *n*: skip the first *n* results.
+* **features** = *str*: Takes in a feature string (an assertion with one open slot), and returns edges having exactly that string as one of their features. Look at the *features* field of returned results for examples.
+* **filter** = *core* or *core-assertions*: filter the returned results -- see "Filters" below.
 
 ### Examples
 
@@ -65,8 +65,8 @@ The base URL is http://conceptnet5.media.mit.edu/data/5.1/assoc . This URL can b
 
 You can set the following GET arguments to modify the returned results:
 
-* **limit**=*n*: change the number of results from the default of 10.
-* **filter**=*URI*: return only results that start with the given URI. For example, *filter=/c/en* returns results in English.
+* **limit** = *n*: change the number of results from the default of 10.
+* **filter** = *URI*: return only results that start with the given URI. For example, *filter=/c/en* returns results in English.
 
 ### Term lists
 A term list is a comma-separated list of components. A component is a word or phrase in natural language, optionally followed by an @ sign and a weight, which changes the relative importance of that concept from its default of 1. For example, the term list "dog,dog food@0.5" counts an association with the phrase "dog food" half as much as it counts an association with "dog".
