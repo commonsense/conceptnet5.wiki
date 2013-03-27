@@ -9,3 +9,8 @@ Conceptnet5 contains assertions from several different sources.
 3) After we hace created all of the flat_json, solr_json, and csv files, we now build the core.  The core is the concatenation of all the individual csv files, with aggregated weights.  So this takes all of the csv files and appends them to one big file. But if for example the assertion "Dog isA Mammal" is seen 50 times, from several different csvs, it will only appear once in the core, but with a weight equal to the sum off the weights from all those individual entries.  So if we saw it 50x each with a weight of 1, the core would have it once with a weight of 50.  
 
 This process is handled by the flat_assertions.py script.  
+
+4) The next step is to package up all the created files.  I create a folder called conceptnet5_output_(Date), then I place inside of this folder, 3 tar.bz2's one for the solr data, one for the json data, and another for the .csv data.  I also create an Md5checksum at this point, so that other people, when downloading the data can verify that it has downloaded correctly.
+
+5) Post data to be available for download.  I copy over the entire conceptnet5_output_(Date) folder to:
+@salmon:/var/www/conceptnet5/downloads$ 
