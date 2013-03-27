@@ -1,16 +1,22 @@
 Conceptnet 5 BuildProcess:
 
-Conceptnet5 contains assertions from several different sources.  
+This document describes the process of taking all the assertions from Conceptnet5's different sources and converting them to a common format, aggregating them, packaging them, and placing them in the correct location for download.  
 
+Steps:
+
+**Makefile command:  make data_sources**
 1)The first step of the build process is to convert all of these sources into the conceptnet5 format.  Each individual source file has a python script that does this.  This first step outputs assertions in both a json format and a solr format.  The outputted files take the assertions from the raw data folders and place the json and solr formatted files in the data folders.  
 
 2) The next step is to create the CSV versions of the data.  The CSV's are more compressed than the JSON files, with one assertion on each line.  There is a python script called flatten_json_to_csv in the scripts directory.  This creates CSV files in all of the data directories.  
 
+**Makefile command:  make core**
 3) After we hace created all of the flat_json, solr_json, and csv files, we now build the core.  The core is the concatenation of all the individual csv files, with aggregated weights.  So this takes all of the csv files and appends them to one big file. But if for example the assertion "Dog isA Mammal" is seen 50 times, from several different csvs, it will only appear once in the core, but with a weight equal to the sum off the weights from all those individual entries.  So if we saw it 50x each with a weight of 1, the core would have it once with a weight of 50.  
 
 This process is handled by the flat_assertions.py script.  
 
+**Makefile command:  make package_all**
 4) The next step is to package up all the created files.  I create a folder called conceptnet5_output_(Date), then I place inside of this folder, 3 tar.bz2's one for the solr data, one for the json data, and another for the .csv data.  I also create an Md5checksum at this point, so that other people, when downloading the data can verify that it has downloaded correctly.
 
+**Makefile command:  make post_data**
 5) Post data to be available for download.  I copy over the entire conceptnet5_output_(Date) folder to:
 @salmon:/var/www/conceptnet5/downloads$ 
