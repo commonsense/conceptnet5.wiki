@@ -7,3 +7,5 @@ Conceptnet5 contains assertions from several different sources.
 2) The next step is to create the CSV versions of the data.  The CSV's are more compressed than the JSON files, with one assertion on each line.  There is a python script called flatten_json_to_csv in the scripts directory.  This creates CSV files in all of the data directories.  
 
 3) After we hace created all of the flat_json, solr_json, and csv files, we now build the core.  The core is the concatenation of all the individual csv files, with aggregated weights.  So this takes all of the csv files and appends them to one big file. But if for example the assertion "Dog isA Mammal" is seen 50 times, from several different csvs, it will only appear once in the core, but with a weight equal to the sum off the weights from all those individual entries.  So if we saw it 50x each with a weight of 1, the core would have it once with a weight of 50.  
+
+This process is handled by the flat_assertions.py script.  
