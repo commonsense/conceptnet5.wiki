@@ -46,3 +46,5 @@ curl "http://burgundy.media.mit.edu:8983/solr/select?q=*:*"
 This is the delete command we issue through make:
 
  curl "http://salmon.media.mit.edu:8983/solr/update?commit=true" -H "Content-Type: text/xml" --data-binary  '<delete><query>*:*</query></delete>'
+
+hello
