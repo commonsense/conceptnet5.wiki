@@ -41,4 +41,5 @@ http://wiki.apache.org/solr/UpdateXmlMessages#Updating_a_Data_Record_via_curl
 
 
 **Makefile command:  make upload_solr_***
+
 7) Uploads the new solr build files to the given solr index.  Make sure that the old solr index is cleared out first. 
