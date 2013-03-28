@@ -1,6 +1,6 @@
 Conceptnet 5 BuildProcess:
 
-This document describes the process of taking all the assertions from Conceptnet5's different sources and converting them to a common format, aggregating them, packaging them, and placing them in the correct location for download.  
+This document describes the process of taking all the assertions from Conceptnet5's different sources and converting them to a common format, aggregating them, packaging them, and placing them in the correct location for download.  Currently each source has its own directory containing a folder called raw_data and a folder called data, and a makefile and script.  The raw_data file contains all the information from that data source in its own format. After it is build, the data folder will contain all the conceptnet5 data from that source, in json, solr_json, and csv format.  The main directory also have a folder called data, this contains the core, which is an aggregated version of all the smaller csv files. 
 
 **How to run any of these steps:**
 
