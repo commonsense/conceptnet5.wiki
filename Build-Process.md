@@ -2,6 +2,10 @@ Conceptnet 5 BuildProcess:
 
 This document describes the process of taking all the assertions from Conceptnet5's different sources and converting them to a common format, aggregating them, packaging them, and placing them in the correct location for download.  
 
+How to run any of these steps.  All of these commands are found in the make file and can be run by running make _whatever_.  But some of these steps can take up to several hours.  If you do not want to stay connected for several hours, then use make_runner.sh.  This script will run any of the make commands using nohup so that you can terminate your ssh connection and the process will continue to run.  An example usage would be:
+
+./make_runner.sh all
+
 Steps:
 
 **Makefile command:  make data_sources**
