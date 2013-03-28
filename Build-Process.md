@@ -20,7 +20,22 @@ This process is handled by the flat_assertions.py script.
 
 4) The next step is to package up all the created files.  I create a folder called conceptnet5_output_(Date), then I place inside of this folder, 3 tar.bz2's one for the solr data, one for the json data, and another for the .csv data.  I also create an Md5checksum at this point, so that other people, when downloading the data can verify that it has downloaded correctly.
 
-**Makefile command:  make post_data**
+!!!!
+The above steps are all handled by make all at the moment.  The steps below exist in the make file, but are run manually.
+!!!
+
+**Makefile command:  make export_output_for_download**
 
 5) Post data to be available for download.  I copy over the entire conceptnet5_output_(Date) folder to:
 @salmon:/var/www/conceptnet5/downloads$ 
+
+
+**Makefile command:  make clear_solr_***
+
+6) 
+# http://wiki.apache.org/solr/FAQ#How_can_I_delete_all_documents_from_my_index.3F
+# http://wiki.apache.org/solr/UpdateXmlMessages#Updating_a_Data_Record_via_curl
+ 
+ #curl "http://burgundy.media.mit.edu:8983/solr/select?q=*:*"
+
+ curl "http://salmon.media.mit.edu:8983/solr/update?commit=true" -H "Content-Type: text/xml" --data-binary  '<delete><query>*:*</query></delete>'
