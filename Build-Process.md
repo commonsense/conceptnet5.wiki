@@ -28,8 +28,7 @@ This process is handled by the flat_assertions.py script.
 
 !!!!
 
-The above steps are all handled by make all at the moment.  The steps below exist in the make file, but are run manually.
-
+The above steps are all handled by make all at the moment.  The steps below exist in the make file, but are not run when make all is run, and must be run separately.
 !!!!
 
 **Makefile command:  make export_output_for_download**
