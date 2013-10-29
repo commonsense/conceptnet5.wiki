@@ -4,7 +4,7 @@ The ConceptNet 5 server comes in three pieces: the main index in Apache Solr, a 
 
 Our Solr environment is packaged up at:
 
-http://conceptnet5.media.mit.edu/downloads/20120501/conceptnet5-solr-config.tar.gz
+http://conceptnet5.media.mit.edu/downloads/current/
 
 You should be able to unpack that and run "java -jar start.jar" to get
 a server, and then use the included "import-solr-json.sh" to load the
