@@ -1,4 +1,4 @@
-# Common relations in ConceptNet 5
+# Relations in ConceptNet 5
 
 In ConceptNet 5.2, we define a set of relations that can apply to text in any language. The relations are given canonical, camel-cased English names in the `/r/` namespace, such as `/r/PartOf`.
 
@@ -29,4 +29,6 @@ Some common relations:
 | /r/TranslationOf | A and B are concepts (or assertions) in different languages, and overlap in meaning in such a way that they can be considered translations of each other. (This cannot, of course be taken as an exact equivalence.)
 | /r/DefinedAs | A and B overlap considerably in meaning, and B is a more explanatory version of A. (This is similar to TranslationOf, but within one language.)
 
-All of these relations can be prefixed 
+## Negative relations
+
+All of these relations can be prefixed with "Not" to express a negative assertion, such as `/r/NotIsA` `/c/en/mammal` `/c/en/plant`.
