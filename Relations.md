@@ -11,9 +11,9 @@ Some common relations:
 | /r/RelatedTo | The most general relation. There is some positive relationship between A and B, but ConceptNet can't determine what that relationship is based on the data. This was called "ConceptuallyRelatedTo" in ConceptNet 2 through 4.
 | /r/IsA | A is a subtype or a specific instance of B; every A is a B. (We do not make the type-token distinction, because people don't usually make that distinction.) This is the *hyponym* relation in WordNet. | `/r/IsA` `/c/en/car` `/c/en/vehicle` ; `/r/IsA` `/c/en/chicago` `/c/en/city`
 | /r/PartOf | A is a part of B. This is the *meronym* relation in WordNet. | `/r/PartOf` `/c/en/gearshift` `/c/en/car`
-| /r/HasA | B belongs to A, either as an inherent part or due to a social construct of possession. HasA is often the reverse of PartOf. | `/r/HasA` 
-| /r/UsedFor | A is used for B; the purpose of A is B. |
-| /r/CapableOf | Something that A can typically do is B. |
+| /r/HasA | B belongs to A, either as an inherent part or due to a social construct of possession. HasA is often the reverse of PartOf. | `/r/HasA` `/c/en/bird` `/c/en/wing` ; `/r/HasA` `/c/en/pen` `/c/en/ink`
+| /r/UsedFor | A is used for B; the purpose of A is B. | `/r/UsedFor` `/c/en/bridge` `/c/en/cross_water`
+| /r/CapableOf | Something that A can typically do is B. | `/r/CapableOf` `/c/en/knife` `/c/en/cut`
 | /r/AtLocation | A is a typical location for B, or A is the inherent location of B. Some instances of this would be considered meronyms in WordNet. | `/r/AtLocation` `/c/en/butter` `/c/en/refrigerator`; `/r/AtLocation` `/c/en/boston` `/c/en/massachusetts`
 | /r/Causes | A and B are events, and it is typical for A to cause B. |
 | /r/HasSubevent | A and B are events, and B happens as a subevent of A. |
