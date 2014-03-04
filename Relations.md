@@ -1,35 +1,32 @@
-ConceptNet 5, unlike previous versions, has an open domain of relations. This allows us to express all kinds of useful information, but creates a new issue with data sparsity. Many of our sources give us very similar relations using different terminology.
+# Common relations in ConceptNet 5
 
-## Interlingual relations
+In ConceptNet 5.2, we define a set of relations that can apply to text in any language. The relations are given canonical, camel-cased English names in the `/r/` namespace, such as `/r/PartOf`.
 
-ConceptNet has a set of interlingual relations. Their URIs start with `/relation`, and per tradition they are given a descriptive name in CamelCased English text, unless there's a compelling RDF name to use. These relations are presumed to be able to apply to concepts in many languages.
+The set of possible relations is chosen to capture common, informative patterns from our various data sources. It may expand in future minor versions of ConceptNet 5.
 
-- `/relation/IsA`: the hypernym relation. When something is an *arg1*, it is an *arg2*.
-  - `/relation/InstanceOf`: *arg1* is a single instance of *arg2*. We consider this a subtype of `IsA`, and we also align it with the Semantic Web relation `rdf:type`.
-- `/relation/PartOf`: *arg1* is, or can be, an integral part of *arg2*.
-- `/relation/DirectObjectOf`: A lexical relationship, specifying that *arg1* can be the object of the verb *arg2*.
-  - Often implies other semantic relationships, but this is the job of a learning rule to discover.
-  - Indirect objects are more fiddly and language specific: `/concept/en/to` would be an example of where to find indirect objects.
-- `/relation/SubjectOf`: A lexical relationship, specifying that *arg1* can be the subject of the verb *arg2*.
-- `/relation/HasProperty`: *arg2* describes a property that *arg1* has.
-- `/relation/HasPrerequisite`: In order to do *arg1*, you need *arg2*.
-- `/relation/TranslationOf`: *arg1* and *arg2* are words in different languages that often refer to the same concept. (Particularly useful if word senses are involved.)
+Some common relations:
 
-## Concepts are relations
+| Relation URI | Description | Examples
+| ------------ | ----------- | --------
+| /r/RelatedTo | The most general relation. There is some positive relationship between A and B, but ConceptNet can't determine what that relationship is based on the data. This was called "ConceptuallyRelatedTo" in ConceptNet 2 through 4.
+| /r/IsA | A is a subtype or a specific instance of B; every A is a B. (We do not make the type-token distinction, because people don't usually make that distinction.) This is the *hyponym* relation in WordNet. | `/r/IsA` `/c/en/car` `/c/en/vehicle` ; `/r/IsA` `/c/en/chicago` `/c/en/city`
+| /r/PartOf | A is a part of B. This is the *meronym* relation in WordNet. | `/r/PartOf` `/c/en/gearshift` `/c/en/car`
+| /r/HasA | B belongs to A, either as an inherent part or due to a social construct of possession. HasA is often the reverse of PartOf.
+| /r/UsedFor | A is used for B; the purpose of A is B. |
+| /r/CapableOf | Something that A can typically do is B. |
+| /r/AtLocation | A is a typical location for B, or A is the inherent location of B. Some instances of this would be considered meronyms in WordNet. | `/r/AtLocation` `/c/en/tree` `/c/en/forest`; `/r/AtLocation` `/c/en/boston` `/c/en/massachusetts`
+| /r/Causes | A and B are events, and it is typical for A to cause B. |
+| /r/HasSubevent | A and B are events, and B happens as a subevent of A. |
+| /r/HasFirstSubevent | A is an event that begins with subevent B. |
+| /r/HasLastSubevent | A is an event that concludes with subevent B. |
+| /r/HasPrerequisite | Before A can happen, B needs to happen. |
+| /r/HasProperty | A has B as a property; A can be described as B. |
+| /r/MotivatedByGoal | Someone does A because they want result B; A is a step toward accomplishing the goal B.
+| /r/Desires | A is a conscious entity that typically wants B. |
+| /r/Synonym | A and B have very similar meanings. This is the *synonym* relation in WordNet as well. | 
+| /r/Antonym | A and B are opposites in some relevant way, such as being opposite ends of a scale, or fundamentally similar things with a key difference between them. Counterintuitively, two concepts must be quite similar before people consider them antonyms. This is the *antonym* relation in WordNet as well. | `/r/Antonym` `/c/en/black` `/c/en/white`; `/r/Antonym` `/c/en/hot` `/c/en/cold`
+| /r/DerivedFrom | A is a word or phrase that appears within B and contributes to B's meaning. | `/r/DerivedFrom` `/c/en/pocketbook` `/c/en/book`
+| /r/TranslationOf | A and B are concepts (or assertions) in different languages, and overlap in meaning in such a way that they can be considered translations of each other. (This cannot, of course be taken as an exact equivalence.)
+| /r/DefinedAs | A and B overlap considerably in meaning, and B is a more explanatory version of A. (This is similar to TranslationOf, but within one language.)
 
-In addition to interlingual relations, a concept in any language can be used as a relation.
-
-Some of these are prepositions: `/concept/en/in` expresses that a possible location of arg1 is "in" arg2. Many preposition relations are more specific versions of `/relation/AtLocation`.
-
-Others are phrases containing a verb, modifiers, and possibly a preposition. ReVerb is designed to extract these. Examples:
-
-- `/concept/en/be_city_in`
-- `/concept/en/be_different_from`
-- `/concept/en/also_speaks`
-
-## Relations that should be connected
-
-- `/concept/en/be_part_of` and `/relation/PartOf`
-- `/concept/en/be_different_from` (from ReVerb) and `/concept/en/be_not` (from Verbosity)
-- Anything with an adverb that doesn't change its polarity:
-  - `/concept/en/be_recently_acquire_by` can become `/concept/en/be_acquire_by`, as an example
+All of these relations can be prefixed 
