@@ -60,4 +60,11 @@ Instead, we hash all the data that makes an edge unique, creating a URI such as 
 
 To make an edge URI, create a list containing the assertion URI, the context, and the list of conjoined sources that justify the edge in alphabetical order, and separate all their URIs with spaces, giving a string like `/a/[/r/UsedFor/,/c/en/book/,/c/en/learn/] /ctx/all /s/activity/omcs/omcs1,_possibly_free_text /s/contributor/omcs/annedog`. Then take the SHA-1 hexadecimal digest of this string.
 
-See the `make_edge` function in [edges.py](https://github.com/commonsense/conceptnet5/blob/solr/conceptnet5/edges.py) for an implementation.
+See the `make_edge` function in [edges.py](https://github.com/commonsense/conceptnet5/blob/master/conceptnet5/edges.py) for an implementation.
+
+### Source code
+
+Code for working with URIs in general: https://github.com/commonsense/conceptnet5/blob/master/conceptnet5/uri.py
+
+Code for working with concept names in particular languages:
+https://github.com/commonsense/conceptnet5/blob/master/conceptnet5/nodes.py
