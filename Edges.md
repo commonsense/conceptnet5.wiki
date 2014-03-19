@@ -1,4 +1,4 @@
-> *Version info*: The properties of edges have remained the same in ConceptNet 5.0, 5.1, and 5.2. ConceptNet 5.2 added the ability for assertions themselves to be expressed in the same format as edges.
+> *Version info*: The properties of edges have remained the same in ConceptNet 5.1 and 5.2. ConceptNet 5.2 added the ability for assertions themselves to be expressed in the same format as edges.
 
 An edge is a unit of knowledge in ConceptNet. It tells us a particular relation between concepts, according to a particular source. (See [[Relations]].)
 
