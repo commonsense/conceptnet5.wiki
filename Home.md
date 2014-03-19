@@ -4,40 +4,20 @@ ConceptNet is a multilingual knowledge base, representing words and phrases that
 
 ### Knowledge base documentation
 
-* [[Edges]] and the information they represent
-* [[Relations]] - Each assertion has a relation. These are the kinds of relations we're using so far, and what they mean.
-* [[Web API|API]]
-* [[Downloading]]
-* [[Running your own copy]] using Solr and Python
+* [[Edges]] - The basic units of knowledge in ConceptNet and what they represent.
+* [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
+* [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
+* [[Web API|API]] - A quick way to get started with ConceptNet 5, this REST API lets you query the knowledge about any node in ConceptNet, and even make some inferences about which nodes are related.
+* [[Running your own copy]] - How to set up a local copy of the ConceptNet API using Solr and Python.
+* [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
 
 Pages that may need to be updated:
 
 * [[Graph structure]]
 * [[URI hierarchy]] - how we know what `/c/en/coffee` means
-* [[Copying and sharing ConceptNet]]
 
 Pages that seriously need to be updated:
 
 * [[Knowledge sources]]
 * [[Changelog]]
 * [[Known bugs]]
-
-
-### Version info
-
-ConceptNet 5.2 is [available for download](http://conceptnet5.media.mit.edu/downloads/20130917/) and [accessible over the Web](http://conceptnet5.media.mit.edu).
-
-Here are the major changes:
-
-* The set of knowledge sources has changed. [JMdict](http://www.csse.monash.edu.au/~jwb/jmdict.html) is in. ReVerb is out, because we couldn't filter it well enough.
-* Some bugs in building from existing sources were fixed.
-* ConceptNet can now be built from its raw data using a Makefile. (See [[Building from the Makefile]])
-* The code comes with everything you need to build and query "assoc spaces" -- vector spaces representing semantic connections between concepts -- thanks to the open-source release of [assoc_space](https://github.com/LuminosoInsight/assoc-space) by Luminoso.
-* The API now returns one result per assertion, even if that assertion comes from multiple sources.
-* Because of that, the representation of knowledge sources has changed. The sources used to be lists of reasons that an assertion got added, and each one implicitly represented a conjunction. The "sources" field in the API now always contains one element for each assertion, and that element contains the full AND-OR tree of sources.
-
-## ConceptNet 5.1 documentation (may need to be updated)
-
-Version 5.1 has a new, simpler representation of nodes and edges than ConceptNet 4.0 or 5.0, making it suitable to represent ConceptNet 5 with downloadable flat files and efficient search indexes.
-
-The current version, 5.1.1, is an incremental update that maintains full API compatibility with 5.1.
