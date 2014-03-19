@@ -5,19 +5,19 @@ ConceptNet is a multilingual knowledge base, representing words and phrases that
 ### Knowledge base documentation
 
 * [[Edges]] - The basic units of knowledge in ConceptNet and what they represent.
+* [[URI hierarchy]] - how we know what `/c/en/coffee` means
 * [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
-* [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
+* [[Changelog]], up to and including version 5.2.1 (2014 March 19)
+
+### Using ConceptNet
+
 * [[Web API|API]] - A quick way to get started with ConceptNet 5, this REST API lets you query the knowledge about any node in ConceptNet, and even make some inferences about which nodes are related.
+* [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
 * [[Running your own copy]] - How to set up a local copy of the ConceptNet API using Solr and Python.
 * [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
 
-Pages that may need to be updated:
+### Pages that seriously need to be updated
 
 * [[Graph structure]]
-* [[URI hierarchy]] - how we know what `/c/en/coffee` means
-
-Pages that seriously need to be updated:
-
 * [[Knowledge sources]]
-* [[Changelog]]
 * [[Known bugs]]
