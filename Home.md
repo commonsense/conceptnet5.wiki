@@ -1,8 +1,33 @@
-## ConceptNet 5.2
+## ConceptNet 5
 
-ConceptNet 5.2 is now [available for download](http://conceptnet5.media.mit.edu/downloads/20130917/) and [accessible over the Web](http://conceptnet5.media.mit.edu).
+ConceptNet is a multilingual knowledge base, representing words and phrases that people use and the common-sense relationships between them. The knowledge in ConceptNet is collected from a variety of resources, including crowd-sourced resources (such as Wiktionary and Open Mind Common Sense), games with a purpose (such as Verbosity and nadya.jp), and expert-created resources (such as WordNet and JMDict).
 
-Most of the 5.1 documentation still applies. Here are the major changes:
+### Knowledge base documentation
+
+* [[Edges]] and the information they represent
+* [[Relations]] - Each assertion has a relation. These are the kinds of relations we're using so far, and what they mean.
+* [[Web API|API]]
+* [[Downloading]]
+* [[Running your own copy]] using Solr and Python
+
+Pages that may need to be updated:
+
+* [[Graph structure]]
+* [[URI hierarchy]] - how we know what `/c/en/coffee` means
+* [[Copying and sharing ConceptNet]]
+
+Pages that seriously need to be updated:
+
+* [[Knowledge sources]]
+* [[Changelog]]
+* [[Known bugs]]
+
+
+### Version info
+
+ConceptNet 5.2 is [available for download](http://conceptnet5.media.mit.edu/downloads/20130917/) and [accessible over the Web](http://conceptnet5.media.mit.edu).
+
+Here are the major changes:
 
 * The set of knowledge sources has changed. [JMdict](http://www.csse.monash.edu.au/~jwb/jmdict.html) is in. ReVerb is out, because we couldn't filter it well enough.
 * Some bugs in building from existing sources were fixed.
@@ -16,23 +41,3 @@ Most of the 5.1 documentation still applies. Here are the major changes:
 Version 5.1 has a new, simpler representation of nodes and edges than ConceptNet 4.0 or 5.0, making it suitable to represent ConceptNet 5 with downloadable flat files and efficient search indexes.
 
 The current version, 5.1.1, is an incremental update that maintains full API compatibility with 5.1.
-
-* [[Graph structure]]
-* [[Fields]] of information represented on each edge
-* [[URI hierarchy]] - how we know what `/c/en/coffee` means
-* [[Relations]] - Each assertion has a relation. These are the kinds of relations we're using so far, and what they mean.
-* [[Web API|API]]
-* [[Downloading]]
-* [[Running your own copy]] using Solr and Python
-
-## Documentation on the corpus
-
-* [[Copying and sharing ConceptNet]]
-* [[Knowledge sources]]
-* [[Changelog]]
-* [[Known bugs]]
-
-## Development
-
-* [[TODO]]
-* [[Learning machinery we need]]
