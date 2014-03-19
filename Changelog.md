@@ -1,4 +1,4 @@
-## ConceptNet 5.2.1 (2014 March 19)
+### ConceptNet 5.2.1 (2014 March 19)
 
 5.2.1 is a significant revision to the code that builds ConceptNet, but it retains the same representation and almost all of the same knowledge as 5.2.0. The cases where they differ are largely due to bugs that were discovered in the refactor.
 
@@ -6,7 +6,7 @@
 * Removed a fair amount of dead code.
 * Added test cases that cover most of the code; removed tests for 5.0 that clearly wouldn't work anymore.
 
-## ConceptNet 5.2 (2013 September 17)
+### ConceptNet 5.2 (2013 September 17)
 
 * The set of knowledge sources has changed. [JMdict](http://www.csse.monash.edu.au/~jwb/jmdict.html) is in. ReVerb is out, because we couldn't filter it well enough.
 * Some bugs in building from existing sources were fixed.
@@ -15,7 +15,7 @@
 * The API now returns one result per assertion, even if that assertion comes from multiple sources.
 * Because of that, the representation of knowledge sources has changed. The sources used to be lists of reasons that an assertion got added, and each one implicitly represented a conjunction. The "sources" field in the API now always contains one element for each assertion, and that element contains the full AND-OR tree of sources.
 
-## ConceptNet 5.1 (2012 April 30)
+### ConceptNet 5.1 (2012 April 30)
 
 Version 5.1 has a new, simpler representation of nodes and edges than ConceptNet 4.0 or 5.0, making it suitable to represent ConceptNet 5 with downloadable flat files and efficient search indexes.
 
@@ -26,7 +26,7 @@ Version 5.1 has a new, simpler representation of nodes and edges than ConceptNet
 
 ConceptNet 5.1.1 was an incremental update that maintains full API compatibility with 5.1.
 
-## ConceptNet 5.0 (2011 October 28)
+### ConceptNet 5.0 (2011 October 28)
 
 * First API for ConceptNet 5.
 * All assertions were reified as nodes, with edges for arguments. This turned out to be an ineffective representation.
