@@ -24,7 +24,13 @@ This is a representation of one edge of ConceptNet, along with its supporting in
 * [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
 * [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge represeentation.
 
-### Pages that seriously need to be updated
+### Getting help
+
+If you have a bug report or feature request for ConceptNet, please post it on our [GitHub issues page](https://github.com/commonsense/conceptnet5/issues).
+
+To get help using ConceptNet, and to get announcements of upgrades and API downtime, you should join the [conceptnet-users mailing list](https://groups.google.com/forum/#!forum/conceptnet-users).
+
+### Pages that need to be updated
 
 * [[Knowledge sources]]
 * [[Known bugs]]
