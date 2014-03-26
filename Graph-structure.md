@@ -1,4 +1,4 @@
-## Nodes and edges
+### Nodes and edges
 
 ConceptNet is a network of labeled nodes and edges, plus additional supporting information about these nodes and edges. The nodes, or **concepts**, are words, word senses, and short phrases, in a number of different languages. The edges are pieces of common-sense knowledge that connect these concepts to each other with a particular **relation**.
 
@@ -8,7 +8,7 @@ This diagram shows a single edge connecting two nodes:
 
 The strings `/c/en/car`, `/c/en/drive`, and `/r/UsedFor` are **URIs** of ConceptNet, described in greater detail on the [[URI hierarchy]] page.
 
-## Edge properties and sources
+### Edge properties and sources
 
 Each edge comes from a particular knowledge **source**, giving us a reason to believe it. The source also assigns a weight to the edge, indicating how important and informative that edge should be, and possibly a **surface text** that shows us how this fact of common-sense knowledge was originally expressed in natural language.
 
@@ -22,7 +22,7 @@ Sources can also include parsers and knowledge-extraction rules, which are usefu
 
 We would like to be able to learn, eventually, what the most and least reliable sources are, so we use these conjunction structures to assign credit appropriately.
 
-## Multiple edges can express the same assertion
+### Multiple edges can express the same assertion
 
 An **assertion** is the proposition expressed by a relation between two concepts.
 
@@ -32,7 +32,7 @@ Edges provide evidence than an assertion is true, but multiple different edges c
 
 ![Two edges expressing the same assertion](https://raw.githubusercontent.com/commonsense/conceptnet5/master/static/img/diagram_4.png)
 
-## Assertions as edges
+### Assertions as edges
 
 Often, we want to refer to assertions as single things, no matter how many edges are involved. We can represent an assertion in an *edge-like* form, using the same data structure as an edge.
 
@@ -40,7 +40,7 @@ The source of the assertion becomes the **disjunction** (an "or" node) of all of
 
 ![An assertion built from two edges](https://raw.githubusercontent.com/commonsense/conceptnet5/master/static/img/diagram_5.png)
 
-## Assertions as nodes
+### Assertions as nodes
 
 Assertions have URIs, much like concepts and relations do. In fact, its URI is built from the URIs of its concepts and relation.
 
@@ -56,7 +56,7 @@ This final diagram shows such a relation between assertions. (We've simplified t
 
 ![A TranslationOf relation between two assertions](https://raw.githubusercontent.com/commonsense/conceptnet5/master/static/img/diagram_7.png)
 
-## Further reading
+### Further information
 
 * See [[Edges]] for how edges and assertions are represented as data structures.
 * See [[URI hierarchy]] for how URIs are generated, and what information is embedded in them.
