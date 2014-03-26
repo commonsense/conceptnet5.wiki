@@ -59,5 +59,5 @@ This final diagram shows such a relation between assertions. (We've simplified t
 ## Further reading
 
 * See [[Edges]] for how edges and assertions are represented as data structures.
-* See [[URIs]] for how URIs are generated, and what information is embedded in them.
-* See [[Web API]] for one way to explore the assertions in ConceptNet.
+* See [[URI hierarchy]] for how URIs are generated, and what information is embedded in them.
+* See [[API]] for one way to explore the assertions in ConceptNet.
