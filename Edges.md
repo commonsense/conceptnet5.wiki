@@ -25,4 +25,4 @@ An edge (which can also be an assertion) contains the following fields:
 
 ### The double life of assertions
 
-On this page, we've looked at assertions as a kind of edge. Assertions can also be treated as a kind of node, which allows us to make assertions about assertions. See [[Nodes]].
+On this page, we've looked at assertions as a kind of edge. Assertions can also be treated as a kind of node, which allows us to make assertions about assertions. See [[Graph structure]].
