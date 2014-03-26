@@ -22,6 +22,7 @@ This is a representation of one edge of ConceptNet, along with its supporting in
 * [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
 * [[Running your own copy]] - How to set up a local copy of the ConceptNet API using Solr and Python.
 * [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
+* [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge represeentation.
 
 ### Pages that seriously need to be updated
 
