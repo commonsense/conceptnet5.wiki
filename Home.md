@@ -2,8 +2,15 @@
 
 ConceptNet is a multilingual knowledge base, representing words and phrases that people use and the common-sense relationships between them. The knowledge in ConceptNet is collected from a variety of resources, including crowd-sourced resources (such as Wiktionary and Open Mind Common Sense), games with a purpose (such as Verbosity and nadya.jp), and expert-created resources (such as WordNet and JMDict).
 
+### Example
+
+![An edge of ConceptNet plus its properties](https://raw.githubusercontent.com/commonsense/conceptnet5/master/static/img/diagram_3.png)
+
+This is a representation of one edge of ConceptNet, along with its supporting information. See [[Graph structure]] for more information.
+
 ### Knowledge base documentation
 
+* [[Graph structure]] - a visual introduction to how knowledge is represented in ConceptNet.
 * [[Edges]] - The basic units of knowledge in ConceptNet and what they represent.
 * [[URI hierarchy]] - how we know what `/c/en/coffee` means
 * [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
@@ -18,6 +25,5 @@ ConceptNet is a multilingual knowledge base, representing words and phrases that
 
 ### Pages that seriously need to be updated
 
-* [[Graph structure]]
 * [[Knowledge sources]]
 * [[Known bugs]]
