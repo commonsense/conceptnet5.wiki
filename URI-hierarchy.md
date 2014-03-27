@@ -1,5 +1,7 @@
 Every object in ConceptNet has a URI that is structured like a path, giving you a standard place to look it up. For example, the concept "common sense" in English has the URI `/c/en/common_sense`.
 
+> **Technicality**: The identifiers in ConceptNet are actually "IRIs", not "URIs", because they may contain Unicode characters. However, I have never encountered the term "IRI" outside of DBPedia's documentation, so let's keep using the more familiar term "URI".
+
 Most URIs are intended to be meaningful: if you look at a URI, you can tell what object it is, and if you look at an object you can tell what its URI is. The exception is edges, where the URI is a hash of all the information in the edge, whose only purpose is to ensure uniqueness.
 
 The different kinds of objects are distinguished by the first element of the path.
