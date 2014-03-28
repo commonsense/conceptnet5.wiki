@@ -12,17 +12,22 @@ This is a representation of one edge of ConceptNet, along with its supporting in
 
 * [[Graph structure]] - a visual introduction to how knowledge is represented in ConceptNet.
 * [[Edges]] - The basic units of knowledge in ConceptNet and what they represent.
-* [[URI hierarchy]] - how we know what `/c/en/coffee` means
+* [[URI hierarchy]] - how we know what a label such as `/c/en/coffee` means
 * [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
-* [[Changelog]], up to and including version 5.2.1 (2014 March 19)
 
 ### Using ConceptNet
 
 * [[Web API|API]] - A quick way to get started with ConceptNet 5, this REST API lets you query the knowledge about any node in ConceptNet, and even make some inferences about which nodes are related.
 * [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
+* [[Build process]] - How to build the ConceptNet data files, possibly after revising the code or adding a new data source.
 * [[Running your own copy]] - How to set up a local copy of the ConceptNet API using Solr and Python.
 * [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
-* [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge represeentation.
+
+### Details about the data
+
+* [[Changelog]], up to and including version 5.2.1 (2014 March 19)
+* [[JSON streams]] - a simple format for data exchange that ConceptNet uses heavily.
+* [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge representation.
 
 ### Getting help
 
