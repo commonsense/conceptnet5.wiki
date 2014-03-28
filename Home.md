@@ -38,4 +38,3 @@ To get help using ConceptNet, and to get announcements of upgrades and API downt
 ### Pages that need to be updated
 
 * [[Knowledge sources]]
-* [[Known bugs]]
