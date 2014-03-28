@@ -93,4 +93,31 @@ The `-j8` option tells it to run 8 processes in parallel. A higher or lower numb
 
 This parallelism is really valuable. It's like "map-reduce" but it's been possible for decades, and it doesn't require networked servers. It cuts down the build time from about a day to a few hours.
 
-### Building the assoc-space
+### What you get
+Here are some useful outputs of the build process:
+
+* `assertions/*.jsons`: [[JSON streams]] containing the data for all the assertions in ConceptNet.
+* `assertions/*.csv`: The same assertions in tabular text format. (The extension '.csv' originally stands for Comma-Separated Values, but frequently it is used to refer to tab-separated values as well, which is what these files contain.)
+* `edges/`: The individual edges that these assertions were built from.
+* `stats/`: Some text files that count the distribution of different languages, relations, and datasets in the built data.
+* `sw_map/`: Files in N-Triples format that connect ConceptNet URIs to equivalent Semantic Web resources.
+* `assoc/all.csv`: A tabular text file of just the concept-to-concept associations (plus additional 'negated concept' nodes that represent negative relations).
+* `solr/*.json`: All the assertions as documents that can be loaded into the Solr search engine, for quick lookup.
+
+### Optional: Building the assoc-space
+This step is complex and computationally expensive, so it's optional.
+
+One cool thing you can do with ConceptNet is discover generalized associations between sets of concepts, by representing concepts in a high-dimensional vector space. This is used in the [[API]], for example, and on that page you'll find some examples.
+
+The vector space is represented by a matrix. Its rows are labeled with a filtered subset of the concepts in ConceptNet, and its columns are 150 principal components of knowledge in ConceptNet. Therefore, each concept gets associated with a 150-dimensional vector. Concepts that are more strongly associated with one another will have vectors with a higher dot product.
+
+There's a separate package called [LuminosoInsight/assoc-space](https://github.com/LuminosoInsight/assoc-space) that builds this matrix from ConceptNet data.
+
+This package relies on Numpy and Scipy; your Python environment has to already have them installed, or have the tools necessary to compile them (such as development libraries for Python, BLAS linear algebra libraries, and C and Fortran compilers). As long as Numpy and Scipy are working, you can run this:
+
+```
+pip install assoc-space
+make build_assoc
+```
+
+The result will be a directory called `assoc-space-5.2` that can be loaded by the `assoc_space` package or by the Web API.
