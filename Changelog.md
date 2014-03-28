@@ -1,4 +1,4 @@
-### ConceptNet 5.2.1 (2014 March 19)
+### ConceptNet 5.2.1 (release candidate: 2014 March 28)
 
 5.2.1 is a significant revision to the code that builds ConceptNet, but it retains the same representation and almost all of the same knowledge as 5.2.0. The cases where they differ are largely due to bugs that were discovered in the refactor.
 
