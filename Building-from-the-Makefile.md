@@ -3,8 +3,8 @@
 To do a complete build of ConceptNet, you will need:
 
 * **Python 3.3** or later
-** While the ConceptNet code will run on Python 2.7, we don't recommend using it to build ConceptNet. ConceptNet makes very heavy use of Unicode, which is both more optimized and more correct in Python 3. On Python 2.7, you'll get slightly different data, and you'll get it slower.
-* **NLTK** 3.0a or later (see "Setting up your environment" below)
+    * While the ConceptNet code will run on Python 2.7, we don't recommend using it to build ConceptNet. ConceptNet makes very heavy use of Unicode, which is both more optimized and more correct in Python 3. On Python 2.7, you'll get slightly different data, and you'll get it slower.
+* **NLTK 3.0a** or later (see "Setting up your environment" below)
 * **Standard UNIX command-line tools**, including `make`, `curl`, `rsync`, `sed`, `sort`, `uniq`, and `cut`
 * 40 GB of free disk space
 * At least 10 GB of available RAM, if you are going to run the `build_assoc` step
