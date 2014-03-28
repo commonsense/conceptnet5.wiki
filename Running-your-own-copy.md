@@ -1,5 +1,9 @@
 The ConceptNet 5 server comes in three pieces: the main index in Apache Solr, a REST API that's served from Python, and a Web interface on top of that API.
 
+## Getting the Solr search data
+
+You'll need a Solr representation of the data in ConceptNet. You can either get it by running the [[build process]] on your computer, or by downloading the built Solr data from http://conceptnet5.media.mit.edu/downloads/current/. (Look for the filename with "solr" in it.)
+
 ## Setting up the index
 
 Our Solr environment is packaged up at:
