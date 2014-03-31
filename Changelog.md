@@ -10,7 +10,7 @@
 
 * The set of knowledge sources has changed. [JMdict](http://www.csse.monash.edu.au/~jwb/jmdict.html) is in. ReVerb is out, because we couldn't filter it well enough.
 * Some bugs in building from existing sources were fixed.
-* ConceptNet can now be built from its raw data using a Makefile. (See [[Building from the Makefile]])
+* ConceptNet can now be built from its raw data using a Makefile. (See [[Build process]])
 * The code comes with everything you need to build and query "assoc spaces" -- vector spaces representing semantic connections between concepts -- thanks to the open-source release of [assoc_space](https://github.com/LuminosoInsight/assoc-space) by Luminoso.
 * The API now returns one result per assertion, even if that assertion comes from multiple sources.
 * Because of that, the representation of knowledge sources has changed. The sources used to be lists of reasons that an assertion got added, and each one implicitly represented a conjunction. The "sources" field in the API now always contains one element for each assertion, and that element contains the full AND-OR tree of sources.
