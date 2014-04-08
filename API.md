@@ -15,7 +15,7 @@ You can set the following GET arguments to modify the returned results:
 
 * **limit** = *n*: change the number of results from the default of 50.
 * **offset** = *n*: skip the first *n* results.
-* **filter** = *core* or *core-assertions*: filter the returned results -- see "Filters" below.
+* **filter=core**: filter the returned results to only those in the ConceptNet 5 Core (no Creative Commons ShareAlike-licensed results).
 
 ### Examples
 
@@ -36,7 +36,7 @@ The following arguments are supported:
 * **limit** = *n*: change the number of results from the default of 50.
 * **offset** = *n*: skip the first *n* results.
 * **features** = *str*: Takes in a feature string (an assertion with one open slot), and returns edges having exactly that string as one of their features. Look at the *features* field of returned results for examples.
-* **filter** = *core* or *core-assertions*: filter the returned results -- see "Filters" below.
+* **filter=core**: filter the returned results to only those in the ConceptNet 5 Core (no Creative Commons ShareAlike-licensed results).
 
 ### Examples
 
@@ -52,14 +52,6 @@ The result is a JSON data structure containing:
 * **numFound**: an estimate of how many matches there are total.
 * **edges**: the list of edges. Each edge is a JSON data structure containing all the [[fields]] of a ConceptNet edge, as well as a **score**. The score is a combination of the absolute value of the edge weight
 and a factor for how good a match it is for your query, according to Solr. The results are sorted by descending score.
-
-### Filters
-The **filter** parameter lets you see only certain kinds of edges:
-
-* **filter=core**: Only get edges from the ConceptNet 5 Core (not from ShareAlike resources).
-* **filter=core-assertions**: We search for *edges* by default, and there can be many edges representing the same assertion. The **core-assertions** filter returns one result per assertion, whose weight is the total score of all the included edges. These are represented as virtual edges from the dataset **/d/conceptnet/5/combined-core**.
-
-We only create aggregated assertions in the ConceptNet 5 Core, and they are updated less frequently than the edge list.
 
 ## Association
 The base URL is http://conceptnet5.media.mit.edu/data/5.2/assoc . This URL can be followed by:
