@@ -1,10 +1,13 @@
-### ConceptNet 5.2.1 (release candidate: 2014 April 8)
+### ConceptNet 5.2.1 (2014 April 8)
 
-5.2.1 is a significant revision to the code that builds ConceptNet, but it retains the same representation and almost all of the same knowledge as 5.2.0. The cases where they differ are largely due to bugs that were discovered in the refactor.
+5.2.1 is a significant revision to the code that builds ConceptNet, but it retains mostly the same representation and almost all of the same knowledge as 5.2.0. The cases where they differ are largely due to bugs that were discovered in the refactor.
 
 * Reorganized much of the code for working with nodes and edges in ConceptNet.
 * Removed a fair amount of dead code.
 * Added test cases that cover most of the code; removed tests for 5.0 that clearly wouldn't work anymore.
+* Combined assertions (such as what the 5.2 API returns) keep track of their full list of sources and their first-seen dataset, so they can be searched like edges in 5.1.
+
+A change will be noticeable in the [[Web API|API]], because for a while it was serving the union of ConceptNet 5.1 and 5.2 data structures, with both separate edges and combined assertions. Now it is only serving the combined assertions. The results should be similar, but with less duplication.
 
 ### ConceptNet 5.2 (2013 September 17)
 
