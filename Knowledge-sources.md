@@ -1,8 +1,6 @@
 Here's a checklist of sources we include or may someday include when building ConceptNet 5.
 
-## Source checklist
-
-### Done
+## Current sources
 
   - OMCS English, Portuguese, Japanese, Dutch, Korean, French (ConceptNet 4)
   - OMCS Chinese
@@ -24,5 +22,5 @@ Here's a checklist of sources we include or may someday include when building Co
 - OpenCyc
 - Bahasa WordNet
 
-### Sources we probably can't use
+## Sources we probably can't use
 - EuroWordNet. It's under a very restrictive license, it seems.
