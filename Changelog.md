@@ -3,6 +3,7 @@
 5.2.1 is a significant revision to the code that builds ConceptNet, but it retains mostly the same representation and almost all of the same knowledge as 5.2.0. The cases where they differ are largely due to bugs that were discovered in the refactor.
 
 * Reorganized much of the code for working with nodes and edges in ConceptNet.
+* The code is now designed for Python 3 as its primary environment. A small amount of compatibility code makes sure that it will still run on Python 2.7 as well, but it will not necessarily get the same results from all Unicode operations.
 * Removed a fair amount of dead code.
 * Added test cases that cover most of the code; removed tests for 5.0 that clearly wouldn't work anymore.
 * Combined assertions (such as what the 5.2 API returns) keep track of their full list of sources and their first-seen dataset, so they can be searched like edges in 5.1.
