@@ -67,4 +67,4 @@ In this case we keep the word sense representations in their unmarked natural la
 
 It might look strange to name an English word sense in German, but we already have some word senses of non-English words named in English.
 
-When using machine learning to reason about different word senses, then, we would look at the auxiliary information of which datasets contain edges for which concepts. For example, "/c/en/country/n/an_area_outside_of_cities_and_towns" would only appear in "/d/wordnet/3", while "/c/en/country/n/gegend" would only appear in "/d/wiktionary/de/en".
+When using machine learning to reason about different word senses, then, we would look at the auxiliary information of which datasets contain edges for which concepts. For example, `/c/en/country/n/an_area_outside_of_cities_and_towns` would only appear in `/d/wordnet/3`, while `/c/en/country/n/gegend,_gebiet,_landstrich` would only appear in `/d/wiktionary/de/en`.
