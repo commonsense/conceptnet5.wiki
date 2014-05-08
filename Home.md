@@ -29,6 +29,10 @@ This is a representation of one edge of ConceptNet, along with its supporting in
 * [[JSON streams]] - a simple format for data exchange that ConceptNet uses heavily.
 * [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge representation.
 
+### Development
+
+* [[Design decisions]] to consider for version 5.3
+
 ### Getting help
 
 If you have a bug report or feature request for ConceptNet, please post it on our [GitHub issues page](https://github.com/commonsense/conceptnet5/issues).
