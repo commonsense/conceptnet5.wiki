@@ -1,3 +1,14 @@
+### ConceptNet 5.2.3 (2014 June 27)
+
+* Fix a typo in the Makefile that prevented it from downloading the initial raw data.
+* Enforce the rate limit in the API.
+* Merge in NLP code from `metanl`, instead of having it as an external dependency. The dependency is now on the simpler package `ftfy`.
+* Add a `MANIFEST.in` so that the necessary data can still be found after a `pip install` or `setup.py install`.
+
+### ConceptNet 5.2.2 (2014 April 16)
+
+* Fix the accidental omission of nadya.jp data.
+
 ### ConceptNet 5.2.1 (2014 April 8)
 
 5.2.1 is a significant revision to the code that builds ConceptNet, but it retains mostly the same representation and almost all of the same knowledge as 5.2.0. The cases where they differ are largely due to bugs that were discovered in the refactor.
