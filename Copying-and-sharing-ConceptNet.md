@@ -2,18 +2,18 @@ ConceptNet 5 comes largely from the hard work of hundreds of thousands of people
 
 ## Data license
 
-The complete data in ConceptNet is available under the Creative Commons
-Attribution-ShareAlike 4.0 license [CC-By-SA].
+The complete data in ConceptNet is available under the [Creative Commons
+Attribution-ShareAlike 4.0 license][CC-By-SA].
 
 Additionally, because we track the provenance of the data, you may extract and
 use a subset of its data under the Creative Commons Attribution 4.0 license
-[CC-By].
+[CC-By][CC-By].
 
-See [Sharing] for more information.
+See [Sharing][Sharing] for more information.
 
-[CC-By-SA] http://creativecommons.org/licenses/by-sa/4.0/
-[CC-By] http://creativecommons.org/licenses/by/4.0/
-[Sharing] https://github.com/commonsense/conceptnet5/wiki/Copying-and-sharing-ConceptNet
+[CC-By-SA]: http://creativecommons.org/licenses/by-sa/4.0/
+[CC-By]: http://creativecommons.org/licenses/by/4.0/
+[Sharing]: https://github.com/commonsense/conceptnet5/wiki/Copying-and-sharing-ConceptNet
 
 To give credit to ConceptNet, we suggest this text:
 
@@ -93,12 +93,12 @@ is simply credited to the pseudonym "verbosity".
 ### UMBEL
 
 UMBEL is available under a Creative Commons Attribution license. Here are
-UMBEL's license terms, adapted from [Umbel]:
+UMBEL's license terms, adapted from [Umbel's documentation][Umbel]:
 
-UMBEL and its documentation are the joint creative works of Structured Dynamics
-LLC [SD] and Ontotext AD [Ontotext], which grant free use rights thereto, only
-limited by the attribution terms described in the Creative Commons 3.0
-Attribution License [CC-By-3]. The copyrights to UMBEL and its documentation
+UMBEL and its documentation are the joint creative works of [Structured Dynamics
+LLC][SD] and [Ontotext AD][Ontotext], which grant free use rights thereto, only
+limited by the attribution terms described in the [Creative Commons 3.0
+Attribution License][CC-By-3]. The copyrights to UMBEL and its documentation
 remain the sole rights of Structured Dynamics LLC and Ontotext AD.
 
 The UMBEL Reference Concept Ontology is based on a faithful but reduced subset
@@ -110,21 +110,20 @@ Use and relations based on UMBEL may therefore not be an accurate
 representation of what might be obtained in working directly with the source
 Cyc or OpenCyc knowledge bases.
 
-[Umbel] http://umbel.org/resources/about/
-[SD] http://structureddynamics.com/
-[Ontotext] http://www.ontotext.com/index.html
-[CC-By-3] http://creativecommons.org/licenses/by/3.0/
+[Umbel]: http://umbel.org/resources/about/
+[SD]: http://structureddynamics.com/
+[Ontotext]: http://www.ontotext.com/index.html
+[CC-By-3]: http://creativecommons.org/licenses/by/3.0/
 
 
 ### Wikimedia projects
 
-ConceptNet uses data directly from Wiktionary, the free dictionary [wiktionary].
-It also uses data from Wikipedia, the free encyclopedia [wikipedia] via DBPedia
-[dbpedia].
+ConceptNet uses data directly from [Wiktionary, the free dictionary][wiktionary].
+It also uses data from [Wikipedia, the free encyclopedia][wikipedia] via [DBPedia][dbpedia].
 
 Wiktionary and Wikipedia are collaborative projects, authored by their
-respective online communities. They are currently released under the Creative
-Commons Attribution-ShareAlike license [CC-By-SA-3].
+respective online communities. They are currently released under the [Creative
+Commons Attribution-ShareAlike license][CC-By-SA-3].
 
 Wikimedia encourages giving attribution by providing links to the hosted pages
 that the data came from, and DBPedia asks for the same thing in turn. In the
@@ -141,10 +140,10 @@ interoperability with DBPedia. ConceptNet nodes that use information from
 DBPedia are linked to their DBPedia nodes in RDF N-Triples format. These links
 can be found in the `data/sw_map` directory.
 
-[wiktionary] http://wiktionary.org/
-[wikipedia] http://wikipedia.org/
-[dbpedia] http://dbpedia.org/
-[CC-By-SA-3] http://creativecommons.org/licenses/by-sa/3.0/
+[wiktionary]: http://wiktionary.org/
+[wikipedia]: http://wikipedia.org/
+[dbpedia]: http://dbpedia.org/
+[CC-By-SA-3]: http://creativecommons.org/licenses/by-sa/3.0/
 
 
 ### WordNet
