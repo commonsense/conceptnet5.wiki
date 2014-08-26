@@ -6,14 +6,10 @@ The complete data in ConceptNet is available under the [Creative Commons
 Attribution-ShareAlike 4.0 license][CC-By-SA].
 
 Additionally, because we track the provenance of the data, you may extract and
-use a subset of its data under the Creative Commons Attribution 4.0 license
-[CC-By][CC-By].
-
-See [Sharing][Sharing] for more information.
+use a subset of its data under the [Creative Commons Attribution 4.0 license][CC-By].
 
 [CC-By-SA]: http://creativecommons.org/licenses/by-sa/4.0/
 [CC-By]: http://creativecommons.org/licenses/by/4.0/
-[Sharing]: https://github.com/commonsense/conceptnet5/wiki/Copying-and-sharing-ConceptNet
 
 To give credit to ConceptNet, we suggest this text:
 
@@ -119,7 +115,7 @@ Cyc or OpenCyc knowledge bases.
 ### Wikimedia projects
 
 ConceptNet uses data directly from [Wiktionary, the free dictionary][wiktionary].
-It also uses data from [Wikipedia, the free encyclopedia][wikipedia] via [DBPedia][dbpedia].
+It also uses data from [Wikipedia, the free encyclopedia][wikipedia] via [DBPedia].
 
 Wiktionary and Wikipedia are collaborative projects, authored by their
 respective online communities. They are currently released under the [Creative
@@ -142,9 +138,8 @@ can be found in the `data/sw_map` directory.
 
 [wiktionary]: http://wiktionary.org/
 [wikipedia]: http://wikipedia.org/
-[dbpedia]: http://dbpedia.org/
+[DBPedia]: http://dbpedia.org/
 [CC-By-SA-3]: http://creativecommons.org/licenses/by-sa/3.0/
-
 
 ### WordNet
 
