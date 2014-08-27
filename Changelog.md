@@ -23,6 +23,12 @@ The intermediate format for lists of ConceptNet edges is now [msgpack](http://ms
 
 The "assoc-space", a dimensionality-reduced vector space of which words are like other words, uses an updated version of the `assoc_space` package. It can now be built in shards that are combined to form the complete space, instead of having to be built all at once, making it possible to run using a reasonable amount of RAM.
 
+### Getting a subset of ConceptNet under the CC-By license
+
+Some of ConceptNet's data is available under the Creative Commons Attribution (CC-By) license, even though the dataset as a whole requires the Creative Commons Attribution-ShareAlike license (CC-By-SA). This information is marked on each edge, but in ConceptNet 5.2, there was no easy way to get the CC-By subset.
+
+By now, there are enough CC-By-SA data sources that it doesn't make sense to attempt a complete build of ConceptNet without them. However, ConceptNet 5.3's downloads include a file containing only the CC-By edges, as individual edges that aren't grouped into assertions.
+
 ### Deprecation of Python 2
 
 ConceptNet 5.3's support code still runs on Python 2, but we would like to drop support for Python 2 in an upcoming version. As has been the case since version 5.2, the data cannot be built correctly on Python 2.
