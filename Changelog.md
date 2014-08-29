@@ -33,6 +33,10 @@ By now, there are enough CC-By-SA data sources that it doesn't make sense to att
 
 ConceptNet 5.3's support code still runs on Python 2, but we would like to drop support for Python 2 in an upcoming version. As has been the case since version 5.2, the data cannot be built correctly on Python 2.
 
+## ConceptNet 5.2.4 (2014 August 29)
+
+The data files described by `MANIFEST.in` are now also installed as `package_data` in `setup.py`, making them available when installed as a package. (This accomplishes what the last bullet point in 5.2.3 was supposed to be about.)
+
 ## ConceptNet 5.2.3 (2014 June 27)
 
 * Fix a typo in the Makefile that prevented it from downloading the initial raw data.
