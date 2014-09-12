@@ -1,6 +1,6 @@
-## ConceptNet 5.3.0 (unreleased)
+## ConceptNet 5.3.0 (beta on September 12, 2014)
 
-ConceptNet 5.3 is being developed in Git branch "version5.3". It introduces changes in many areas:
+ConceptNet 5.3 introduces changes in many areas:
 
 ### New API and search features
 
