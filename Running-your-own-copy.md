@@ -63,11 +63,9 @@ You'll need to start by downloading about 1 GB of raw data that ConceptNet is bu
 
     make apsw download
 
-Now it's time to do the computation. How many cores does your CPU have? You'll want to use all of them, no more, no less. Let's say that number is 4. You can build ConceptNet in 4 parallel processes with:
+Now it's time to do the computation. How many cores does your CPU have? You'll want to use all of them. Let's say that number is 4. You can build ConceptNet in 4 parallel processes with:
 
     make -j4 all
-
-The ConceptNet 5 server comes in three pieces: the main index in Apache Solr, a REST API that's served from Python, and a Web interface on top of that API.
 
 ## Querying ConceptNet
 
