@@ -1,4 +1,4 @@
-## ConceptNet 5.3.0 (beta on September 12, 2014)
+## ConceptNet 5.3.0 (beta on September 17, 2014)
 
 ConceptNet 5.3 introduces changes in many areas:
 
