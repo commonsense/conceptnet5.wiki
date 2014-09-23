@@ -1,3 +1,11 @@
+**Note**: This page is written for ConceptNet 5.2. In ConceptNet 5.3, the process is a bit different, and is outlined in [[Running your own copy]].
+
+The main changes that haven't been worked into these directions are:
+
+- The Makefile is at the top level, not in the `data/` directory
+- NLTK 3 is no longer in alpha
+- You need to build APSW before you build ConceptNet
+
 ## Requirements
 
 To do a complete build of ConceptNet, you will need:
