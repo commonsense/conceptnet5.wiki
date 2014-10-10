@@ -1,10 +1,4 @@
-**Note**: This page is written for ConceptNet 5.2. In ConceptNet 5.3, the process is a bit different, and is outlined in [[Running your own copy]].
-
-The main changes that haven't been worked into these directions are:
-
-- The Makefile is at the top level, not in the `data/` directory
-- NLTK 3 is no longer in alpha
-- You need to build APSW before you build ConceptNet
+> This page is up-to-date for ConceptNet 5.3.
 
 ## Requirements
 
@@ -12,12 +6,14 @@ To do a complete build of ConceptNet, you will need:
 
 * **Python 3.3** or later
     * While the ConceptNet code will run on Python 2.7, we don't recommend using it to build ConceptNet. ConceptNet makes very heavy use of Unicode, which is both more optimized and more correct in Python 3. On Python 2.7, you'll get slightly different data, and you'll get it slower.
-* **NLTK 3.0a** or later (see "Setting up your environment" below)
 * **Standard UNIX command-line tools**, including `make`, `curl`, `rsync`, `sed`, `sort`, `uniq`, and `cut`
-* 40 GB of free disk space
-* At least 10 GB of available RAM, if you are going to run the `build_assoc` step
+* 50 GB of free disk space
 
-We build ConceptNet on the GNU versions of the command-line tools. Most of them have a separate BSD version for non-GNU systems, such as Mac OS. We don't frequently build on the BSD versions, but we're not trying to do anything non-portable, so let us know about any bugs or discrepancies.
+If you are going to run the `build_assoc` step, you also need:
+* The *numpy* and *scipy* libraries
+* At least 10 GB of available RAM
+
+We build ConceptNet on the GNU versions of the UNIX command-line tools. Most of them have a separate BSD version for non-GNU systems, such as Mac OS. We don't frequently build on the BSD versions, but we're not trying to do anything non-portable, so let us know about any bugs or discrepancies.
 
 We don't recommend trying to build ConceptNet on Windows, but if you accomplish it, let us know what you did.
 
@@ -26,38 +22,30 @@ We don't recommend trying to build ConceptNet on Windows, but if you accomplish 
 ### Making a Python 3 environment
 We recommend building ConceptNet in a Python virtualenv, so that its dependencies are easy to keep track of. Fortunately, this is easy in Python 3.4.
 
-* Make a virtualenv if you don't have one already:
+Make a virtualenv if you don't have one already:
 
 ```sh
 pyvenv-3.4 conceptnet-env
 ```
 
-* Activate the environment, which will make `python` refer to this Python 3.4 environment:
+On Ubuntu 14.04 Trusty, pyvenv may not do what you want, so let's fall back on installing *virtualenv* instead:
+
+```sh
+# alternate version that works on Ubuntu
+sudo apt-get install python3-virtualenv
+virtualenv conceptnet-env
+```
+
+Then activate the environment, which will make `python` refer to this Python 3.4 environment:
 
 ```sh
 source conceptnet-env/bin/activate
 ```
 
-### Installing NLTK 3
-NLTK 3 is still in alpha and hasn't been released on the Python Package Index, but it works well enough for building ConceptNet.
-
-* Download the latest .tar.gz from http://www.nltk.org/nltk3-alpha/.
-* Extract it:
-
-```sh
-tar xvf nltk-3.0*.tar.gz
-```
-
-* With your virtual environment activated, enter that directory and install NLTK:
-
-```sh
-cd nltk-3.0*
-python setup.py install
-cd ..
-```
 ### Installing the ConceptNet code
 
 * Get the ConceptNet Python code from [PyPI](https://pypi.python.org/pypi/ConceptNet) or [GitHub](https://github.com/commonsense/conceptnet5/).
+  * Remember to do this on a disk where you'll have 50 GB available.
 * Install it in "development mode" in your virtual environment. Assuming you've extracted it into a directory called `conceptnet5`:
 
 ```sh
@@ -69,15 +57,7 @@ python setup.py develop
 
 ### Setting up
 
-Everything from here on is going to happen inside the `data/` directory.
-
-```sh
-cd data
-```
-
-If you want to be running this on some other disk, now is the time to set that up. For example, I do most of my development on an SSD, but building ConceptNet on an SSD would use up some expensive disk space and also put wear on the drive. So the first thing I do is move the entire `data/` directory onto an external, traditional hard disk.
-
-We're going to build ConceptNet by running commands from the `Makefile` found here.
+We're going to build ConceptNet by running commands from the `Makefile` found in the root directory of ConceptNet.
 
 Although Makefiles are traditionally used for C code, they don't require any particular programming language. This Makefile manages the steps of building ConceptNet, via Python code and shell scripts.
 
@@ -105,12 +85,12 @@ This parallelism is really valuable. It's like "map-reduce" but it's been possib
 Here are some useful outputs of the build process:
 
 * `assertions/*.jsons`: [[JSON streams]] containing the data for all the assertions in ConceptNet.
+* `assertions/*.msgpack`: The same data as the JSON stream files, but in the more efficient (and less readable) msgpack format.
 * `assertions/*.csv`: The same assertions in tabular text format. (The extension '.csv' originally stands for Comma-Separated Values, but frequently it is used to refer to tab-separated values as well, which is what these files contain.)
 * `edges/`: The individual edges that these assertions were built from.
 * `stats/`: Some text files that count the distribution of different languages, relations, and datasets in the built data.
 * `sw_map/`: Files in N-Triples format that connect ConceptNet URIs to equivalent Semantic Web resources.
 * `assoc/all.csv`: A tabular text file of just the concept-to-concept associations (plus additional 'negated concept' nodes that represent negative relations).
-* `solr/*.json`: All the assertions as documents that can be loaded into the Solr search engine, for quick lookup.
 
 ### Optional: Building the assoc-space
 This step is complex and computationally expensive, so it's optional.
@@ -128,4 +108,4 @@ pip install assoc-space
 make build_assoc
 ```
 
-The result will be a directory called `assoc-space-5.2` that can be loaded by the `assoc_space` package or by the Web API.
+The result will be a directory called `assoc-space-5.3` that can be loaded by the `assoc_space` package or by the Web API.
