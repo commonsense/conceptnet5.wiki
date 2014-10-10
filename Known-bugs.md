@@ -1,1 +1,0 @@
-This page is not needed anymore. We now track bugs using the issue tracker on GitHub: https://github.com/commonsense/conceptnet5/issues
