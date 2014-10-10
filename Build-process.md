@@ -79,7 +79,7 @@ make -j8
 
 The `-j8` option tells it to run 8 processes in parallel. A higher or lower number might be better for your machine.
 
-This parallelism is really valuable. It's like "map-reduce" but it's been possible for decades, and it doesn't require networked servers. It cuts down the build time from about a day to a few hours.
+This parallelism is really valuable. It's like "map-reduce" but it's been possible for decades, and it doesn't require networked servers. The build would take multiple days without it.
 
 ### What you get
 Here are some useful outputs of the build process:
