@@ -53,7 +53,7 @@ Once that's set up, you can run:
 
 Then go do something else for the rest of the day. This process takes about 8 hours for me.
 
-### The medium-bandwidth, high-computation way
+### The low-bandwidth, very-high-computation way
 
 "Why would you even choose this method?", you may ask. This is the method that builds ConceptNet 5 from scratch. If you just want the DB, it's clearly inferior to other options, but if you want to tinker with the code and include new data, this is the path you'll want to take.
 
@@ -66,6 +66,14 @@ You'll need to start by downloading about 1 GB of raw data that ConceptNet is bu
 Now it's time to do the computation. How many cores does your CPU have? You'll want to use all of them. Let's say that number is 4. You can build ConceptNet in 4 parallel processes with:
 
     make -j4 all
+
+For me, this process takes about 14 hours.
+
+### The futuristic, repeatable way
+
+Do you have a Linux machine where you can run Docker? Then you can use it to run ConceptNet in a box, with everything configured and enabled. You can use this, for example, to host a self-contained copy of the ConceptNet API *server* on your own machine.
+
+See our [[Docker]] documentation.
 
 ## Querying ConceptNet
 
