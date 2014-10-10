@@ -8,7 +8,7 @@ There are a few routes to getting this database.
 
 You'll want to download and extract the ConceptNet code first. I don't recommend using Python's `pip` package manager for this -- it'll install the code just fine, but you won't have the data directory or the Makefile anywhere.
 
-You can download the code from [PyPI](https://pypi.python.org/pypi/ConceptNet/5.3b1) and extract it, or if you have `git`, you can run:
+You can download the code from [PyPI](https://pypi.python.org/pypi/ConceptNet) and extract it, or if you have `git`, you can run:
 
     git clone https://github.com/commonsense/conceptnet5
 
@@ -57,6 +57,8 @@ Then go do something else for the rest of the day. This process takes about 8 ho
 
 "Why would you even choose this method?", you may ask. This is the method that builds ConceptNet 5 from scratch. If you just want the DB, it's clearly inferior to other options, but if you want to tinker with the code and include new data, this is the path you'll want to take.
 
+See [[Build process]] for a description of what happens here.
+
 This approach absolutely requires Python 3. It won't work on Python 2.7.
 
 You'll need to start by downloading about 1 GB of raw data that ConceptNet is built from. You'll also need APSW, as in the previous option. Get them both with:
@@ -91,5 +93,6 @@ To run a local server for the [[API]]:
 
 * As a quick and dirty way to start the API, you could just run `python -m conceptnet5.api`.
 * To be more robust, set up a WSGI server such as `uwsgi`, `gunicorn`, or Apache's `mod_wsgi`. The entry point you run is `conceptnet5.wsgi_api`.
+* Or use [[Docker]] to do all the setup for you.
 
 You can also run the rendered Web interface by running `conceptnet5.wsgi_web` instead of `conceptnet5.wsgi_api`.
