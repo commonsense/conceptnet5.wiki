@@ -9,7 +9,8 @@ Here's a checklist of sources we include or may someday include when building Co
   - Wiktionary translations
   - WordNet (word senses should possibly be revised)
   - DBPedia's type and location relationships
-  - JMDict 
+  - JMDict
+  - OpenCyc via Umbel
 
 ## Potential future sources
 - More kinds of relations from DBPedia
@@ -19,7 +20,6 @@ Here's a checklist of sources we include or may someday include when building Co
 - VerbNet / FrameNet / PropBank (I get these confused with each other. Probably one or two of them can tell us very useful things about verb structure that aren't in any Linked Data project yet.)
 - Freebase (we have some code for it already, and it has lots of overlap with DBPedia; might want to be selective as it has hundreds of millions of assertions)
 - Collocations from Google Books N-grams 2012
-- OpenCyc
 - Bahasa WordNet
 
 ## Sources we probably can't use
