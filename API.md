@@ -1,8 +1,6 @@
-> *Version info*: ConceptNet 5.2 presents the same API as 5.1. Because we host only one version of the knowledge base at a time, all URLs with /5.1/ now redirect to the equivalent /5.2/ URLs.
-> 
-> The ConceptNet 5.0 API became unavailable in 2012.
+> This page has not yet been updated for ConceptNet 5.3.
 
-There are three methods for accessing data through the ConceptNet 5.2 API: **lookup**, **search**, and **association**.
+There are three methods for accessing data through the ConceptNet 5 API: **lookup**, **search**, and **association**.
 * **Lookup** is for when you know the URI of an object in ConceptNet, and want to see a list of edges that include it.
 * **Search** finds a list of edges that match certain criteria.
 * **Association** is for finding concepts similar to a particular concept or a list of concepts.
@@ -82,3 +80,11 @@ http://conceptnet5.media.mit.edu/data/5.2/assoc/list/en/happy,sad@-1?limit=20&fi
 
 To see terms associated with breakfast foods:
 http://conceptnet5.media.mit.edu/data/5.2/assoc/list/en/toast,cereal,juice,egg
+
+## Version info
+
+The ConceptNet API endpoints have remained unchanged since ConceptNet 5.1. The ConceptNet 5.0 API is no longer available, and 5.1 now redirects to 5.2.
+
+ConceptNet 5.2 promoted assertions (made from multiple edges) as the things that the API would return, instead of the individual edges plus occasional assertions that 5.1 would give you. The assertions follow the same general format as the edges in 5.1, with extra fields such as `source_uri`.
+
+We're working on deploying the 5.3 API.
