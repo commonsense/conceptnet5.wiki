@@ -15,6 +15,9 @@ You can set the following GET arguments to modify the returned results:
 * **offset** = *n*: skip the first *n* results.
 * **filter=core**: filter the returned results to only those in the ConceptNet 5 Core (no Creative Commons ShareAlike-licensed results).
 
+In English, the terms you supply in URIs should be normalized to their WordNet roots, and in any language, the terms should have spaces replaced by underscores. The `conceptnet5.nodes.normalized_concept_name` function applies these transformation.
+
+
 ### Examples
 
 To get the 6th through 10th highest-weight edges for "toast", you could go to: http://conceptnet5.media.mit.edu/data/5.2/c/en/toast?offset=5&limit=5
@@ -63,7 +66,7 @@ You can set the following GET arguments to modify the returned results:
 * **filter** = *URI*: return only results that start with the given URI. For example, *filter=/c/en* returns results in English.
 
 ### Term lists
-A term list is a comma-separated list of components. A component is a word or phrase in natural language, optionally followed by an @ sign and a weight, which changes the relative importance of that concept from its default of 1. For example, the term list "dog,dog food@0.5" counts an association with the phrase "dog food" half as much as it counts an association with "dog".
+A term list is a comma-separated list of components. A component is a word or phrase in natural language, optionally followed by an @ sign and a weight, which changes the relative importance of that concept from its default of 1. For example, the term list "dog,dog_food@0.5" counts an association with the phrase "dog food" half as much as it counts an association with "dog".
 
 Every term in the term list will be normalized according to the language you specify, so for example **/list/en/dogs** is the same as **/list/en/dog**.
 
