@@ -4,7 +4,7 @@ ConceptNet is a multilingual knowledge base, representing words and phrases that
 
 ### Example
 
-![An edge of ConceptNet plus its properties](https://raw.githubusercontent.com/commonsense/conceptnet5/master/static/img/diagram_3.png)
+![An edge of ConceptNet plus its properties](https://raw.githubusercontent.com/commonsense/conceptnet5/master/web/router/static/img/diagram_3.png)
 
 This is a representation of one edge of ConceptNet, along with its supporting information. See [[Graph structure]] for more information.
 
