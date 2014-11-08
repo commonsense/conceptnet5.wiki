@@ -1,4 +1,4 @@
-> This page has not yet been updated for ConceptNet 5.3.
+> **Version note:** ConceptNet 5.3 is being deployed, but it's currently on a different server.. You can currently use the ConceptNet 5.3 API by changing the URL prefix http://conceptnet5.media.mit.edu/data/5.2/ to http://conceptnet-api-1.media.mit.edu/data/5.3/. 
 
 There are three methods for accessing data through the ConceptNet 5 API: **lookup**, **search**, and **association**.
 * **Lookup** is for when you know the URI of an object in ConceptNet, and want to see a list of edges that include it.
