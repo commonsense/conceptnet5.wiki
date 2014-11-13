@@ -23,10 +23,10 @@ The *conceptnet-full* and *conceptnet-web* images contain the ConceptNet data in
 
 It would sound like this is what Docker volumes are for, but volumes aren't available when building.
 
-Our best recommendation so far is to get a shell prompt inside Docker, like this:
+What you can do is use `docker cp` to copy the data out. Let's suppose the container ended up named `rspeer/conceptnet-full`. (If it's not named something understandable like this, it'll at least have some sequence of hex digits as a name. Look for it on `docker images`.) Then you'd run something like this:
 
-  sudo docker run -it rspeer/conceptnet-full /bin/bash
+    sudo docker cp rspeer/conceptnet-full:/src/conceptnet/data ./data
 
-Now you're inside the virtual system. Use a file transfer tool such as *rsync* to copy the data from /src/conceptnet/data to somewhere more useful.
+(Instead of `./data`, you might really want `/media/big_hard_drive/data` or something like that.)
 
 If you have a better understanding of Docker and have a better recommendation on how to do this, please let us know on the [conceptnet-users](https://groups.google.com/forum/#!forum/conceptnet-users) list.
