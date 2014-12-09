@@ -11,7 +11,7 @@ These Docker images exist so far:
 
 Once you've got Docker set up, type this:
 
-    sudo docker run rspeer/conceptnet-web
+    sudo docker run rspeer/conceptnet-web:5.3
 
 Let it download all its stuff if it hasn't already. When it's done, you'll be running the ConceptNet 5.3 server on your computer, on port 10053.
 
