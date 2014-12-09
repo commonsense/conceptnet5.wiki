@@ -73,7 +73,7 @@ For me, this process takes about 14 hours.
 
 ### The futuristic, repeatable way
 
-Do you have a Linux machine where you can run Docker? Then you can use it to run ConceptNet in a box, with everything configured and enabled. You can use this, for example, to host a self-contained copy of the ConceptNet API *server* on your own machine.
+Do you have a Linux machine where you can run Docker? Then you can use it to run ConceptNet in a box, with everything configured and enabled. You can use this, for example, to host a self-contained copy of the ConceptNet API *server* on your own machine. Tools such as Vagrant or boot2docker can also make this server available on Mac or Windows.
 
 See our [[Docker]] documentation.
 
