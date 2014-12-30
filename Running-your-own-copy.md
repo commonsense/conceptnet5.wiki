@@ -35,6 +35,10 @@ The easiest way to get the ConceptNet database is just to download it from conce
 
     make download_db
 
+That downloads the DB into the "data" directory. After that, make a symbolic link to the data directory so that the ConceptNet code knows where to find it:
+
+    ln -s `readlink -f data` ~/.conceptnet5
+
 The main problem with this approach is that the database is not very space-efficient. You'll be downloading over 5 GB of data. If you can handle this, our server probably can too, so go for it.
 
 ### The low-bandwidth, high-computation way
