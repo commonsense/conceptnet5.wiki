@@ -6,7 +6,8 @@ ConceptNet 5.3 introduces changes in many areas:
 
 * The search index is now implemented in pure Python, using SQLite. Solr is no longer a dependency.
 * The API now uses this new search index. One effect of this is that it matches only complete path components, not any prefix of a URI. Searching for "/c/en/cat" will get "/c/en/cat" and "/c/en/cat/n/animal", but not "/c/en/catamaran".
-* Exact matches are also possible. Searching for "/c/en/cat/." will find only "/c/en/cat".
+* Exact matches are also possible. Searching for "/c/en/cat/." -- with a dot as the final component -- will find only "/c/en/cat".
+* Because the search index no longer uses Solr, the "score" attribute no longer appears on edges. This attribute was an artifact of Solr that represented the product of the edge's "weight" with Solr's built-in search weight. If you were using "score", you should use "weight" instead.
 
 ### New and updated data
 
