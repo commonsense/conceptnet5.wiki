@@ -90,4 +90,4 @@ The ConceptNet API endpoints have remained unchanged since ConceptNet 5.1. The C
 
 ConceptNet 5.2 promoted assertions (made from multiple edges) as the things that the API would return, instead of the individual edges plus occasional assertions that 5.1 would give you. The assertions follow the same general format as the edges in 5.1, with extra fields such as `source_uri`.
 
-We're working on deploying the 5.3 API.
+ConceptNet 5.3 includes new data sources and more powerful `/assoc/` lookups.
