@@ -25,7 +25,7 @@ This is a representation of one edge of ConceptNet, along with its supporting in
 
 ### Details about the data
 
-* [[Changelog]], up to and including version 5.3
+* [[Changelog]], up to and including version 5.4
 * [[JSON streams]] - a simple format for data exchange that ConceptNet uses heavily.
 * [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge representation.
 
