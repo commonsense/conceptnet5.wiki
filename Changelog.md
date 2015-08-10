@@ -1,3 +1,15 @@
+## ConceptNet 5.4.0 (August 2014)
+
+ConceptNet 5.4 includes small updates to the source data, a significant simplification to how texts are represented as URIs, and a new build process.
+
+* We've updated the data from nadya.jp, a game that collects relational knowledge in Japanese.
+* Updated DBPedia to its 2014 release.
+* Dropped some not-very-useful relations that snuck in from old experiments with ConceptNet, such as `/r/InheritsFrom`.
+* We've simplified the way that natural language texts are represented as ConceptNet URIs. Instead of an English-specific, machine-learned tokenizer from NLTK, we use a simpler regex based on Unicode character classes to split the text into words. The most noticeable change is that hyphens are now token boundaries just like spaces, and get replaced by underscores: `/c/en/mother-in-law` is now `/c/en/mother_in_law`.
+* Assertions now store the original texts of the terms that they relate in the `surfaceStart` and `surfaceEnd` fields. The assertion whose `surfaceText` is `[[Fire]] is [[hot]]` has properties including `{"surfaceStart": "Fire", "surfaceEnd": "hot"}`.
+* The Makefile for ConceptNet was becoming unwieldy, so we've replaced it with a Ninja file. [Ninja](https://martine.github.io/ninja/) is a build system that's similar in spirit to Make, but deals better with parallel builds and with build steps that produce many outputs.
+* Uses the `langcodes` module to parse language names and codes more robustly, especially those from Wiktionary.
+
 ## ConceptNet 5.3.0 (November 6, 2014)
 
 ConceptNet 5.3 introduces changes in many areas:
@@ -12,7 +24,7 @@ ConceptNet 5.3 introduces changes in many areas:
 ### New and updated data
 
 * ConceptNet now imports data from Umbel, a Semantic Web-style view of OpenCyc.
-* Indonesian (`id`) and Malay (`ms`) concepts have been unified into the Malay macrolanguage (also designated `ms`), similarly to the way we already unify Chinese, because of their highly overlapping vocabularies. In the next version, we may be able to make distinctions between languages within a macrolanguage when necessary.
+* Indonesian (`id`) and Malay (`ms`) concepts have been unified into the Malay macrolanguage (also designated `ms`), similarly to the way we already unify Chinese, because of their highly overlapping vocabularies. In a later version, we may be able to make distinctions between languages within a macrolanguage when necessary.
 * We've implemented a better Wiktionary reader using Grako, a framework for writing recursive parsers in Python. This parser is able to understand the structure of a Wiktionary entry, giving more results and fewer errors than what we did before.
 * Wiktionary parsing now covers entries written in German as well as English. (As before, the entries are *about* words in hundreds of languages.)
 
