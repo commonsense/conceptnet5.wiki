@@ -2,6 +2,8 @@
 
 ConceptNet 5.4 includes small updates to the source data, a significant simplification to how texts are represented as URIs, and a new build process.
 
+As of August 10, its code is available on the `version5.4` branch, and its raw data is available at http://conceptnet5.media.mit.edu/downloads/v5.4/ . Other downloads and the Web API are still being prepared.
+
 * We've updated the data from nadya.jp, a game that collects relational knowledge in Japanese.
 * Updated DBPedia to its 2014 release.
 * Dropped some not-very-useful relations that snuck in from old experiments with ConceptNet, such as `/r/InheritsFrom`.
