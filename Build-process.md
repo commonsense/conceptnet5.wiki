@@ -1,4 +1,4 @@
-> This page is up-to-date for ConceptNet 5.3.
+> This page is up-to-date for ConceptNet 5.4.
 
 ## Requirements
 
@@ -6,10 +6,11 @@ To do a complete build of ConceptNet, you will need:
 
 * **Python 3.3** or later
     * While the ConceptNet code will run on Python 2.7, we don't recommend using it to build ConceptNet. ConceptNet makes very heavy use of Unicode, which is both more optimized and more correct in Python 3. On Python 2.7, you'll get slightly different data, and you'll get it slower.
-* **Standard UNIX command-line tools**, including `make`, `curl`, `rsync`, `sed`, `sort`, `uniq`, and `cut`
+* **Standard UNIX command-line tools**, including `curl`, `rsync`, `sed`, `sort`, `uniq`, and `cut`
+* The **Ninja** build system. On Ubuntu, you can get it with `apt-get install ninja-build`.
 * 50 GB of free disk space
 
-If you are going to run the `build_assoc` step, you also need:
+If you are going to run the complete build including the `build_assoc` step, you also need:
 * The *numpy* and *scipy* libraries
 * At least 10 GB of available RAM
 
@@ -18,6 +19,13 @@ We build ConceptNet on the GNU versions of the UNIX command-line tools. Most of 
 We don't recommend trying to build ConceptNet on Windows, but if you accomplish it, let us know what you did.
 
 ## Setting up your environment
+
+### Installing Ninja
+ConceptNet uses the Ninja build system. Get it from https://martine.github.io/ninja/, or run this on Ubuntu:
+
+```sh
+sudo apt-get install ninja-build
+```
 
 ### Making a Python 3 environment
 We recommend building ConceptNet in a Python virtualenv, so that its dependencies are easy to keep track of. Fortunately, this is easy in Python 3.4.
@@ -28,7 +36,7 @@ Make a virtualenv if you don't have one already:
 pyvenv-3.4 conceptnet-env
 ```
 
-On Ubuntu 14.04 Trusty, pyvenv may not do what you want, so let's fall back on installing *virtualenv* instead:
+On Ubuntu, pyvenv is broken by default, so let's fall back on installing *virtualenv* instead:
 
 ```sh
 # alternate version that works on Ubuntu
@@ -57,29 +65,37 @@ python setup.py develop
 
 ### Setting up
 
-We're going to build ConceptNet by running commands from the `Makefile` found in the root directory of ConceptNet.
+Run `python ninja.py` to create a Ninja file that describes the process of building ConceptNet.
 
-Although Makefiles are traditionally used for C code, they don't require any particular programming language. This Makefile manages the steps of building ConceptNet, via Python code and shell scripts.
+You usually won't ever need to re-run `ninja.py`, but there's one case where it may be convenient: if you have already downloaded the raw data into your `data/raw` directory, you can run `ninja.py` again to get a version of the file that assumes your downloaded data is correct and doesn't try to re-download it.
 
-The advantage of using Make is that it keeps track of dependencies, so that you can skip rebuilding data files that don't need to be rebuilt, and that it can run build steps in parallel.
-
-The first thing you will need is the raw data from the resources that ConceptNet is built from. This will be over 9 gigabytes of data in total.
+One step of the build process depends on a package that uses NumPy and SciPy, some powerful Python libraries which are often hard to install if you don't have them already. Here's what you'd need to run on Ubuntu:
 
 ```sh
-make download
+sudo apt-get build-dep python-scipy
+pip install assoc-space
 ```
 
-### The main build step
+See "Building the vector space" below for why you might or might not want this step.
+If you don't want to deal with this part, you can take it out of the build. Edit your `build.ninja` file and remove the lines that look like these:
 
-Now you're ready to run the main build step. Simply run:
+```
+# build vector space
+build data/assoc/assoc-space-5.4/u.npy data/assoc/assoc-space-5.4/sigma.npy data/assoc/assoc-space-5.4/assoc.npy data/assoc/assoc-space-5.4/labels.txt: build_assoc data/assoc/reduced.csv
+
+# compress data/dist/DATE/conceptnet5_vector_space_5.4.tar.bz2
+build data/dist/DATE/conceptnet5_vector_space_5.4.tar.bz2: compress_tar data/assoc/assoc-space-5.4/u.npy data/assoc/assoc-space-5.4/sigma.npy data/assoc/assoc-space-5.4/assoc.npy data/assoc/assoc-space-5.4/labels.txt
+```
+
+### Running the build
+
+To determine what needs to be built and run all the steps, type:
 
 ```sh
-make -j8
-```
+ninja -v
+````
 
-The `-j8` option tells it to run 8 processes in parallel. A higher or lower number might be better for your machine.
-
-This parallelism is really valuable. It's like "map-reduce" but it's been possible for decades, and it doesn't require networked servers. The build would take multiple days without it.
+This will download the data if necessary, and run the build steps in parallel, using an appropriate number of cores for your machine. On my 4-core i5-2500K, ConceptNet takes a little under a day to build.
 
 ### What you get
 Here are some useful outputs of the build process:
@@ -90,10 +106,10 @@ Here are some useful outputs of the build process:
 * `edges/`: The individual edges that these assertions were built from.
 * `stats/`: Some text files that count the distribution of different languages, relations, and datasets in the built data.
 * `sw_map/`: Files in N-Triples format that connect ConceptNet URIs to equivalent Semantic Web resources.
-* `assoc/all.csv`: A tabular text file of just the concept-to-concept associations (plus additional 'negated concept' nodes that represent negative relations).
+* `assoc/reduced.csv`: A tabular text file of just the concept-to-concept associations (plus additional 'negated concept' nodes that represent negative relations), filtered for concepts that are referred to frequently enough.
 
-### Optional: Building the assoc-space
-This step is complex and computationally expensive, so it's optional.
+### Building the vector space
+This step has the most software dependencies, and it's the one step that you might want to remove from the build.
 
 One cool thing you can do with ConceptNet is discover generalized associations between sets of concepts, by representing concepts in a high-dimensional vector space. This is used in the [[API]], for example, and on that page you'll find some examples.
 
@@ -103,9 +119,4 @@ There's a separate package called [LuminosoInsight/assoc-space](https://github.c
 
 This package relies on Numpy and Scipy; your Python environment has to already have them installed, or have the tools necessary to compile them (such as development libraries for Python, BLAS linear algebra libraries, and C and Fortran compilers). As long as Numpy and Scipy are working, you can run this:
 
-```
-pip install assoc-space
-make build_assoc
-```
-
-The result will be a directory called `assoc-space-5.3` that can be loaded by the `assoc_space` package or by the Web API.
+The result will be a directory called `assoc-space-5.4` that can be loaded by the `assoc_space` package or by the Web API.
