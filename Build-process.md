@@ -12,6 +12,7 @@ To do a complete build of ConceptNet, you will need:
 
 If you are going to run the complete build including the `build_assoc` step, you also need:
 * The *numpy* and *scipy* libraries
+* The Python package named `assoc-space`
 * At least 10 GB of available RAM
 
 We build ConceptNet on the GNU versions of the UNIX command-line tools. Most of them have a separate BSD version for non-GNU systems, such as Mac OS. We don't frequently build on the BSD versions, but we're not trying to do anything non-portable, so let us know about any bugs or discrepancies.
