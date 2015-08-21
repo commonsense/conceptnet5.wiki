@@ -13,8 +13,7 @@ You can set the following GET arguments to modify the returned results:
 * **offset** = *n*: skip the first *n* results.
 * **filter=core**: filter the returned results to only those in the ConceptNet 5 Core (no Creative Commons ShareAlike-licensed results).
 
-In English, the terms you supply in URIs should be normalized to their WordNet roots, and in any language, the terms should have spaces replaced by underscores. The `conceptnet5.nodes.normalized_concept_name` function applies these transformation.
-
+In English, the terms you supply in URIs should be normalized to their WordNet roots, and in any language, the terms should have spaces replaced by underscores. The `conceptnet5.nodes.standardized_concept_uri` function applies these transformations, or see the **URI standardization** section below.
 
 ### Examples
 
@@ -22,16 +21,30 @@ To get the 6th through 10th highest-weight edges for "toast", you could go to: h
 
 To see 50 statements submitted by user "rspeer", go to: http://conceptnet5.media.mit.edu/data/5.4/s/contributor/omcs/rspeer
 
+## URI standardization
+You can use the `/data/5.4/uri` endpoint to find out what the ConceptNet URI is for a given text, applying steps such as reducing English words to their root form.
+
+It requires two parameters:
+
+* **language**: the code for the language to construct the URI in, such as 'en'
+* **text**: the text you want to standardize and turn into a URI
+
+It returns a dictionary containing only a "uri" member, whose value is the appropriate URI.
+
+For convenience in constructing this API query, you can write the text using underscores in place of spaces (which will almost certainly turn back into underscores anyway).
+
+### Example
+
+To find the somewhat unintuitive URI for the term "ground beef", go to: http://conceptnet5.media.mit.edu/data/5.4/uri?language=en&text=ground_beef
+
+
 ## Search
+This endpoint allows searching ConceptNet edges for multiple requirements.
+
 The base URL for searching is http://conceptnet5.media.mit.edu/data/5.4/search. You add GET arguments to this to specify what to search for.
 
 The following arguments are supported:
-* { **id**, **uri**, **rel**, **start**, **end**, **context**, **dataset**, **license** } = *URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields|Edges]] start with the given path.
-* **nodes** = *URI*: returns edges whose **rel**, **start**, or **end** start with the given URI.
-* { **startLemmas**, **endLemmas**, **relLemmas** } = *word*: returns edges containing the given lemmatized word anywhere in their **start**, **end**, or **rel** respectively.
-* **text** = *word*: matches any of **startLemmas**, **endLemmas**, or **relLemmas**.
-* **surfaceText** = *word*: matches edges with the given word in their surface text. The word is *not* lemmatized, but it is a case-insensitive match.
-* **minWeight** = *weight*: filters for edges whose weight is at least *weight*.
+* { **id**, **uri**, **rel**, **start**, **end**, **dataset**, **license** } = *URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields|Edges]] start with the given path.
 * **limit** = *n*: change the number of results from the default of 50.
 * **offset** = *n*: skip the first *n* results.
 * **features** = *str*: Takes in a feature string (an assertion with one open slot), and returns edges having exactly that string as one of their features. Look at the *features* field of returned results for examples.
@@ -42,15 +55,11 @@ The following arguments are supported:
 To find 10 things that are parts of a car, you can do this:
 http://conceptnet5.media.mit.edu/data/5.4/search?rel=/r/PartOf&end=/c/en/car&limit=10
 
-To get 50 facts about bagels, including when "bagel" appears in phrases such as "onion bagel": http://conceptnet5.media.mit.edu/data/5.4/search?text=bagel
-
 ### Result format
 The result is a JSON data structure containing:
 
-* **maxScore**: the Solr score of the best match.
 * **numFound**: an estimate of how many matches there are total.
-* **edges**: the list of edges. Each edge is a JSON data structure containing all the [[fields]] of a ConceptNet edge, as well as a **score**. The score is a combination of the absolute value of the edge weight
-and a factor for how good a match it is for your query, according to Solr. The results are sorted by descending score.
+* **edges**: the list of edges. Each edge is a JSON data structure containing all the [[fields]] of a ConceptNet edge.
 
 ## Association
 The base URL is http://conceptnet5.media.mit.edu/data/5.4/assoc . This URL can be followed by:
