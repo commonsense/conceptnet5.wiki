@@ -10,7 +10,7 @@ These Docker images exist so far:
 
 Okay, first you need the data. We used to include this in the Docker image but the multi-gigabyte uploads and downloads were making Docker Hub very sad.
 
-Go to http://conceptnet5.media.mit.edu/downloads/v5.4/ and download `conceptnet5_db_5.4.tar.bz2`, `conceptnet5_vector_space_5.4.tar.bz2`, and `conceptnet5_flat_msgpack_5.4.tar.bz2`, which is about 8 GB of files to download.
+Go to http://conceptnet5.media.mit.edu/downloads/v5.4/ and download `conceptnet5_db_5.4.tar.bz2` and `conceptnet5_vector_space_5.4.tar.bz2`, which together are about 7.6 GB of files to download.
 
 Save them in a directory on some large disk (let's say it's `/large-disk/conceptnet5.4`) and extract them.
 
