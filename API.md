@@ -44,7 +44,7 @@ This endpoint allows searching ConceptNet edges for multiple requirements.
 The base URL for searching is http://conceptnet5.media.mit.edu/data/5.4/search. You add GET arguments to this to specify what to search for.
 
 The following arguments are supported:
-* { **id**, **uri**, **rel**, **start**, **end**, **dataset**, **license** } = *URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields|Edges]] start with the given path.
+* { **id**, **uri**, **rel**, **start**, **end**, **dataset**, **license** } = *URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding fields (see [[Edges]]) start with the given path.
 * **limit** = *n*: change the number of results from the default of 50.
 * **offset** = *n*: skip the first *n* results.
 * **features** = *str*: Takes in a feature string (an assertion with one open slot), and returns edges having exactly that string as one of their features. Look at the *features* field of returned results for examples.
