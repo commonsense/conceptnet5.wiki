@@ -1,5 +1,3 @@
-> **Version note:** ConceptNet 5.3 is being deployed, but it's currently on a different server. You can currently use the ConceptNet 5.3 API by changing the URL prefix http://conceptnet5.media.mit.edu/data/5.2/ to http://conceptnet-api-1.media.mit.edu/data/5.3/. 
-
 There are three methods for accessing data through the ConceptNet 5 API: **lookup**, **search**, and **association**.
 * **Lookup** is for when you know the URI of an object in ConceptNet, and want to see a list of edges that include it.
 * **Search** finds a list of edges that match certain criteria.
@@ -7,7 +5,7 @@ There are three methods for accessing data through the ConceptNet 5 API: **looku
 
 ## Lookup
 
-To look up an object by its [[URI|URI hierarchy]], go to http://conceptnet5.media.mit.edu/data/5.2 followed by the URI. For example, the concept "toast", with URI **/c/en/toast**, can be found at: http://conceptnet5.media.mit.edu/data/5.2/c/en/toast
+To look up an object by its [[URI|URI hierarchy]], go to http://conceptnet5.media.mit.edu/data/5.4 followed by the URI. For example, the concept "toast", with URI **/c/en/toast**, can be found at: http://conceptnet5.media.mit.edu/data/5.4/c/en/toast
 
 You can set the following GET arguments to modify the returned results:
 
@@ -20,12 +18,12 @@ In English, the terms you supply in URIs should be normalized to their WordNet r
 
 ### Examples
 
-To get the 6th through 10th highest-weight edges for "toast", you could go to: http://conceptnet5.media.mit.edu/data/5.2/c/en/toast?offset=5&limit=5
+To get the 6th through 10th highest-weight edges for "toast", you could go to: http://conceptnet5.media.mit.edu/data/5.4/c/en/toast?offset=5&limit=5
 
-To see 50 statements submitted by user "rspeer", go to: http://conceptnet5.media.mit.edu/data/5.2/s/contributor/omcs/rspeer
+To see 50 statements submitted by user "rspeer", go to: http://conceptnet5.media.mit.edu/data/5.4/s/contributor/omcs/rspeer
 
 ## Search
-The base URL for searching is http://conceptnet5.media.mit.edu/data/5.2/search. You add GET arguments to this to specify what to search for.
+The base URL for searching is http://conceptnet5.media.mit.edu/data/5.4/search. You add GET arguments to this to specify what to search for.
 
 The following arguments are supported:
 * { **id**, **uri**, **rel**, **start**, **end**, **context**, **dataset**, **license** } = *URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields|Edges]] start with the given path.
@@ -42,9 +40,9 @@ The following arguments are supported:
 ### Examples
 
 To find 10 things that are parts of a car, you can do this:
-http://conceptnet5.media.mit.edu/data/5.2/search?rel=/r/PartOf&end=/c/en/car&limit=10
+http://conceptnet5.media.mit.edu/data/5.4/search?rel=/r/PartOf&end=/c/en/car&limit=10
 
-To get 50 facts about bagels, including when "bagel" appears in phrases such as "onion bagel": http://conceptnet5.media.mit.edu/data/5.2/search?text=bagel
+To get 50 facts about bagels, including when "bagel" appears in phrases such as "onion bagel": http://conceptnet5.media.mit.edu/data/5.4/search?text=bagel
 
 ### Result format
 The result is a JSON data structure containing:
@@ -55,7 +53,7 @@ The result is a JSON data structure containing:
 and a factor for how good a match it is for your query, according to Solr. The results are sorted by descending score.
 
 ## Association
-The base URL is http://conceptnet5.media.mit.edu/data/5.2/assoc . This URL can be followed by:
+The base URL is http://conceptnet5.media.mit.edu/data/5.4/assoc . This URL can be followed by:
 
 * A concept URI, in which case it will show you the most similar concepts to that concept.
 * A path of the form `/list/<language>/<term list>`, which finds the most similar concepts to a list of terms, as described below.
@@ -73,16 +71,16 @@ Every term in the term list will be normalized according to the language you spe
 ### Examples
 
 To measure how similar cats and dogs are:
-http://conceptnet5.media.mit.edu/data/5.2/assoc/c/en/cat?filter=/c/en/dog&limit=1
+http://conceptnet5.media.mit.edu/data/5.4/assoc/c/en/cat?filter=/c/en/dog&limit=1
 
 To see 20 terms with the most positive affect:
-http://conceptnet5.media.mit.edu/data/5.2/assoc/list/en/happy,sad@-1?limit=20
+http://conceptnet5.media.mit.edu/data/5.4/assoc/list/en/happy,sad@-1?limit=20
 
 To see 20 things *in English* with the most positive affect:
-http://conceptnet5.media.mit.edu/data/5.2/assoc/list/en/happy,sad@-1?limit=20&filter=/c/en
+http://conceptnet5.media.mit.edu/data/5.4/assoc/list/en/happy,sad@-1?limit=20&filter=/c/en
 
 To see terms associated with breakfast foods:
-http://conceptnet5.media.mit.edu/data/5.2/assoc/list/en/toast,cereal,juice,egg
+http://conceptnet5.media.mit.edu/data/5.4/assoc/list/en/toast,cereal,juice,egg
 
 ## Version info
 
@@ -90,4 +88,6 @@ The ConceptNet API endpoints have remained unchanged since ConceptNet 5.1. The C
 
 ConceptNet 5.2 promoted assertions (made from multiple edges) as the things that the API would return, instead of the individual edges plus occasional assertions that 5.1 would give you. The assertions follow the same general format as the edges in 5.1, with extra fields such as `source_uri`.
 
-ConceptNet 5.3 includes new data sources and more powerful `/assoc/` lookups.
+ConceptNet 5.3 includes new data sources and more powerful `/assoc/` lookups. It removed the full-text search API, but added the more specific `/normalize` (now `/uri`) endpoint for looking up URIs for text.
+
+ConceptNet 5.4 includes some new data, and changed the way URIs are made. URIs now apply a simple tokenizer to the text that finds segments that are not whitespace or punctuation, and joins them with underscores.
