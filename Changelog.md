@@ -1,4 +1,12 @@
-## ConceptNet 5.4.0 (August 2014)
+## ConceptNet 5.4.1 (September 2015)
+
+This version fixes some bugs that existed in the build process of 5.4.0:
+
+- Some of the raw data files that are needed to build ConceptNet were not being included in the distributed package of raw data.
+- The data was unpacked into the wrong directory.
+- The language codes 'zh-tw' and 'zh-cn' were not being recognized as being equivalent to 'zh'.
+
+## ConceptNet 5.4.0 (August 2015)
 
 ConceptNet 5.4 includes small updates to the source data, a significant simplification to how texts are represented as URIs, and a new build process.
 
