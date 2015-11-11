@@ -1,3 +1,10 @@
+## ConceptNet 5.4.2 (November 2015)
+
+Bug fixes:
+
+- The API server was resolving some URLs incorrectly and non-deterministically. Fixed the URL rules so that they don't overlap anymore.
+- A wildcard match for `*` in the `MANIFEST.in` was matching directories, making `setup.py install` and `pip install conceptnet` crash.
+
 ## ConceptNet 5.4.1 (September 2015)
 
 This version fixes some bugs that existed in the build process of 5.4.0:
