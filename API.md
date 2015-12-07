@@ -70,7 +70,7 @@ The base URL is http://conceptnet5.media.mit.edu/data/5.4/assoc . This URL can b
 You can set the following GET arguments to modify the returned results:
 
 * **limit** = *n*: change the number of results from the default of 10.
-* **filter** = *URI*: return only results that start with the given URI. For example, *filter=/c/en* returns results in English.
+* **filter** = *URI*: return only results that start with the given URI. For example, *filter=/c/en* returns results in English. To return only results that include an exact URI, end the URI with `/.`, as in `/c/en/dog/.`
 
 ### Term lists
 A term list is a comma-separated list of components. A component is a word or phrase in natural language, optionally followed by an @ sign and a weight, which changes the relative importance of that concept from its default of 1. For example, the term list "dog,dog_food@0.5" counts an association with the phrase "dog food" half as much as it counts an association with "dog".
@@ -80,7 +80,7 @@ Every term in the term list will be normalized according to the language you spe
 ### Examples
 
 To measure how similar cats and dogs are:
-http://conceptnet5.media.mit.edu/data/5.4/assoc/c/en/cat?filter=/c/en/dog&limit=1
+http://conceptnet5.media.mit.edu/data/5.4/assoc/c/en/cat?filter=/c/en/dog/.&limit=1
 
 To see 20 terms with the most positive affect:
 http://conceptnet5.media.mit.edu/data/5.4/assoc/list/en/happy,sad@-1?limit=20
