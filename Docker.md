@@ -34,4 +34,8 @@ You can run your docker using this command
 
 `sudo docker run -p 0.0.0.0:80:10054 -v /large-disk/conceptnet5.4/data:/conceptnet_data rspeer/conceptnet-web:5.4`
 
-The above command binds port 80 of the host machine and redirects it to the Docker container port. Read more about it in [Expose Docker ports](https://docs.docker.com/engine/reference/commandline/run/#publish-or-expose-port-p-expose) .
+The above command binds port 80 (or any other port of your choosing) of the host machine and redirects it to the Docker container port. Read more about it in [Expose Docker ports](https://docs.docker.com/engine/reference/commandline/run/#publish-or-expose-port-p-expose) .
+
+You should now be able to access the API here;
+
+http://<host-machine-public-ip>:80/data/5.4/assoc/c/en/cat?filter=/c/en/dog/.&limit=1
