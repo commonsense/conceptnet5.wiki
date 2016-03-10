@@ -38,4 +38,4 @@ The above command binds port 80 (or any other port of your choosing) of the host
 
 You should now be able to access the API here;
 
-http://<host-machine-public-ip>:80/data/5.4/assoc/c/en/cat?filter=/c/en/dog/.&limit=1
+`http://<host-machine-public-ip>:80/data/5.4/assoc/c/en/cat?filter=/c/en/dog/.&limit=1`
