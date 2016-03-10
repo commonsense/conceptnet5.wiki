@@ -18,7 +18,7 @@ Now set up Docker if you don't have it already. (You may want to tell it to put 
 
 Once you've got Docker set up, type this:
 
-    sudo docker run rspeer/conceptnet-web:5.4 -v /large-disk/conceptnet5.4/data:/conceptnet_data
+    sudo docker run -v /large-disk/conceptnet5.4/data:/conceptnet_data rspeer/conceptnet-web:5.4
 
 Change the part that says `/large-disk/conceptnet5.4` if that's not the actual directory it's in. `/conceptnet_data` is what the directory will be called *inside* the container.
 
