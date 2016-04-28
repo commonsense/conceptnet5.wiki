@@ -83,12 +83,12 @@ See our [[Docker]] documentation.
 
 ## Querying ConceptNet
 
-Now that you have this all set up, the `conceptnet5.query` module will let you find ConceptNet assertions. Read its docstrings for more details, but here's an example that should work if everything's set up:
+Now that you have this all set up, the `conceptnet5.query` module will let you find ConceptNet assertions. Read its docstrings for more details, but here's an example that should work if everything's set up. At an interactive Python 3 prompt (run `python3` or maybe `ipython3` to get one), run this code:
 
 ```python
->>> from conceptnet5.query import lookup
->>> for assertion in lookup('/c/en/example'):
-...     print(assertion)
+from conceptnet5.query import lookup
+for assertion in lookup('/c/en/example'):
+    print(assertion)
 ```
 
 ## Running the API server
