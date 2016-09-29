@@ -1,4 +1,4 @@
-> **Version info**: This page is updated for ConceptNet 5.4.
+# Version 5.4
 
 [Docker](https://www.docker.com/) is a platform for making software reproducible, by reproducing the entire Linux environment it runs in.
 
@@ -39,3 +39,67 @@ The above command binds port 80 (or any other port of your choosing) of the host
 You should now be able to access the API here;
 
 `http://<host-machine-public-ip>:80/data/5.4/assoc/c/en/cat?filter=/c/en/dog/.&limit=1`
+
+
+# Version 5.5
+
+ConceptNet 5.5 aims to use Docker more effectively, using best practices that have arisen since the release of 5.4.
+
+You will need:
+
+* 200 GB of disk space (it's okay if it's on a separate drive)
+* 16 GB of RAM (32 GB is better)
+* An OS that supports virtualization (Linux kernel 3.10 or later, or you might be able to make it work on macOS or Windows)
+* Docker 1.12 or later
+* Docker Compose 1.8 or later
+* Git
+
+These recent versions of Docker utilities are unlikely to be packaged with your OS. You need to go download them specifically. Docker Compose 1.5 is the latest version packaged for Ubuntu at the moment, and it definitely won't work.
+
+Now get the ConceptNet 5.5 repository if you don't already have it:
+
+```sh
+git clone git@github.com:commonsense/conceptnet5 -b version5.5
+cd conceptnet5
+```
+## Operating system support
+
+Docker is designed to run Linux containers on Linux systems, but now there are ways to run it inside a virtual machine on [Windows 10](https://docs.docker.com/docker-for-windows/) or [macOS](https://docs.docker.com/docker-for-mac/). I haven't used those versions, and they may require slight changes to the commands for setting it up -- particularly on Windows, where paths look different.
+
+*If you successfully run ConceptNet in Docker for Windows or Mac, I'd appreciate your help -- describe what you did here.*
+
+Back to assuming you're on Linux. For convenience, [add yourself to the docker group][docker-group-instructions]. Otherwise you'll have to put `sudo` before all of the following commands.
+
+[docker-group-instructions]: https://docs.docker.com/engine/installation/linux/ubuntulinux/#/create-a-docker-group
+
+## Building the data files and database
+
+Building ConceptNet 5.5 requires about 200 GB of space. You may not have that kind of space available on your root partition (on a desktop solid-state drive or a standard AWS server), in which case you'll need some kind of external disk.
+
+Let's assume your disk is mounted at `/bigdrive`, and you're going to put the data in `/bigdrive/conceptnet5.5`.  This path is actually written in the `docker-compose.yml` file, so if you want the data to go somewhere different, you should start by editing `docker-compose.yml` to change that path.
+
+Whatever path you end up using, make sure it exists.
+
+```sh
+mkdir /bigdrive/conceptnet5.5
+```
+
+## Building the data files and database
+
+This can be done in one command:
+
+```sh
+./scripts/build-in-docker.sh
+```
+
+For me, this command takes about 6 hours to run.
+
+## If something goes wrong
+
+If your build crashes in some weird state, or if you changed something about ConceptNet and want to rebuild it, you can ask Snakemake to remove all the files it built (while leaving files it downloaded alone):
+
+```sh
+docker-compose run conceptnet snakemake clean
+```
+
+If that's not enough, you can start completely fresh by just deleting the contents of `/bigdrive/conceptnet5.5`.
