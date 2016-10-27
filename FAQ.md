@@ -46,7 +46,9 @@ See the table on the [[Relations]] page of this wiki.
 
 ## Where do the edge weights in ConceptNet come from?
 
-Made-up numbers that are programmed into the [reader](https://github.com/commonsense/conceptnet5/tree/master/conceptnet5/readers) modules that import various sources of knowledge. These weights represent a rough heuristic of which statements you should trust more than other statements.## Can I add new information to ConceptNet?
+Made-up numbers that are programmed into the [reader](https://github.com/commonsense/conceptnet5/tree/master/conceptnet5/readers) modules that import various sources of knowledge. These weights represent a rough heuristic of which statements you should trust more than other statements.
+
+## Can I add new information to ConceptNet?
 
 During the golden age of crowdsourcing (the decade of the 2000s), ConceptNet accepted direct contributions of knowledge. This was a great start, but now the opportunities for improving ConceptNet have changed, and we are content to leave crowdsourcing to the organizations that are really good at it, like the Wikimedia Foundation.
 
