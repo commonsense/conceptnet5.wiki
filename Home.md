@@ -2,11 +2,7 @@
 
 ConceptNet is a multilingual knowledge base, representing words and phrases that people use and the common-sense relationships between them. The knowledge in ConceptNet is collected from a variety of resources, including crowd-sourced resources (such as Wiktionary and Open Mind Common Sense), games with a purpose (such as Verbosity and nadya.jp), and expert-created resources (such as WordNet and JMDict).
 
-### Example
-
-![An edge of ConceptNet plus its properties](https://raw.githubusercontent.com/commonsense/conceptnet5/master/web/router/static/img/diagram_3.png)
-
-This is a representation of one edge of ConceptNet, along with its supporting information. See [[Graph structure]] for more information.
+You can browse what ConceptNet knows at http://conceptnet.io.
 
 ### Knowledge base documentation
 
@@ -35,6 +31,4 @@ If you have a bug report or feature request for ConceptNet, please post it on ou
 
 To get help using ConceptNet, and to get announcements of upgrades and API downtime, you should join the [conceptnet-users mailing list](https://groups.google.com/forum/#!forum/conceptnet-users).
 
-### Pages that need to be updated
-
-* [[Knowledge sources]]
+ConceptNet has a chat room on Gitter: https://gitter.im/commonsense/conceptnet5
