@@ -176,6 +176,107 @@ If you want this spelled out for you, perhaps because you're a computer consumin
 
 Because this is a GET request, these parameters end up encoded in the URL: http://api.conceptnet.io/uri?language=en&text=french+toast
 
+## Other things you can look up
+
+Other objects in ConceptNet also have URIs.
+
+As indicated before, you can look up a single edge by its URI: [/a/\[/r/UsedFor/,/c/en/example/,/c/en/explain/\]](http://api.conceptnet.io/a/[/r/UsedFor/,/c/en/example/,/c/en/explain/])
+
+You can look up a relation to see examples of edges that use it: [/r/Antonym](http://api.conceptnet.io/r/Antonym)
+
+You can look up a source to see the edges that they contributed: [/s/contributor/omcs/dev](http://api.conceptnet.io/s/contributor/omcs/dev)
+
+## Complex queries
+
+To filter for specific information, you can give parameters to http://api.conceptnet.io/query, which gives you a list of matching edges.
+
+You can specify any of the following parameters:
+
+* **start**: a URI that the "start" or "subject" position must match.
+* **end**: a URI that the "end" or "object" position must match.
+* **rel**: a relation.
+* **node**: a URI that must match either the start or the end.
+* **other**: a URI that must match either the start or the end, and be different from **node**.
+* **sources**: a URI that must match one of the sources of the edge.
+
+To see all relations that connect "dog" and "bark": [/query?node=/c/en/dog&other=/c/en/bark](http://api.conceptnet.io/query?node=/c/en/dog&other=/c/en/bark)
+
+To see what the original OMCS dev team said about ferrets: [/query?node=/c/en/ferret&sources=/s/contributor/omcs/dev](http://api.conceptnet.io/query?node=/c/en/ferret&sources=/s/contributor/omcs/dev)
+
+To see assertions about cats (猫) that are entirely in Japanese: [/query?node=/c/ja/猫&other=/c/ja](http://api.conceptnet.io/query?node=/c/ja/%E7%8C%AB&other=/c/ja)
+
+## Looking up related terms
+
+This API endpoint uses word embeddings built from ConceptNet and other inputs to find related terms. The embeddings are a version of [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch), with a reduced vocabulary that makes it more reasonable to load on the server.
+
+To see terms related to "tea kettle": [/related/c/en/tea_kettle](http://api.conceptnet.io/related/c/en/tea_kettle)
+
+```json
+{
+  "@id": "/c/en/tea_kettle",
+  "related": [
+    {
+      "@id": "/c/en/tea_kettle",
+      "weight": 1.0
+    },
+    {
+      "@id": "/c/en/teakettle",
+      "weight": 0.771
+    },
+    {
+      "@id": "/c/nl/ketel",
+      "weight": 0.723
+    },
+    {
+      "@id": "/c/ja/釜",
+      "weight": 0.718
+    },
+    {
+      "@id": "/c/zh/水壶",
+      "weight": 0.712
+    },
+    ...
+  ]
+}
+```
+
+By default, this will return results in any of the 10 [[Languages|core languages]] of ConceptNet. You can filter it for a specific language using the `filter` parameter, which specifies a URI that results must match. Thus, the closest English terms to "tea kettle" can be found at [http://api.conceptnet.io/related/c/en/tea_kettle?filter=/c/en](/related/c/en/tea_kettle?filter=/c/en).
+
+Similarly, if you just want to see how related "tea kettle" is to "coffee pot", you can filter for that single result: [http://api.conceptnet.io/related/c/en/tea_kettle?filter=/c/en/coffee_pot](/related/c/en/tea_kettle?filter=/c/en/coffee_pot).
+
+```json
+{
+  "@id": "/c/en/tea_kettle",
+  "related": [
+    {
+      "@id": "/c/en/tea_kettle",
+      "weight": 1.0
+    },
+    {
+      "@id": "/c/en/teakettle",
+      "weight": 0.771
+    },
+    {
+      "@id": "/c/en/kettle",
+      "weight": 0.676
+    },
+    {
+      "@id": "/c/en/kettles",
+      "weight": 0.649
+    },
+    {
+      "@id": "/c/en/teapots",
+      "weight": 0.615
+    },
+    {
+      "@id": "/c/en/coffeepot",
+      "weight": 0.574
+    },
+    ...
+  ]
+}
+```
+
 ## Version info
 
 In ConceptNet 5.5, we refactored the API to follow JSON-LD format and to make it obvious what the URI of every term is. ConceptNet 5.1 through 5.4 used a slightly different API, whose historical documentation you can find [here](https://github.com/commonsense/conceptnet5/wiki/API/2349f2bbd1d7fb726b3bbdc14cbeb18f0a40ef18).
