@@ -1,3 +1,5 @@
+> **Version info**: This describes the structure of ConceptNet 5.4. In version 5.5, this structure has been simplified.
+
 ### Nodes and edges
 
 ConceptNet is a network of labeled nodes and edges, plus additional supporting information about these nodes and edges. The nodes, or **concepts**, are words, word senses, and short phrases, in a number of different languages. The edges are pieces of common-sense knowledge that connect these concepts to each other with a particular **relation**.
