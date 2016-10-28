@@ -1,102 +1,181 @@
+ConceptNet 5.5 has a REST API at [api.conceptnet.io](http://api.conceptnet.io) where you can get data from ConceptNet in JSON-LD format. This is the easiest way to start using ConceptNet.
+
+The API is read-only, so you interact with all of these URLs by retrieving them with the HTTP GET command -- you can do this in your Web browser or in your preferred programming language.
+
+If you visit the API in a Web browser, you get a formatted, linked version of the JSON structures, which makes it convenient to browse. Try going to **http://api.conceptnet.io/c/en/example** right now to start learning about the API by example.
+
+## Looking up nodes
+
+The nodes of ConceptNet are words and phrases of natural language. Each node has a URI within ConceptNet that starts with `/c/` and a language code, such as `/c/en/example`.
+
+If you know one of these URIs, then you also know the complete URL where you can look it up: just prepend http://api.conceptnet.io to the URI. The node for the word "example" can be found at http://api.conceptnet.io/c/en/example.
+
+### Overview of an API response
+
+When you look up a node, you get a structure that looks like this:
+
+```json
+{
+  "@context": [
+    "http://api.conceptnet.io/ld/conceptnet5.5/context.ld.json",
+    "http://api.conceptnet.io/ld/conceptnet5.5/pagination.ld.json"
+  ],
+  "@id": "/c/en/example",
+  "edges": [...],
+  "view": {
+    "@id": "/c/en/example?offset=0&limit=20",
+    "firstPage": "/c/en/example?offset=0&limit=20",
+    "nextPage": "/c/en/example?offset=20&limit=20",
+    "paginatedProperty": "edges"
+  }
+}
+```
+
+The actually interesting information is inside the `edges` list, which we'll discuss in a moment.
+
+This is standard JSON, but some of the properties have `@` at the beginning. These are properties that support [JSON-LD](http://json-ld.org/), a standard for Linked Data APIs. By using JSON-LD, we provide information that comes with metadata about what it means and how to retrieve it, and this information can be transformed, reused, and linked to other systems.
+
+`@context` links to a file of information that helps JSON-LD tools understand the API, and also comes with comments that may be helpful to humans. The context file explains, in RDF and in English, what the property names like "edges" and "view" mean.
+
+Most of the objects returned from this API have an `@id`, which tells you the URI of that object. The `@id` at the top level is the URI you just looked up. You'll find more `@id`s inside the "edges" list that you can use to browse to related information.
+
+Some objects come with a *lot* of information, and we don't want to return it all at once. The `view` object describes how a long list is paginated: it has an `@id` that links to the particular page of results that you're seeing, and `firstPage`, `previousPage`, and `lastPage` values that link to various pages. `"paginatedProperty": "edges"` tells you that "edges" is the list that you're browsing page by page.
+
 There are three methods for accessing data through the ConceptNet 5 API: **lookup**, **search**, and **association**.
 * **Lookup** is for when you know the URI of an object in ConceptNet, and want to see a list of edges that include it.
 * **Search** finds a list of edges that match certain criteria.
 * **Association** is for finding concepts similar to a particular concept or a list of concepts.
 
-## Lookup
+### The structure of an edge
 
-To look up an object by its [[URI|URI hierarchy]], go to http://conceptnet5.media.mit.edu/data/5.4 followed by the URI. For example, the concept "toast", with URI **/c/en/toast**, can be found at: http://conceptnet5.media.mit.edu/data/5.4/c/en/toast
+Inside the "edges" list, you'll find objects representing the edges of the graph -- units of knowledge that link this node to other nodes. Here's one:
 
-You can set the following GET arguments to modify the returned results:
+```json
+{
+  "@id": "/a/[/r/UsedFor/,/c/en/example/,/c/en/explain/]",
+  "dataset": "/d/conceptnet/4/en",
+  "end": {
+    "@id": "/c/en/explain",
+    "label": "explain something",
+    "language": "en",
+    "term": "/c/en/explain"
+  },
+  "license": "cc:by-sa/4.0",
+  "rel": {
+    "@id": "/r/UsedFor",
+    "label": "UsedFor"
+  },
+  "sources": [
+    {
+      "@id": "/and/[/s/activity/omcs/omcs1_possibly_free_text/,/s/contributor/omcs/pavlos/]",
+      "activity": "/s/activity/omcs/omcs1_possibly_free_text",
+      "contributor": "/s/contributor/omcs/pavlos"
+    }
+  ],
+  "start": {
+    "@id": "/c/en/example",
+    "label": "an example",
+    "language": "en",
+    "term": "/c/en/example"
+  },
+  "surfaceText": "You can use [[an example]] to [[explain something]]",
+  "weight": 1.0,
+  "@context": [
+    "http://api.conceptnet.io/ld/conceptnet5.5/context.ld.json",
+    "http://api.conceptnet.io/ld/conceptnet5.5/pagination.ld.json"
+  ]
+}
+```
 
-* **limit** = *n*: change the number of results from the default of 50.
-* **offset** = *n*: skip the first *n* results.
-* **filter=core**: filter the returned results to only those in the ConceptNet 5 Core (no Creative Commons ShareAlike-licensed results).
+The `@id` of this edge is [/a/\[/r/UsedFor/,/c/en/example/,/c/en/explain/\]](http://api.conceptnet.io/a/[/r/UsedFor/,/c/en/example/,/c/en/explain/]). This complex-looking URI uniquely describes this edge in terms of the nodes it connects and how it connects them. You don't have to pull information out of this URI -- you'll find it in a more convenient form in the `start`, `end`, and `rel` properties.
 
-In English, the terms you supply in URIs should be normalized to their WordNet roots, and in any language, the terms should have spaces replaced by underscores. The `conceptnet5.nodes.standardized_concept_uri` function applies these transformations, or see the **URI standardization** section below.
+```json
+  "start": {
+    "@id": "/c/en/example",
+    "label": "an example",
+    "language": "en",
+    "term": "/c/en/example"
+  }
+```
 
-### Examples
+`start` and `end` point to nodes of ConceptNet. They contain an `@id` where you can look up all the information about that node. They also provide:
 
-To get the 6th through 10th highest-weight edges for "toast", you could go to: http://conceptnet5.media.mit.edu/data/5.4/c/en/toast?offset=5&limit=5
+* A human-readable `label`, which may be a more complete phrase such as "an example" instead of just the word "example" that appears in the URI.
+* `language`, the language code for what language the label is in (this is always the same as the language code that appears in its URI).
+* `term`, a link to the most general version of this term. In many cases this is just the same URI. If you've looked up a particular sense, such as the noun sense of "example" at `/c/en/example/n`, this links to the more general `/c/en/example`.
 
-To see 50 statements submitted by user "rspeer", go to: http://conceptnet5.media.mit.edu/data/5.4/s/contributor/omcs/rspeer
+```json
+  "rel": {
+    "@id": "/r/UsedFor",
+    "label": "UsedFor"
+  }
+```
 
-## URI standardization
-You can use the `/data/5.4/uri` endpoint to find out what the ConceptNet URI is for a given text, applying steps such as reducing English words to their root form.
+`rel` describes one of the 40-ish defined [[relations]] that connect the nodes of ConceptNet. Relations are labeled with artificial names such as "UsedFor", which stay the same even as they describe information in different languages or from different data sources.
 
-It requires two parameters:
+```json
+  "surfaceText": "You can use [[an example]] to [[explain something]]"
+```
 
-* **language**: the code for the language to construct the URI in, such as 'en'
-* **text**: the text you want to standardize and turn into a URI
+Some of ConceptNet's data is extracted from natural-language text. The `surfaceText` value shows you what this text was.
 
-It returns a dictionary containing only a "uri" member, whose value is the appropriate URI.
+```json
+  "sources": [
+    {
+      "@id": "/and/[/s/activity/omcs/omcs1_possibly_free_text/,/s/contributor/omcs/pavlos/]",
+      "activity": "/s/activity/omcs/omcs1_possibly_free_text",
+      "contributor": "/s/contributor/omcs/pavlos"
+    }
+  ]
+```
 
-For convenience in constructing this API query, you can write the text using underscores in place of spaces (which will almost certainly turn back into underscores anyway).
+`sources` tells you why ConceptNet believes this information. Each edge comes from one or more sources. Each of these sources is an object with its own `@id`, but this ID just contains the information in the rest of the object (a redundancy we put up with to make the RDF data nicer).
 
-### Example
+A source can describe various factors that combined to provide this knowledge, which can include: a `contributor`, representing a person participating in a crowd-sourced site; an `activity`, indicating what in particular they were doing; or an automated `process` that extracted knowledge.
 
-To find the somewhat unintuitive URI for the term "ground beef", go to: http://conceptnet5.media.mit.edu/data/5.4/uri?language=en&text=ground_beef
+In this case, the source is a contributor named "pavlos", who was typing information into the original Open Mind Common Sense (OMCS) Web site long ago. Our bookkeeping from back then isn't perfect, but we believe they were typing a sentence into OMCS's free-form text box, so we summarize this as `omcs1_possibly_free_text`.
 
+```json
+  "license": "cc:by-sa/4.0"
+```
 
-## Search
-This endpoint allows searching ConceptNet edges for multiple requirements.
+The `license` value tells you how the information you retrieved may be reused. It isn't a link to our API -- instead, it's a link to Creative Commons's linked-data API. The prefix `cc:` is defined in the context file to refer to http://creativecommons.org/licenses/ . This means you can find the exact license information for this edge, readable by humans and computers, at http://creativecommons.org/licenses/by-sa/4.0.
 
-The base URL for searching is http://conceptnet5.media.mit.edu/data/5.4/search. You add GET arguments to this to specify what to search for.
+(Some edges are available without the ShareAlike requirement, but you have to follow the ShareAlike requirement to re-use ConceptNet as a whole. See [[Copying and sharing ConceptNet]].)
 
-The following arguments are supported:
-* { **id**, **uri**, **rel**, **start**, **end**, **dataset**, **license** } = *URI*: giving a ConceptNet URI for any of these parameters will return edges whose corresponding [[fields|Edges]] start with the given path.
-* **limit** = *n*: change the number of results from the default of 50.
-* **offset** = *n*: skip the first *n* results.
-* **features** = *str*: Takes in a feature string (an assertion with one open slot), and returns edges having exactly that string as one of their features. Look at the *features* field of returned results for examples.
-* **filter=core**: filter the returned results to only those in the ConceptNet 5 Core (no Creative Commons ShareAlike-licensed results).
+```json
+  "weight": 1.0
+```
 
-### Examples
+The `weight` value says how believable the information is. A typical weight is 1.0, and the number is higher when the information comes from more sources or more reliable sources.
 
-To find 10 things that are parts of a car, you can do this:
-http://conceptnet5.media.mit.edu/data/5.4/search?rel=/r/PartOf&end=/c/en/car&limit=10
+The `dataset` value is used in bookkeeping for how ConceptNet is built. It's not very important.
 
-### Result format
-The result is a JSON data structure containing:
+## The hierarchy of terms
 
-* **numFound**: an estimate of how many matches there are total.
-* **edges**: the list of edges. Each edge is a JSON data structure containing all the [[fields|Edges]] of a ConceptNet edge.
+The URIs for terms (also known as "concepts") start with `/c/`, and follow a hierarchy from languages, to terms, to senses of terms with a particular part of speech.
 
-## Association
-The base URL is http://conceptnet5.media.mit.edu/data/5.4/assoc . This URL can be followed by:
+Consider the term [/c/it/esempio/n](http://api.conceptnet.io/c/it/esempio/n). This represents the Italian noun "esempio".
 
-* A concept URI, in which case it will show you the most similar concepts to that concept.
-* A path of the form `/list/<language>/<term list>`, which finds the most similar concepts to a list of terms, as described below.
+[/c/it/esempio](http://api.conceptnet.io/c/it/esempio) represents the term "esempio" in Italian, whether it is a noun or not. You'll still find the results from `/c/it/esempio/n` when you browse it. Any term URI implicitly contains all its more specific URIs.
 
-You can set the following GET arguments to modify the returned results:
+[/c/it](http://api.conceptnet.io/c/it) represents all of ConceptNet's knowledge in Italian. You can browse there for a sample of things ConceptNet knows in Italian. Somewhere in the long, paginated list will be facts about `/c/it/esempio/n`.
 
-* **limit** = *n*: change the number of results from the default of 10.
-* **filter** = *URI*: return only results that start with the given URI. For example, *filter=/c/en* returns results in English. To return only results that include an exact URI, end the URI with `/.`, as in `/c/en/dog/.`
+The hierarchy stops there: `/c` is not a URI that you can use.
 
-### Term lists
-A term list is a comma-separated list of components. A component is a word or phrase in natural language, optionally followed by an @ sign and a weight, which changes the relative importance of that concept from its default of 1. For example, the term list "dog,dog_food@0.5" counts an association with the phrase "dog food" half as much as it counts an association with "dog".
+## Getting the URI for a phrase
 
-Every term in the term list will be normalized according to the language you specify, so for example **/list/en/dogs** is the same as **/list/en/dog**.
+Given a word or phrase of natural language text, you can probably figure out by now what its ConceptNet URI is. You replace spaces with `_`, and you stick a language code on the front. The phrase "french toast" is at `/c/en/french_toast`.
 
-### Examples
+This used to be more complicated in previous versions of ConceptNet.
 
-To measure how similar cats and dogs are:
-http://conceptnet5.media.mit.edu/data/5.4/assoc/c/en/cat?filter=/c/en/dog/.&limit=1
+If you want this spelled out for you, perhaps because you're a computer consuming a Linked Data API and you're very literal-minded, you can send a GET request to http://api.conceptnet.io/uri with these parameters:
 
-To see 20 terms with the most positive affect:
-http://conceptnet5.media.mit.edu/data/5.4/assoc/list/en/happy,sad@-1?limit=20
+* `text`: the text
+* `language`: the language this text is in.
 
-To see 20 things *in English* with the most positive affect:
-http://conceptnet5.media.mit.edu/data/5.4/assoc/list/en/happy,sad@-1?limit=20&filter=/c/en
-
-To see terms associated with breakfast foods:
-http://conceptnet5.media.mit.edu/data/5.4/assoc/list/en/toast,cereal,juice,egg
+Because this is a GET request, these parameters end up encoded in the URL: http://api.conceptnet.io/uri?language=en&text=french+toast
 
 ## Version info
 
-The ConceptNet API endpoints have remained unchanged since ConceptNet 5.1. The ConceptNet 5.0 API is no longer available, and 5.1 now redirects to 5.2.
-
-ConceptNet 5.2 promoted assertions (made from multiple edges) as the things that the API would return, instead of the individual edges plus occasional assertions that 5.1 would give you. The assertions follow the same general format as the edges in 5.1, with extra fields such as `source_uri`.
-
-ConceptNet 5.3 includes new data sources and more powerful `/assoc/` lookups. It removed the full-text search API, but added the more specific `/normalize` (now `/uri`) endpoint for looking up URIs for text.
-
-ConceptNet 5.4 includes some new data, and changed the way URIs are made. URIs now apply a simple tokenizer to the text that finds segments that are not whitespace or punctuation, and joins them with underscores.
+In ConceptNet 5.5, we refactored the API to follow JSON-LD format and to make it obvious what the URI of every term is. ConceptNet 5.1 through 5.4 used a slightly different API, whose historical documentation you can find [here](https://github.com/commonsense/conceptnet5/wiki/API/2349f2bbd1d7fb726b3bbdc14cbeb18f0a40ef18).
