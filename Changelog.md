@@ -19,6 +19,7 @@ Data changes:
 - Added data from Open Multilingual WordNet
 - Revised data from OpenCyc
 - Rewrote the DBPedia reader to focus on terms that are also represented in other sources
+- Removed GlobalMind as a data source. It helped us get started in various languages, but we aren't confident enough about its quality.
 
 Process changes:
 
