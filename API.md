@@ -4,6 +4,42 @@ The API is read-only, so you interact with all of these URLs by retrieving them 
 
 If you visit the API in a Web browser, you get a formatted, linked version of the JSON structures, which makes it convenient to browse. Try going to **http://api.conceptnet.io/c/en/example** right now to start learning about the API by example.
 
+## Quick start
+
+To use ConceptNet's REST API from a programming language, all you need to do is make an HTTP request and parse the result from JSON. Every reasonable programming language has libraries that make this easy.
+
+In Python, we recommend you use the [requests](http://docs.python-requests.org/) library, which will make API requests a one-liner. Here's an example of exploring the API in Python:
+
+```python
+>>> import requests
+>>> obj = requests.get('http://api.conceptnet.io/c/en/example').json()
+>>> obj.keys()
+dict_keys(['view', '@context', '@id', 'edges'])
+
+>>> len(obj['edges'])
+20
+
+>>> obj['edges'][2]
+{'@id': '/a/[/r/IsA/,/c/en/example/n/,/c/en/information/n/]',
+ 'dataset': '/d/wordnet/3.1',
+ 'end': {'@id': '/c/en/information/n',
+  'label': 'information',
+  'language': 'en',
+  'sense_label': 'n',
+  'term': '/c/en/information'},
+ 'license': 'cc:by/4.0',
+ 'rel': {'@id': '/r/IsA', 'label': 'IsA'},
+ 'sources': [{'@id': '/s/resource/wordnet/rdf/3.1',
+   'contributor': '/s/resource/wordnet/rdf/3.1'}],
+ 'start': {'@id': '/c/en/example/n',
+  'label': 'example',
+  'language': 'en',
+  'sense_label': 'n',
+  'term': '/c/en/example'},
+ 'surfaceText': '[[example]] is a type of [[information]]',
+ 'weight': 2.0}
+```
+
 ## Looking up nodes
 
 The nodes of ConceptNet are words and phrases of natural language. Each node has a URI within ConceptNet that starts with `/c/` and a language code, such as `/c/en/example`.
