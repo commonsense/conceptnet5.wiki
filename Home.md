@@ -29,7 +29,6 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 This documentation has not yet been updated for version 5.5.
 
 * [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
-* [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge representation.
 
 ### Getting help
 
