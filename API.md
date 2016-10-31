@@ -163,6 +163,8 @@ Consider the term [/c/it/esempio/n](http://api.conceptnet.io/c/it/esempio/n). Th
 
 The hierarchy stops there: `/c` is not a URI that you can use.
 
+For more information about what various URIs mean, see [[URI hierarchy]].
+
 ## Getting the URI for a phrase
 
 Given a word or phrase of natural language text, you can probably figure out by now what its ConceptNet URI is. You replace spaces with `_`, and you stick a language code on the front. The phrase "french toast" is at `/c/en/french_toast`.
