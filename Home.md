@@ -4,8 +4,6 @@ ConceptNet is a multilingual knowledge base, representing words and phrases that
 
 You can browse what ConceptNet knows at http://conceptnet.io.
 
-## Updated for 5.5
-
 ### General information about ConceptNet
 
 * [[FAQ]]
@@ -24,13 +22,7 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 * [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
 * [[URI hierarchy]] - What a URI such as `/s/contributor/omcs/dev` means.
 
-## Older documentation
-
-This documentation has not yet been updated for version 5.5.
-
-* [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
-
-### Getting help
+## Getting help
 
 If you have a bug report or feature request for ConceptNet, please post it on our [GitHub issues page](https://github.com/commonsense/conceptnet5/issues).
 
