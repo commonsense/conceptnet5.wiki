@@ -125,6 +125,8 @@ Inside the "edges" list, you'll find objects representing the edges of the graph
 
 The `@id` of this edge is [/a/\[/r/UsedFor/,/c/en/example/,/c/en/explain/\]](http://api.conceptnet.io/a/[/r/UsedFor/,/c/en/example/,/c/en/explain/]). This complex-looking URI uniquely describes this edge in terms of the nodes it connects and how it connects them. You don't have to pull information out of this URI -- you'll find it in a more convenient form in the `start`, `end`, and `rel` properties.
 
+#### `start` and `end`
+
 ```json
   "start": {
     "@id": "/c/en/example",
@@ -140,6 +142,8 @@ The `@id` of this edge is [/a/\[/r/UsedFor/,/c/en/example/,/c/en/explain/\]](htt
 * `language`, the language code for what language the label is in (this is always the same as the language code that appears in its URI).
 * `term`, a link to the most general version of this term. In many cases this is just the same URI. If you've looked up a particular sense, such as the noun sense of "example" at `/c/en/example/n`, this links to the more general `/c/en/example`.
 
+#### `rel`
+
 ```json
   "rel": {
     "@id": "/r/UsedFor",
@@ -149,11 +153,15 @@ The `@id` of this edge is [/a/\[/r/UsedFor/,/c/en/example/,/c/en/explain/\]](htt
 
 `rel` describes one of the 40-ish defined [[relations]] that connect the nodes of ConceptNet. Relations are labeled with artificial names such as "UsedFor", which stay the same even as they describe information in different languages or from different data sources.
 
+#### `surfaceText`
+
 ```json
   "surfaceText": "You can use [[an example]] to [[explain something]]"
 ```
 
 Some of ConceptNet's data is extracted from natural-language text. The `surfaceText` value shows you what this text was.
+
+#### `sources`
 
 ```json
   "sources": [
@@ -171,6 +179,8 @@ A source can describe various factors that combined to provide this knowledge, w
 
 In this case, the source is a contributor named "pavlos", who was typing information into the original Open Mind Common Sense (OMCS) Web site long ago. Our bookkeeping from back then isn't perfect, but we believe they were typing a sentence into OMCS's free-form text box, so we summarize this as `omcs1_possibly_free_text`.
 
+#### `license`
+
 ```json
   "license": "cc:by-sa/4.0"
 ```
@@ -178,6 +188,8 @@ In this case, the source is a contributor named "pavlos", who was typing informa
 The `license` value tells you how the information you retrieved may be reused. It isn't a link to our API -- instead, it's a link to Creative Commons's linked-data API. The prefix `cc:` is defined in the context file to refer to http://creativecommons.org/licenses/ . This means you can find the exact license information for this edge, readable by humans and computers, at http://creativecommons.org/licenses/by-sa/4.0.
 
 (Some edges are available without the ShareAlike requirement, but you have to follow the ShareAlike requirement to re-use ConceptNet as a whole. See [[Copying and sharing ConceptNet]].)
+
+#### `weight`
 
 ```json
   "weight": 1.0
