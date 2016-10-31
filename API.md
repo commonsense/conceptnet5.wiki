@@ -4,6 +4,8 @@ The API is read-only, so you interact with all of these URLs by retrieving them 
 
 If you visit the API in a Web browser, you get a formatted, linked version of the JSON structures, which makes it convenient to browse. Try going to **http://api.conceptnet.io/c/en/example** right now to start learning about the API by example.
 
+At the end of this page, we'll also describe the local Python API, which you can use if you've installed the code and run the [[build process]].
+
 ## Quick start
 
 To use ConceptNet's REST API from a programming language, all you need to do is make an HTTP request and parse the result from JSON. Every reasonable programming language has libraries that make this easy.
@@ -326,6 +328,18 @@ Similarly, if you just want to see how related "tea kettle" is to "coffee pot", 
   ]
 }
 ```
+
+## Local Python API
+
+If you have the ConceptNet code and data installed on your computer, you can also access this API through Python, using the `AssertionFinder.lookup()` and `AssertionFinder.query()` methods.
+
+```python
+>>> from conceptnet5.db.query import AssertionFinder
+>>> cnfinder = AssertionFinder()
+>>> cnfinder.lookup('/c/en/example')
+[... lots of edges ...]
+>>> cnfinder.query({'node': '/c/en/example'})
+[... the same edges ...]
 
 ## Version info
 
