@@ -14,8 +14,8 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 
 ### Running your own copy
 
-* [[Docker]] - How to run your own copy of ConceptNet, or rebuild it with your own modifications, using Docker to manage the process.
-* [[Build process]] - How to build the ConceptNet data locally on a Unix system, even without Docker.
+* [[Running your own copy]] - How to run your own copy of ConceptNet, or rebuild it with your own modifications, using Docker to manage the process.
+* [[Build process]] - How to build the ConceptNet data locally on a Unix system (even without Docker), and what you get as a result.
 * [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
 
 ### Details about the data
@@ -28,18 +28,7 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 
 This documentation has not yet been updated for version 5.5.
 
-### Knowledge base documentation
-
-* [[Graph structure]] - a visual introduction to how knowledge is represented in ConceptNet.
-
-### Using ConceptNet
-
 * [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
-* [[Running your own copy]] - How to set up a local copy of the ConceptNet API.
-
-### Details about the data
-
-* [[JSON streams]] - a simple format for data exchange that ConceptNet uses heavily.
 * [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge representation.
 
 ### Getting help
