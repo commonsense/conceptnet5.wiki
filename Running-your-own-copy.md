@@ -74,3 +74,9 @@ Remove all of ConceptNet's data volumes (see above), then run:
 Several hours later, you will have your own edition of ConceptNet, built from your local code.
 
 This step has higher system requirements than the others. You'll need about 240 GB of disk space and 16 GB of RAM.
+
+## Browsing your local ConceptNet
+
+Once the container is running, you should be able to see the ConceptNet Web interface at http://localhost/. For example, you can browse a concept at http://localhost/c/en/example.
+
+The API is also running, and it needs a different hostname to distinguish it from the Web frontend. One of the hostnames the API accepts is http://api.localhost/. If you configure your hosts file to point http://api.localhost to 127.0.0.1 (on Linux, you can add this name to `/etc/hosts`), then you can see the API with URLs like http://api.localhost/c/en/example.
