@@ -1,3 +1,30 @@
+## ConceptNet 5.5.0 (November 2016)
+
+ConceptNet 5.5 contains many changes to make ConceptNet easier to work with and more powerful. The API has changed, but the data model is the same as ConceptNet 5.4.
+
+Significant changes:
+
+- A new Web [[API]], with changes to make its results compatible with JSON-LD
+- New code for working with state-of-the-art word embeddings (`conceptnet5.vectors`)
+- A new browsable Web interface, hosted at http://conceptnet.io
+- Data is stored in PostgreSQL
+- Words can be connected to other Linked Data resources using the *ExternalURL* relation
+- Words in all languages can be connected to their root form with the *FormOf* relation
+- Because of that, English words no longer have to be reduced to a root form to be looked up. You can look up `/c/en/words` and get results.
+- Converting text to its URI form is easy now: you lowercase the text and replace spaces with underscores. Languages such as Hindi are no longer mangled in URIs.
+
+Data changes:
+
+- Rewrote the Wiktionary parser to be more informative and accurate
+- Added data from Open Multilingual WordNet
+- Revised data from OpenCyc
+- Rewrote the DBPedia reader to focus on terms that are also represented in other sources
+
+Process changes:
+
+- Use Snakemake instead of Ninja to manage the build process
+- Use Docker Compose to make the process of installing and building ConceptNet straightforward and reproducible
+
 ## ConceptNet 5.4.2 (November 2015)
 
 Bug fixes:
