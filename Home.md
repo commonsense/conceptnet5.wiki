@@ -21,6 +21,7 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 ### Details about the data
 
 * [[Edges]] - The basic units of knowledge in ConceptNet and what they represent.
+* [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
 * [[URI hierarchy]] - What a URI such as `/s/contributor/omcs/dev` means.
 
 ## Older documentation
@@ -30,7 +31,6 @@ This documentation has not yet been updated for version 5.5.
 ### Knowledge base documentation
 
 * [[Graph structure]] - a visual introduction to how knowledge is represented in ConceptNet.
-* [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
 
 ### Using ConceptNet
 
