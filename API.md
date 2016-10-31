@@ -340,6 +340,7 @@ If you have the ConceptNet code and data installed on your computer, you can als
 [... lots of edges ...]
 >>> cnfinder.query({'node': '/c/en/example'})
 [... the same edges ...]
+```
 
 ## Version info
 
