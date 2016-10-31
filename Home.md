@@ -7,6 +7,7 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 ## Updated for 5.5
 
 * [[FAQ]]
+* [[Changelog]]
 * [[Web API|API]] - A quick way to get started with ConceptNet 5, this REST API lets you query the knowledge about any node in ConceptNet, and even make some inferences about which nodes are related.
 * [[Docker]] - How to run your own copy of ConceptNet, or rebuild it with your own modifications, using Docker to manage the process.
 * [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
@@ -30,7 +31,6 @@ This documentation has not yet been updated for version 5.5.
 
 ### Details about the data
 
-* [[Changelog]], up to and including version 5.4
 * [[JSON streams]] - a simple format for data exchange that ConceptNet uses heavily.
 * [[Linked Data and the Semantic Web]] - how ConceptNet relates to more general systems of knowledge representation.
 
