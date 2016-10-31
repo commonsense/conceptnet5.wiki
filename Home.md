@@ -6,12 +6,22 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 
 ## Updated for 5.5
 
+### General information about ConceptNet
+
 * [[FAQ]]
 * [[Changelog]]
 * [[Web API|API]] - A quick way to get started with ConceptNet 5, this REST API lets you query the knowledge about any node in ConceptNet, and even make some inferences about which nodes are related.
+
+### Running your own copy
+
 * [[Docker]] - How to run your own copy of ConceptNet, or rebuild it with your own modifications, using Docker to manage the process.
+* [[Build process]] - How to build the ConceptNet data locally on a Unix system, even without Docker.
 * [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
-* [[URI hierarchy]] - what a URI such as `/s/contributor/omcs/dev` means
+
+### Details about the data
+
+* [[Edges]] - The basic units of knowledge in ConceptNet and what they represent.
+* [[URI hierarchy]] - What a URI such as `/s/contributor/omcs/dev` means.
 
 ## Older documentation
 
@@ -20,13 +30,11 @@ This documentation has not yet been updated for version 5.5.
 ### Knowledge base documentation
 
 * [[Graph structure]] - a visual introduction to how knowledge is represented in ConceptNet.
-* [[Edges]] - The basic units of knowledge in ConceptNet and what they represent.
 * [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
 
 ### Using ConceptNet
 
 * [[Downloading]] - You can download all the information in ConceptNet 5 in tabular text or JSON formats.
-* [[Build process]] - How to build the ConceptNet data files, possibly after revising the code or adding a new data source.
 * [[Running your own copy]] - How to set up a local copy of the ConceptNet API.
 
 ### Details about the data
