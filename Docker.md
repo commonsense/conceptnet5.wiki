@@ -6,6 +6,7 @@ You will need:
 
 * 120 GB of disk space on the drive that Docker runs on
 * 4 GB of RAM
+* The time and bandwidth to download about 12 GB of raw data
 * An OS that supports virtualization (Linux kernel 3.10 or later, or you might be able to make it work on macOS or Windows)
 * Docker 1.12 or later
 * Docker Compose 1.8 or later
@@ -42,11 +43,13 @@ The only problem is that you won't be able to browse ConceptNet, because the dat
 The loading process will output several warnings that aren't important:
 
 * "WARNING: No password has been set for the database."
-** This is okay because the database is not accessible from the network, only from inside of the container.
+  * This is okay because the database is not accessible from the network, only from inside of the container.
+
 * "WARNING: you are running uWSGI as root !!! (use the --uid flag)"
-** Docker has complete power over the containers it creates. It's always root.
+  * Docker has complete power over the containers it creates. It's always root.
+
 * "LOG:  checkpoints are occurring too frequently (16 seconds apart)"
-** PostgreSQL complains about this when it's loading lots of data. It'll be fine once the data is done loading.
+  * PostgreSQL complains about this when it's loading lots of data. It'll be fine once the data is done loading.
 
 ## Managing your Docker volumes
 
