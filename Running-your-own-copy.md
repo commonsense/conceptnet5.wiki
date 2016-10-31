@@ -1,102 +1,76 @@
-As of ConceptNet 5.3, you can look up data in ConceptNet on your own computer, in a SQLite database that can be accessed in pure Python. This database is set up using the commonly-used `make` build system. On Ubuntu, you can get `make` with:
+[Docker](https://www.docker.com/) is a platform for making software reproducible, by reproducing the entire Linux environment it runs in.
 
-    sudo apt-get install build-essential
+ConceptNet 5.5 uses Docker as the primary way of making its build process reproducible. If you want, you can ignore Docker and set up all the dependencies of ConceptNet separately, but Docker will make sure you have a container that satisfies all of ConceptNet's dependencies.
 
-There are a few routes to getting this database.
+You will need:
 
-## First, get the code
+* 120 GB of disk space on the drive that Docker runs on
+* 4 GB of RAM
+* The time and bandwidth to download about 12 GB of raw data
+* An OS that supports virtualization (Linux kernel 3.10 or later, or you might be able to make it work on macOS or Windows)
+* Docker 1.12 or later
+* Docker Compose 1.8 or later
+* Git
 
-You'll want to download and extract the ConceptNet code first. I don't recommend using Python's `pip` package manager for this -- it'll install the code just fine, but you won't have the data directory or the Makefile anywhere.
+These recent versions of Docker utilities are unlikely to be packaged with your OS. You need to go download them specifically. Docker Compose 1.5 is the latest version packaged for Ubuntu at the moment, and it definitely won't work.
 
-You can download the code from [PyPI](https://pypi.python.org/pypi/ConceptNet) and extract it, or if you have `git`, you can run:
+Now get the ConceptNet 5.5 repository if you don't already have it:
 
-    git clone https://github.com/commonsense/conceptnet5
-
-## Python dependencies
-
-Once you've extracted the code, activate your favorite user-mode Python environment.
-
-I highly recommend using [virtualenv](http://virtualenv.readthedocs.org/en/latest/) to do this. I also highly recommend using an environment that runs Python 3, the language that ConceptNet is developed in.
-
-In this Python environment, install the ConceptNet code and its dependencies with:
-
-    python setup.py develop
-
-(If you get a message saying you don't have permission and need to use `sudo`, it means you're trying to install into your system's global Python environment. Go set up 
-[virtualenv](http://virtualenv.readthedocs.org/en/latest/).)
-
-Now you have a few options for how to get the data.
-
-## Getting the database
-
-### The high-bandwidth, low-computation way
-
-The easiest way to get the ConceptNet database is just to download it from conceptnet5.media.mit.edu, by running this command:
-
-    make download_db
-
-That downloads the DB into the "data" directory. After that, make a symbolic link to the data directory so that the ConceptNet code knows where to find it:
-
-    ln -s `readlink -f data` ~/.conceptnet5
-
-The main problem with this approach is that the database is not very space-efficient. You'll be downloading over 5 GB of data. If you can handle this, our server probably can too, so go for it.
-
-### The low-bandwidth, high-computation way
-
-Given that the database is so excessive with its use of space, it would make more sense to download just the data, and run the code that puts it into the database on your own computer.
-
-Using SQLite is a tradeoff; we can't write to it as quickly as we did to Solr, but on the other hand, once the data is in it, it's easier to run and uses less RAM than Solr. To make the write speed bearable at all, we need to use a Python library for SQLite that's more specialized than the one built into Python, called APSW. Compile and set up this optional dependency by typing:
-
-    make apsw
-
-(You will need a C compiler.)
-
-Once that's set up, you can run:
-
-    make download_assertions build_db
-
-Then go do something else for the rest of the day. This process takes about 8 hours for me.
-
-### The low-bandwidth, very-high-computation way
-
-"Why would you even choose this method?", you may ask. This is the method that builds ConceptNet 5 from scratch. If you just want the DB, it's clearly inferior to other options, but if you want to tinker with the code and include new data, this is the path you'll want to take.
-
-See [[Build process]] for a description of what happens here.
-
-This approach absolutely requires Python 3. It won't work on Python 2.7.
-
-You'll need to start by downloading about 1 GB of raw data that ConceptNet is built from. You'll also need APSW, as in the previous option. Get them both with:
-
-    make apsw download
-
-Now it's time to do the computation. How many cores does your CPU have? You'll want to use all of them. Let's say that number is 4. You can build ConceptNet in 4 parallel processes with:
-
-    make -j4 all
-
-For me, this process takes about 14 hours.
-
-### The futuristic, repeatable way
-
-Do you have a Linux machine where you can run Docker? Then you can use it to run ConceptNet in a box, with everything configured and enabled. You can use this, for example, to host a self-contained copy of the ConceptNet API *server* on your own machine. Tools such as Vagrant or boot2docker can also make this server available on Mac or Windows.
-
-See our [[Docker]] documentation.
-
-## Querying ConceptNet
-
-Now that you have this all set up, the `conceptnet5.query` module will let you find ConceptNet assertions. Read its docstrings for more details, but here's an example that should work if everything's set up. At an interactive Python 3 prompt (run `python3` or maybe `ipython3` to get one), run this code:
-
-```python
-from conceptnet5.query import lookup
-for assertion in lookup('/c/en/example'):
-    print(assertion)
+```sh
+git clone git@github.com:commonsense/conceptnet5 -b version5.5
+cd conceptnet5
 ```
+## Operating system support
 
-## Running the API server
+Docker is designed to run Linux containers on Linux systems, but now there are ways to run it inside a virtual machine on [Windows 10](https://docs.docker.com/docker-for-windows/) or [macOS](https://docs.docker.com/docker-for-mac/). I've only minimally experimented with these.
 
-To run a local server for the [[API]]:
+In many cases, they'll require you to run a virtual machine that Docker runs inside. The most important thing to make sure of is that your virtual machine meets the requirements, particularly the requirement of 120 GB of disk space. (Docker Machine only allocates 10 GB of disk space by default.)
 
-* As a quick and dirty way to start the API, you could just run `python -m conceptnet5.api`.
-* To be more robust, set up a WSGI server such as `uwsgi`, `gunicorn`, or Apache's `mod_wsgi`. The entry point you run is `conceptnet5.wsgi_api`.
-* Or use [[Docker]] to do all the setup for you.
+If you're on Linux, you should either [add yourself to the docker group][docker-group-instructions] or put `sudo` before all of the following commands.
 
-You can also run the rendered Web interface by running `conceptnet5.wsgi_web` instead of `conceptnet5.wsgi_api`.
+[docker-group-instructions]: https://docs.docker.com/engine/installation/linux/ubuntulinux/#/create-a-docker-group
+
+## Running ConceptNet for the first time
+
+At the command line, in the root of the ConceptNet repository (which contains a file called `docker-compose.yml`), just run this command:
+
+    docker-compose up --build
+
+This will start downloading the data and loading it into PostgreSQL, and also start serving the Web interface on localhost. (It uses the standard Web port, port 80. If your machine already runs a Web server, edit `docker-compose.yml` and change the `ports` entry from `"80:80"` to something else like `"8000:80"`.)
+
+The only problem is that you won't be able to browse ConceptNet, because the database will still be loading. It turns out to unavoidably take a while to load data into a PostgreSQL database. In my experience, you need to wait about 3 hours.
+
+The loading process will output several warnings that aren't important:
+
+* "WARNING: No password has been set for the database."
+  * This is okay because the database is not accessible from the network, only from inside of the container.
+
+* "WARNING: you are running uWSGI as root !!! (use the --uid flag)"
+  * Docker has complete power over the containers it creates. It's always root.
+
+* "LOG:  checkpoints are occurring too frequently (16 seconds apart)"
+  * PostgreSQL complains about this when it's loading lots of data. It'll be fine once the data is done loading.
+
+## Managing your Docker volumes
+
+ConceptNet creates three named Docker volumes where it stores data, so that the second and subsequent times you start it up, it doesn't have to go through the long downloading-and-loading process.
+
+If you're changing the ConceptNet code, or if you start a build that fails (perhaps because you ran out of disk space), you may want to remove these volumes to start fresh. To remove a volume, type `docker volume rm` followed by the volume name.
+
+Here's what the volumes contain
+
+* `conceptnet5_psql`: The PostgreSQL database, in its loaded, non-portable form. Remove this to build a fresh database.
+* `conceptnet5_cn5data`: Where input data is downloaded to, and where intermediate data goes if you run the full build. If you want to restart the build process from scratch, remove this *and* `conceptnet5_psql`.
+* `conceptnet5_nginx`: the Web server's cache. The Web server takes advantage of the fact that each version of ConceptNet is immutable: once it renders a particular page, it saves it in the cache and never has to render it again. If you change the data or the page layout, remove `conceptnet5_nginx` to clear the cache.
+
+## Building ConceptNet from raw data
+
+This step is for people who want to make changes to ConceptNet's code or input data and build their own version.  It's not essential. You can skip it if you want!
+
+Remove all of ConceptNet's data volumes (see above), then run:
+
+    docker-compose run conceptnet scripts/build.sh
+
+Several hours later, you will have your own edition of ConceptNet, built from your local code.
+
+This step has higher system requirements than the others. You'll need about 240 GB of disk space and 16 GB of RAM.
