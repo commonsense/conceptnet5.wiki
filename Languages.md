@@ -33,7 +33,7 @@ Code | Language | Autonym | Vocabulary size
 
 There are 68 more **common languages**, with vocabularies of at least 10,000 terms. We generate word vectors for these languages, but don't provide them through the API (that would be too many vectors to keep around in memory). Some terms in these languages may only be connected to the rest of the graph via languages in the core set.
 
-About 90% of the population natively speaks one of these languages or the core languages. This list also includes some languages that are historical (such as Latin) or constructed (such as Esperanto).
+About 90% of the world's population natively speaks one of these languages or the core languages. This list also includes some languages that are historical (such as Latin) or constructed (such as Esperanto).
 
 Code | Language | Autonym | Vocabulary size
 ---- | -------- | ------- | ---------------
