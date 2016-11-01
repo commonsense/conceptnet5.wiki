@@ -72,13 +72,7 @@ No. Its representation is words and phrases of natural language, and relations b
 
 ### How many languages is ConceptNet in?
 
-The data that ConceptNet is built from spans a lot of different languages, with a long tail of marginally-represented languages.
-
-* There are 10 **core languages**, where we believe ConceptNet supports the language well, with a very large vocabulary, lots of assertions expressed within that language, and varied sources of knowledge. In these 10 languages, we provide all API features, including word vectors. The core languages are: English, Portuguese, Japanese, Dutch, Chinese, French, German, Italian, Spanish, and Russian.
-
-* There are 68 more **common languages**, with vocabularies of at least 10,000 terms. We generate word vectors for these languages, but don't provide them through the API (that would be too many vectors to keep around in memory). Some terms in these languages may only be connected to the rest of the graph via more common languages. Some prominent languages in this list are Swedish, Malay, Vietnamese, Polish, and Thai. This list also includes historical languages (such as Latin, Old English, and Ancient Greek), constructed languages (Esperanto, Ido, and Volapük), and the language tag `mul` for terms that are truly language-independent.
-
-* There are 226 more **supported languages**, making a total of 304. These languages have vocabularies of at least 500 terms. We don't know if these terms are sufficient to represent "what words mean" in these languages, but we have at least seen enough data in these languages to believe that it's not just a language-tagging error.
+The data that ConceptNet is built from spans a lot of different languages, with a long tail of marginally-represented languages. 10 languages have core support, and 303 languages are supported in total. See [[Languages]] for a complete list.
 
 ### ConceptNet is missing facts.
 
