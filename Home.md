@@ -18,6 +18,7 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 
 ### Details about the data
 
+* [[Languages]] - The hundreds of languages (and language families) represented in ConceptNet.
 * [[Edges]] - The basic units of knowledge in ConceptNet and what they represent.
 * [[Relations]] - Each edge has a relation. These are the kinds of relations we're using so far, and what they mean.
 * [[URI hierarchy]] - What a URI such as `/s/contributor/omcs/dev` means.
