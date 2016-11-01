@@ -50,7 +50,7 @@ ConceptNet imports a small amount of DBPedia, and also contains links to DBPedia
 
 ### How does ConceptNet compare to DBnary?
 
-DBnary is a counterpart to DBPedia that's actually quite compatible with ConceptNet. It focuses on word definitions rather than named entities, and it gets them from parsing Wiktionary.
+DBnary is a counterpart to DBPedia that's actually quite compatible with ConceptNet. Like ConceptNet, it focuses on word definitions rather than named entities, and it gets them from parsing Wiktionary.
 
 Right now we use our own Wiktionary parser, which covers fewer Wiktionary sites than DBnary does but extracts more detail from each entry. We would gladly use DBnary instead, if DBnary starts extracting information such as links from definitions.
 
