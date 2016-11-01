@@ -108,7 +108,7 @@ Code | Language | Autonym | Vocabulary size
 
 ## All languages
 
-The vocabulary of ConceptNet supports a total of 303 languages. To be represented in ConceptNet, a language must have a written orthography, and we must be able to extract a vocabulary of at least 300 words from ConceptNet's data sources.
+The vocabulary of ConceptNet supports a total of 304 languages. To be represented in ConceptNet, a language must have a written orthography, and we must be able to extract a vocabulary of at least 300 words from ConceptNet's data sources.
 
 We exclude languages below this cutoff because their data is too likely to be unrepresentative, unhelpful, or erroneous. (One language, Yi, meets this cutoff at one stage of building, even though its vocabulary in the final ConceptNet graph is too small.)
 
