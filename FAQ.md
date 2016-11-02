@@ -42,6 +42,12 @@ ConceptNet is open. The Knowledge Graph isn't.
 
 The Knowledge Graph seems to focus largely on things you can buy and things you can look up on Wikipedia. In ConceptNet we try to focus on words with general meanings, and much less on named entities. We want to understand all nouns, verbs, adjectives, and adverbs, not just proper nouns.
 
+### How does ConceptNet compare to the Microsoft Concept Graph?
+
+The Microsoft Concept Graph is a taxonomy of English nouns, connected with the "IsA" relation, with some automatic word sense disambiguation. Its data comes from machine reading of a Web search index.
+
+It's introduced with a lot of the same language as ConceptNet, about how common-sense understanding is important, and the name certainly evokes a lot of similarity. It looks a lot more like an automatically-generated version of OpenCyc than of ConceptNet, though.
+
 ### How does ConceptNet compare to DBPedia?
 
 DBPedia is very much focused on named entities. It's considerably messier than ConceptNet. Its edges are denser but its nodes are sparser: only terms that are titles of Wikipedia articles are represented in ConceptNet.
