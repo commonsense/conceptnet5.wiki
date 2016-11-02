@@ -5,9 +5,10 @@ ConceptNet 5.5 contains many changes to make ConceptNet easier to work with and 
 Significant changes:
 
 - A new Web [[API]], with changes to make its results compatible with JSON-LD
+- You can query by 'node' and 'other' in the API, matching edges connected to a node regardless of whether that node is considered the 'start' or 'end'
 - New code for working with state-of-the-art word embeddings (`conceptnet5.vectors`)
 - A new browsable Web interface, hosted at http://conceptnet.io
-- Data is stored in PostgreSQL
+- Data is stored in PostgreSQL, providing reliable, fast queries
 - Words can be connected to other Linked Data resources using the *ExternalURL* relation
 - Words in all languages can be connected to their root form with the *FormOf* relation
 - Because of that, English words no longer have to be reduced to a root form to be looked up. You can look up `/c/en/words` and get results.
