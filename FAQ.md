@@ -44,9 +44,9 @@ The Knowledge Graph seems to focus largely on things you can buy and things you 
 
 ### How does ConceptNet compare to the Microsoft Concept Graph?
 
-The Microsoft Concept Graph is a taxonomy of English nouns, connected with the "IsA" relation, with some automatic word sense disambiguation. Its data comes from machine reading of a Web search index.
+ConceptNet is open. The Microsoft Concept Graph isn't. (You can download it, but their Terms of Use say you can't *do* anything with it: derivative works and commercial applications are forbidden.)
 
-It's introduced with a lot of the same language as ConceptNet, about how common-sense understanding is important, and the name certainly evokes a lot of similarity. It looks a lot more like an automatically-generated version of OpenCyc than of ConceptNet, though.
+The Microsoft Concept Graph is a taxonomy of English nouns, connected with the "IsA" relation, with some automatic word sense disambiguation. Its data comes from machine reading of a Web search index. It resembles an automatically-generated version of OpenCyc.
 
 ### How does ConceptNet compare to DBPedia?
 
