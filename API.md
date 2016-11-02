@@ -71,9 +71,9 @@ When you look up a node, you get a structure that looks like this:
 
 The actually interesting information is inside the `edges` list, which we'll discuss in a moment.
 
-This is standard JSON, but some of the properties have `@` at the beginning. These are properties that support [JSON-LD](http://json-ld.org/), a standard for Linked Data APIs. By using JSON-LD, we provide information that comes with metadata about what it means and how to retrieve it, and this information can be transformed, reused, and linked to other systems.
+This is standard JSON, but some of the properties have `@` at the beginning. These are properties that are there for the benefit of [JSON-LD](http://json-ld.org/), a standard for Linked Data APIs. By using JSON-LD, we provide information that comes with metadata about what it means and how to retrieve it, and this information can be transformed, reused, and linked to other systems.
 
-`@context` links to a file of information that helps JSON-LD tools understand the API, and also comes with comments that may be helpful to humans. The context file explains, in RDF and in English, what the property names like "edges" and "view" mean.
+`@context` links to a file of information that helps JSON-LD tools understand the API, and also comes with comments that may be helpful to humans. The context file explains, in RDF and in English, what the @-less property names like "edges" and "view" mean.
 
 Most of the objects returned from this API have an `@id`, which tells you the URI of that object. The `@id` at the top level is the URI you just looked up. You'll find more `@id`s inside the "edges" list that you can use to browse to related information.
 
