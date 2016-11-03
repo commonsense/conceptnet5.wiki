@@ -78,7 +78,7 @@ No. Its representation is words and phrases of natural language, and relations b
 
 ### How many languages is ConceptNet in?
 
-The data that ConceptNet is built from spans a lot of different languages, with a long tail of marginally-represented languages. 10 languages have core support, and 303 languages are supported in total. See [[Languages]] for a complete list.
+The data that ConceptNet is built from spans a lot of different languages, with a long tail of marginally-represented languages. 10 languages have core support, and 304 languages are supported in total. See [[Languages]] for a complete list.
 
 ### ConceptNet is missing facts.
 
