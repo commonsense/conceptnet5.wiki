@@ -139,6 +139,14 @@ It fits on a hard disk, so no. It's *enough* data for many purposes. But text is
 
 If you have textual knowledge that actually requires distributed computation, you work at a company that does Web search.
 
+### Is there a graph visualization of ConceptNet?
+
+You're asking about a visualization [like this](https://commons.wikimedia.org/wiki/File:SocialNetworkAnalysis.png), right?
+
+Notice that that graph is a few thousand times smaller than ConceptNet and it's already an incomprehensible rainbow-colored hairball. I am not convinced there's a technology that exists that can put all of ConceptNet in one meaningful image, although there may be an approach that involves spreading it out into local clusters using t-SNE.
+
+It will almost certainly involve custom code -- ConceptNet makes off-the-shelf graph visualizers collapse under the insoluble problem of laying out its edges. I'm interested in making such a visualization, but the result has to be informative, not just a hairball.
+
 ### Can ConceptNet be queried using SPARQL?
 
 Heck no. SPARQL is computationally infeasible. A SPARQL endpoint is a denial-of-service attack. Similar projects that use SPARQL have unacceptable latency and go down whenever anyone starts using them in earnest.
