@@ -1,4 +1,4 @@
-You can download a pre-built list of all the assertions in ConceptNet 5.5 in this [gzipped, tab-separated text file](https://s3.amazonaws.com/conceptnet/precomputed-data/2016/assertions/conceptnet-assertions-5.5.0.csv.gz).
+You can download a pre-built list of all the edges (assertions) in ConceptNet 5.5 in this [gzipped, tab-separated text file](https://s3.amazonaws.com/conceptnet/precomputed-data/2016/assertions/conceptnet-assertions-5.5.0.csv.gz).
 
 As an example, here's the first line in the file (an Abkhaz word and its antonym):
 
