@@ -75,6 +75,12 @@ Several hours later, you will have your own edition of ConceptNet, built from yo
 
 This step has higher system requirements than the others. You'll need about 240 GB of disk space and 16 GB of RAM.
 
+## Reproducing the word embedding evaluation
+
+To reproduce an evaluation showing that ConceptNet Numberbatch 16.09 is a good system of word embeddings that outperforms others, within the Docker framework, run:
+
+    docker-compose run conceptnet scripts/reproduce-evaluation.sh
+
 ## Browsing your local ConceptNet
 
 Once the container is running, you should be able to see the ConceptNet Web interface at http://localhost/. For example, you can browse a concept at http://localhost/c/en/example.
