@@ -301,30 +301,9 @@ Similarly, if you just want to see how related "tea kettle" is to "coffee pot", 
   "@id": "/c/en/tea_kettle",
   "related": [
     {
-      "@id": "/c/en/tea_kettle",
-      "weight": 1.0
-    },
-    {
-      "@id": "/c/en/teakettle",
-      "weight": 0.771
-    },
-    {
-      "@id": "/c/en/kettle",
-      "weight": 0.676
-    },
-    {
-      "@id": "/c/en/kettles",
-      "weight": 0.649
-    },
-    {
-      "@id": "/c/en/teapots",
-      "weight": 0.615
-    },
-    {
-      "@id": "/c/en/coffeepot",
-      "weight": 0.574
-    },
-    ...
+      "@id": "/c/en/coffee_pot",
+      "weight": 0.477
+    }
   ]
 }
 ```
