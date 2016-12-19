@@ -1,3 +1,35 @@
+## ConceptNet 5.5.2 (December 2016)
+
+Data changes:
+
+- Some Chinese data from the "Pet Game" GWAP was being read with its surface text in the wrong slots
+- Chinese now uses the `/r/HasA` relation to represent the sentence frame "{1} 有 {2}。"
+
+Library:
+
+- Fixes to `conceptnet5.vectors` to ensure that the [ConceptNet 5.5 paper](https://arxiv.org/abs/1612.03975) is reproducible
+
+Build process:
+
+- Fixed the dependency graph, ensuring that the DB is ready before steps that require it
+- The file of SHA-256 sums for downloadable data is updated when that data changes
+
+## ConceptNet 5.5.1 (November 2016)
+
+API fixes:
+
+- Enabled CORS
+- Fixed a bug that caused `/api/related` queries to fail when filtered for Chinese results
+- Fixed a bug that would serve cached API responses in one format to clients that requested a different format
+- Fixed the JSON-LD type of the "surfaceText" field
+- Some errors were being served with HTTP code 200, fixed to be 500
+- Error code 500 no longer gets the default "Internal server error" page
+- API errors are reported using Sentry
+
+Data changes:
+
+- Removed some vandalism from the OMCS data
+
 ## ConceptNet 5.5.0 (November 2016)
 
 ConceptNet 5.5 contains many changes to make ConceptNet easier to work with and more powerful. The API has changed, but the data model is the same as ConceptNet 5.4.
