@@ -28,7 +28,7 @@ In many cases, they'll require you to run a virtual machine that Docker runs ins
 
 If you're on Linux, you should either [add yourself to the docker group][docker-group-instructions] or put `sudo` before all of the following commands.
 
-[docker-group-instructions]: https://docs.docker.com/engine/installation/linux/ubuntulinux/#/create-a-docker-group
+[docker-group-instructions]: https://docs.docker.com/engine/installation/linux/ubuntulinux/#manage-docker-as-a-non-root-user
 
 ## Running ConceptNet for the first time
 
