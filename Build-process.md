@@ -6,14 +6,13 @@ If you want to go it alone without Docker, here's what you need:
 * Python 3.4 or later, with development headers (`python3-dev`)
 * Familiarity with managing a Python environment (for example, using virtualenv)
 * PostgreSQL 9.5 and the ability to create databases
+** Set up the permissions so that you can run "createdb conceptnet5" as your current user, without sudo.
 * Git
 * 240 GB of free disk space
 * At least 10 GB of available RAM
 * The time and bandwidth to download 12 GB of raw data
 * The `numpy` and `scipy` libraries
 * The `libhdf5-dev` library for reading and writing HDF5 tables
-
-If you find these dependencies (such as PostgreSQL 9.5) hard to satisfy, we recommend following the [[Docker]] process which will manage them all.
 
 ## Step-by-step setup
 
