@@ -2,6 +2,8 @@
 
 ConceptNet 5.5 uses Docker as the primary way of making its build process reproducible. If you want, you can ignore Docker and set up all the dependencies of ConceptNet separately, but Docker will make sure you have a container that satisfies all of ConceptNet's dependencies.
 
+If you find that Docker is not making the situation any easier, you can also get all the dependencies and run the process without any containerization. See [[Build process]].
+
 You will need:
 
 * 120 GB of disk space on the drive that Docker runs on
