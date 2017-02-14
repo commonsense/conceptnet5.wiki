@@ -53,6 +53,8 @@ The loading process will output several warnings that aren't important:
 * "LOG:  checkpoints are occurring too frequently (16 seconds apart)"
   * PostgreSQL complains about this when it's loading lots of data. It'll be fine once the data is done loading.
 
+You will also notice that the container named "conceptnet5_conceptnet_1" gets built and immediately stops. This is normal. This container has no persistent process of its own, it's just there to make sure that a container of the ConceptNet code and its dependencies gets built.
+
 ## Managing your Docker volumes
 
 ConceptNet creates three named Docker volumes where it stores data, so that the second and subsequent times you start it up, it doesn't have to go through the long downloading-and-loading process.
