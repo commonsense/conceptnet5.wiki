@@ -6,7 +6,7 @@ If you want to go it alone without Docker, here's what you need:
 * Python 3.4 or later, with development headers (`python3-dev`)
 * Familiarity with managing a Python environment (for example, using virtualenv)
 * PostgreSQL 9.5 and the ability to create databases
-** Set up the permissions so that you can run "createdb conceptnet5" as your current user, without sudo.
+  * Set up the permissions so that you can run "createdb conceptnet5" as your current user, without sudo.
 * Git
 * 240 GB of free disk space
 * At least 10 GB of available RAM
