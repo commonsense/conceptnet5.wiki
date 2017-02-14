@@ -13,6 +13,8 @@ If you want to go it alone without Docker, here's what you need:
 * The `numpy` and `scipy` libraries
 * The `libhdf5-dev` library for reading and writing HDF5 tables
 
+If you find these dependencies (such as PostgreSQL 9.5) hard to satisfy, we recommend following the [[Docker]] process which will manage them all.
+
 ## Step-by-step setup
 
 Check out the source code of ConceptNet from Git:
@@ -34,7 +36,7 @@ Create a `data` directory within `conceptnet5` that will contain ConceptNet's da
 
     mkdir data
 
-Install ConceptNet as a python package, including the optional "vectors" dependencies:
+Install ConceptNet as a python package in your environment, including the optional "vectors" dependencies:
 
     pip install -e '.[vectors]'
 
