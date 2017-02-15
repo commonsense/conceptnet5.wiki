@@ -1,3 +1,9 @@
+## ConceptNet 5.5.3 (February 2016)
+
+Updated the Docker build scripts.
+
+An upstream repository, "postgres", changed the way it runs its initialization scripts, and they now run as the container's "postgres" user, not as root. We had to change the script for importing ConceptNet's Postgres data to accomodate this.
+
 ## ConceptNet 5.5.2 (December 2016)
 
 Data changes:
