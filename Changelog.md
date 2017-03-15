@@ -1,3 +1,23 @@
+## ConceptNet 5.5.4 (March 2016)
+
+API changes:
+
+- Queries to the `/related` endpoint use our [SemEval-winning](https://blog.conceptnet.io/2017/03/02/how-luminoso-made-conceptnet-into-the-best-word-vectors-and-won-at-semeval/) strategy for handling out-of-vocabulary words.
+- The default server that runs in the Docker container is now the API server. You no longer have to configure the name "api.localhost" to point to your own machine to get to the API. (To get the Web-page interface instead, you do need to get to it as "www.localhost".)
+- The API is supposed to return JSON wrapped in HTML when a client sends the `Accept: text/html` header, but it was also doing it when the `Accept:` header was missing entirely. Fixed this so that the default really is JSON.
+- In case the `Accept:` header isn't enough, you may now add the `?format=json` parameter to force a pure-JSON response.
+
+
+Build process changes:
+
+- Fixed the build process so fewer memory-hungry processes should run simultaneously. It should once again be possible to build ConceptNet on a machine with 16 GB of RAM.
+- Failed downloads should no longer leave junk files around that you have to manually clear out.
+
+Library changes:
+
+- The `cn5-vectors evaluate` command can now evaluate ConceptNet Numberbatch on Chinese words (PKU-500), Japanese words  (TMU-RW), and on SemEval 2017's Multilingual and Cross-Lingual Word Similarity task.
+
+
 ## ConceptNet 5.5.3 (February 2016)
 
 Updated the Docker build scripts.
