@@ -13,7 +13,7 @@ If you want to go it alone without Docker, here's what you need:
 * The time and bandwidth to download 12 GB of raw data
 * The `numpy` and `scipy` libraries
 * The `libhdf5-dev` library for reading and writing HDF5 tables
-* The `mecab-dev` library for tokenizing Japanese, and its dictionary, `mecab-ipadic-utf8`
+* The `libmecab-dev` library for tokenizing Japanese, and its dictionary, `mecab-ipadic-utf8`
 
 ## Step-by-step setup
 
@@ -24,7 +24,7 @@ Check out the source code of ConceptNet from Git:
 
 Make sure that the development libraries that ConceptNet needs are available. For example, on Ubuntu:
 
-    sudo apt install build-essential python3-pip python3-dev libhdf5-dev mecab-dev mecab-ipadic-utf8
+    sudo apt install build-essential python3-pip python3-dev libhdf5-dev libmecab-dev mecab-ipadic-utf8
 
 Install PostgreSQL 9.5 or later, and make sure your user account has the ability to create databases. (This is outside the scope of this tutorial. See [How to install and use PostgreSQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04).)
 
