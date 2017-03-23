@@ -17,6 +17,8 @@ If you want to go it alone without Docker, here's what you need:
 
 ## Step-by-step setup
 
+### Installing code and dependencies
+
 Check out the source code of ConceptNet from Git:
 
     git clone git@github.com:commonsense/conceptnet5
@@ -28,13 +30,11 @@ Make sure that the development libraries that ConceptNet needs are available. Fo
 
 `mecab-ipadic-utf8` is the Japanese dictionary needed by MeCab to tokenize Japanese text. If you're on a non-Ubuntu system, the package may be called something else. Be sure to get the UTF-8 version. ConceptNet uses UTF-8 consistently. The default EUC-JP version of IPADic will not work.
 
+### Setting up PostgreSQL
+
 Install PostgreSQL 9.5 or later, and make sure your user account has the ability to create databases. (This is outside the scope of this tutorial. See [How to install and use PostgreSQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04).)
 
-You will need to be able to access PostgreSQL via a Python library, not just via the command line, so this probably involves setting up password authentication for your user.
-
-Your PostgreSQL user account has to be able to access the database by connecting to a local address, not just using the "Unix domain socket" that the `psql` command uses. You'll either need to set a password on your PostgreSQL account and store that in the `CONCEPTNET_DB_PASSWORD` environment variable, or follow a guide such as this one to not require a password when connecting locally:
-
-    https://gist.github.com/p1nox/4953113
+Your PostgreSQL user account has to be able to access the database by connecting to a local address, not just using the "Unix domain socket" that the `psql` command uses. You'll either need to set a password on your PostgreSQL account and store that in the `CONCEPTNET_DB_PASSWORD` environment variable, or follow [a guide such as this one](https://gist.github.com/p1nox/4953113) to not require a password when connecting locally.
 
 Create a PostgreSQL database named `conceptnet5` that you have the ability to write to:
 
