@@ -1,3 +1,26 @@
+## ConceptNet 5.5.5 (July 2016)
+
+Data changes:
+
+- Uses ConceptNet Numberbatch 17.06, which incorporates [de-biasing](https://blog.conceptnet.io/2017/04/24/conceptnet-numberbatch-17-04-better-less-stereotyped-word-vectors/) to avoid harmful stereotypes being encoded in its word representations.
+- Fixed a glitch in retrofitting, where terms in ConceptNet that were two steps removed from any term that existed in one of the existing word-embedding data sources were all being assigned the same meaningless vector. They now get vectors that are propagated (after multiple steps) from terms that do have existing word embeddings, as intended.
+- Filtered some harmful assertions that came from disruptive or confused Open Mind Common Sense contributors. (Some of them had been filtered before, but changes to the term representation had defeated the filters.)
+- Added a new source of input word embeddings, created at Luminoso by running a multilingual variant of fastText over OpenSubtitles 2016.
+
+Build process changes:
+
+- We measured the amount of RAM the build process requires at its peak to be 30 GB, and tested that it completes on a machine with 32 GB of RAM. We updated the Snakefile to reflect these requirements and to use them to better plan which tasks to run in parallel.
+- The build process starts by checking for some requirements (having enough RAM, enough disk space, and a usable PostgreSQL database), and exits early if they aren't met, instead of crashing many hours later.
+- The tests have been organized into tests that can be run before building ConceptNet, tests that can be run after a small example build, and tests that require the full ConceptNet. The first two kinds of tests are run automatically, in the right sequence, by the `test.sh` script.
+- `test.sh` and `build.sh` have been moved into the top-level directory, where they are more visible.
+
+Library changes:
+
+- Uses the `marisa-trie` library to speed up inferring vectors for out-of-vocabulary words.
+- Uses the `annoy` library to suggest nearest neighbors that map a larger vocabulary into a smaller one.
+- Depends on a specific version of `xmltodict`, because a breaking change to `xmltodict` managed to break the build process of many previous versions of ConceptNet.
+- The `cn5-vectors evaluate` command can evaluate whether a word vector space contains gender biases or ethnic biases.
+
 ## ConceptNet 5.5.4 (March 2016)
 
 API changes:
