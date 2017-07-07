@@ -20,9 +20,11 @@ You can browse the knowledge graph at http://www.conceptnet.io/.
 
 We recommend starting with the Web [[API]]. If you need a greater flow of information than the Web API provides, then consider [[downloading|Downloads]] the data.
 
-One way to take advantage of all the information in ConceptNet, as well as information that can be learned from large corpora of text, is to use the [ConceptNet Numberbatch][https://github.com/commonsense/conceptnet-numberbatch] word embeddings. These can be used as a more accurate replacement for word2vec or GloVe vectors. 
+One way to take advantage of all the information in ConceptNet, as well as information that can be learned from large corpora of text, is to use the [ConceptNet Numberbatch][numberbatch] word embeddings. These can be used as a more accurate replacement for word2vec or GloVe vectors. 
 
-When used together with some extra code in `conceptnet5.vectors`, they are the best word embeddings in the world in multiple languages, as tested at SemEval 2017.
+When used together with some extra code in `conceptnet5.vectors`, ConceptNet Numberbatch provides the best word embeddings in the world in multiple languages, as tested at SemEval 2017.
+
+[numberbatch]: https://github.com/commonsense/conceptnet-numberbatch
 
 ## Comparisons to other projects
 
