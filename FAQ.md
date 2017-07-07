@@ -18,7 +18,11 @@ You can browse the knowledge graph at http://www.conceptnet.io/.
 
 ### How do I use ConceptNet in my own code?
 
-We recommend starting with the Web [[API]]. If you need a greater flow of information than the Web API provides, then consider [[downloading]] the data.
+We recommend starting with the Web [[API]]. If you need a greater flow of information than the Web API provides, then consider [[downloading|Downloads]] the data.
+
+One way to take advantage of all the information in ConceptNet, as well as information that can be learned from large corpora of text, is to use the [ConceptNet Numberbatch][https://github.com/commonsense/conceptnet-numberbatch] word embeddings. These can be used as a more accurate replacement for word2vec or GloVe vectors. 
+
+When used together with some extra code in `conceptnet5.vectors`, they are the best word embeddings in the world in multiple languages, as tested at SemEval 2017.
 
 ## Comparisons to other projects
 
@@ -50,9 +54,11 @@ The Microsoft Concept Graph is a taxonomy of English nouns, connected with the "
 
 ### How does ConceptNet compare to DBPedia?
 
-DBPedia is very much focused on named entities. It's considerably messier than ConceptNet. Its edges are denser but its nodes are sparser: only terms that are titles of Wikipedia articles are represented in ConceptNet.
+DBPedia is very much focused on named entities. It's messier than ConceptNet. Its vocabulary consists only of titles of Wikipedia articles.
 
-ConceptNet imports a small amount of DBPedia, and also contains links to DBPedia and Wikidata.
+DBPedia contains information that can be used for answering specific questions, such as "Where is the birthplace of John Adams?" or "What countries have a population of over 10 million?". It particularly knows a lot about locations, movies, and music albums. You could use DBPedia to solve Six Degrees of Kevin Bacon.
+
+ConceptNet imports a small amount of DBPedia, and also contains external links to DBPedia and Wikidata.
 
 ### How does ConceptNet compare to DBnary?
 
@@ -66,6 +72,8 @@ Cyc is an ontology built on a predicate logic representation called CycL. CycL c
 
 OpenCyc provides a hierarchy of types of things, with English names, some of which are automatically generated. It seems to be intended as a preview of the full Cyc system, which is not open.
 
+ConceptNet includes a subset of OpenCyc, consisting of the _IsA_ statements that can be reasonably represented in natural language.
+
 ## Knowledge representation
 
 ### How many statements (edges) are there in ConceptNet?
@@ -78,7 +86,7 @@ No. Its representation is words and phrases of natural language, and relations b
 
 ### How many languages is ConceptNet in?
 
-The data that ConceptNet is built from spans a lot of different languages, with a long tail of marginally-represented languages. 10 languages have core support, and 304 languages are supported in total. See [[Languages]] for a complete list.
+The data that ConceptNet is built from spans a lot of different languages, with a long tail of marginally-represented languages. 10 languages have core support, 77 languages have moderate support, and 304 languages are supported in total. See [[Languages]] for a complete list.
 
 ### ConceptNet is missing facts.
 
@@ -123,7 +131,7 @@ Probably one of the following reasons:
 - [ ] It isn't as efficient as PostgreSQL
 - [ ] It doesn't actually work as advertised
 - [ ] It is no longer maintained
-- [ ] It doesn't provide a documented workflow for importing a medium-sized graph such as ConceptNet
+- [ ] It doesn't provide a good workflow for importing a medium-sized graph such as ConceptNet
 - [ ] It takes more than a day to import a medium-sized graph such as ConceptNet
 - [ ] It inflates the size of the data it stores by a factor of more than 10
 - [ ] It assumes every user has access to and wants to use a distributed computing cluster
