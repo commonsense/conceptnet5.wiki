@@ -1,15 +1,15 @@
-We strongly recommend following the [[Docker]] process to make the entire ConceptNet build reproducible, with all its dependencies built in.
+We recommend following the [[Docker]] process to make the entire ConceptNet build reproducible, with all its dependencies built in.
 
 If you want to go it alone without Docker, here's what you need:
 
 * A Unix system with command-line tools like `sort` and `grep`
 * Python 3.4 or later, with development headers (`python3-dev`)
-* Familiarity with managing a Python environment (for example, using virtualenv)
+* A Python environment where you can install packages without `sudo` (for example, using virtualenv)
 * PostgreSQL 9.5 and the ability to create databases
   * Set up the permissions so that you can run "createdb conceptnet5" as your current user, without sudo.
 * Git
 * 240 GB of free disk space
-* At least 14 GB of available RAM
+* At least 30 GB of available RAM
 * The time and bandwidth to download 12 GB of raw data
 * The `numpy` and `scipy` libraries
 * The `libhdf5-dev` library for reading and writing HDF5 tables
@@ -29,6 +29,8 @@ Make sure that the development libraries that ConceptNet needs are available. Fo
     sudo apt install build-essential python3-pip python3-dev libhdf5-dev libmecab-dev mecab-ipadic-utf8
 
 `mecab-ipadic-utf8` is the Japanese dictionary needed by MeCab to tokenize Japanese text. If you're on a non-Ubuntu system, the package may be called something else. Be sure to get the UTF-8 version. ConceptNet uses UTF-8 consistently. The default EUC-JP version of IPADic will not work.
+
+If you are installing a version of ConceptNet 5 prior to 5.5.5, such as to reproduce a published result, you should run `pip install xmltodict==0.10.2` to satisfy its dependency on a library that has made breaking changes since then.
 
 ### Setting up PostgreSQL
 
@@ -50,7 +52,7 @@ Install ConceptNet as a python package in your environment, including the option
 
 Finally, run the Snakemake build:
 
-    ./scripts/build.sh
+    ./build.sh
 
 ### What you get
 Here are some useful outputs of the build process:
@@ -62,4 +64,8 @@ Here are some useful outputs of the build process:
 * `stats/`: Some text files that count the distribution of different languages, relations, and datasets in the built data.
 * `assoc/reduced.csv`: A tabular text file of just the concept-to-concept associations (plus additional 'negated concept' nodes that represent negative relations), filtered for concepts that are referred to frequently enough
 * `vectors/mini.h5`: A vector space of high-quality word embeddings built from an ensemble of ConceptNet, word2vec, and GloVe, stored as a Pandas data frame in HDF5 format
-* `vectors/plain/conceptnet-numberbatch_uris_main.txt.gz`: the complete word embedding data in a text format similar to word2vec's
+
+Some other files you can build by request (type `snakemake` followed by the file name):
+
+* `vectors/numberbatch.h5`: the full ConceptNet Numberbatch matrix, with a larger vocabulary and more precision than `vectors/mini.h5`
+* `vectors/evaluation.h5`: evaluation results comparing `numberbatch.h5` to other pre-computed word embeddings
