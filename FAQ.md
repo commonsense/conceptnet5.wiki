@@ -183,4 +183,4 @@ We found the comparison odd but flattering. 4-year-old children are incredible b
 
 When it comes to the narrower task of answering questions, though, it's believable that ConceptNet 4 compared to a 4-year-old. We're always interested in measurably improving the general intelligence contained in ConceptNet. Excitingly, we now have a question-answering task in which ConceptNet 5 compares to a 17-year-old: that of answering SAT-style analogy questions.
 
-But there is much more to be done. The [Story Cloze Test](http://cs.rochester.edu/nlp/rocstories/) is a test of story understanding that any human can score close to 100% on in their native language. Natural language AI systems, including ConceptNet, have not yet surpassed 60% on this test.
+But there is much more to be done. The [Story Cloze Test](http://cs.rochester.edu/nlp/rocstories/) is a test of story understanding that any human can score close to 100% on in their native language. Natural language AI systems, including ConceptNet, have not yet surpassed 65% on this test.
