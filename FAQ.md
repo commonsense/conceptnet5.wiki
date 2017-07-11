@@ -38,21 +38,29 @@ ConceptNet does only the bare minimum to distinguish word senses so far -- in th
 
 WordNet is too sparse for some applications. You can't build word vectors from WordNet alone. You can't compare nouns to verbs in WordNet, because they are mostly unconnected vocabularies.
 
-ConceptNet does not assume that words fall into "synsets", sets of synonyms that are completely interchangeable. Synonymy in ConceptNet is a relation like any other. If you've worked with WordNet, you may have been frustrated by the implications of the synset assumption.
+ConceptNet does not assume that words fall into "synsets", sets of synonyms that are completely interchangeable. Synonymy in ConceptNet is a relation like any other. If you've worked with WordNet, you may have been frustrated by the implications of the synset assumption on real text, where words are not marked with specific senses, and where the word "He" cannot usually be replaced synonymously with "atomic number 2".
 
 In ConceptNet, we incorporate as much of WordNet as we can while undoing the synset assumption, and we give it a high weight, because the information in WordNet is valuable and usually quite accurate.
 
 ### How does ConceptNet compare to the Google Knowledge Graph?
 
-ConceptNet is open. The Knowledge Graph isn't.
+ConceptNet is linked open data, and that makes it fundamentally a different thing than a proprietary knowledge base.
 
-The Knowledge Graph seems to focus largely on things you can buy and things you can look up on Wikipedia. In ConceptNet we try to focus on words with general meanings, and much less on named entities. We want to understand all nouns, verbs, adjectives, and adverbs, not just proper nouns.
+Google's Knowledge Graph is a brand name on top of the structured knowledge that it takes to run the Google search engine, Google Assistant, and probably other applications. It provides those sidebars of facts you get when you search for things on Google, and it provides answers to questions that you ask the Google Assistant. It seems to focus largely on things you can buy and things you can look up on Wikipedia. (In ConceptNet, we focus more on the general meanings of all words, whether they be nouns, verbs, adjectives, or adverbs, and less on named entities.)
+
+I assume it's a very well-designed knowledge representation for a search engine. And there is only one search engine that it can power.
+
+Google makes press releases about how they're advancing the state of knowledge representation, but fundamentally, the Google Knowledge Graph advances the ability to interact with Google products on Google's terms.
+
+Unlike the typical corporate knowledge base, ConceptNet has remained true to its crowdsourcing roots. While it's a project developed at Luminoso, it is open for anyone to use under a Creative Commons license. This is the fair thing to do, given how much of it depends on public contributions and linked data, but it's also part of Luminoso's ideals. When we let you see and use our state-of-the-art knowledge representation first-hand, it promotes understanding of why Luminoso's products are a better approach to NLP.
+
 
 ### How does ConceptNet compare to the Microsoft Concept Graph?
 
-ConceptNet is open. The Microsoft Concept Graph isn't. (You can download it, but their Terms of Use say you can't *do* anything with it: derivative works and commercial applications are forbidden.)
+The Microsoft Concept Graph is an odd variation on the proprietary knowledge base: they actually let you download some of the data, but under terms of use that imply you can't do anything with it. It's for "academic use only", with "no derivative works" allowed, which makes me wonder what one is supposed to do with it academically.
 
 The Microsoft Concept Graph is a taxonomy of English nouns, connected with the "IsA" relation, with some automatic word sense disambiguation. Its data comes from machine reading of a Web search index. It resembles an automatically-generated version of OpenCyc.
+
 
 ### How does ConceptNet compare to DBPedia?
 
@@ -139,7 +147,7 @@ Probably one of the following reasons:
 - [ ] It assumes every user has access to and wants to use a distributed computing cluster
 - [ ] It doesn't run well inside a container
 - [ ] It's not free software
-- [ ] It has an unacceptable restriction on it that would prevent people from reusing ConceptNet, such as the GPL or "academic use only"
+- [ ] It has a restriction on it that would prevent people from reusing ConceptNet, such as the GPL or "academic use only"
 
 If you think you know of a database that doesn't fail one of these criteria, I'd still be interested to hear about it.
 
@@ -159,7 +167,7 @@ It will almost certainly involve custom code -- ConceptNet makes off-the-shelf g
 
 ### Can ConceptNet be queried using SPARQL?
 
-Heck no. SPARQL is computationally infeasible. A SPARQL endpoint is a denial-of-service attack. Similar projects that use SPARQL have unacceptable latency and go down whenever anyone starts using them in earnest.
+No. SPARQL is computationally infeasible. Similar projects that use SPARQL have unacceptable latency and go down whenever anyone starts using them in earnest.
 
 The way to query ConceptNet is using a rather straightforward REST API, described on the [[API]] page. If you need to make a form of query that this API doesn't support, open an issue and we'll look into supporting it.
 
