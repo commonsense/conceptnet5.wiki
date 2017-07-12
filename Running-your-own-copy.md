@@ -12,8 +12,8 @@ This is not essential. If you have a computer that can run Docker Compose, skip 
 * Proceed to "Add Storage". Ensure that the disk size is at least 120 GiB for running the API, or 240 GiB if you want to rebuild.
 * Proceed to "Configure Security Group". Add a rule allowing HTTP. The default IP range of `0.0.0.0/0, ::/0` (all addresses) is probably what you want.
 * "Review and Launch". Download the security key that you'll need to log into the system.
-* On your EC2 instances list, take note of the public IP of your new machine. Let's suppose it's `240.240.240.240`.
-* After a few minutes, go to http://240.240.240.240/ and you should get a response from the ConceptNet API. However, you won't be able to query anything, because the database hasn't loaded yet. That will take a few hours.
+* On your EC2 instances list, take note of the public IP of your new machine. Let's call it YOUR.IP.ADDR.
+* After a few minutes, go to http://YOUR.IP.ADDR/ and you should get a response from the ConceptNet API. However, you won't be able to query anything, because the database hasn't loaded yet. That will take a few hours.
 * You can SSH to the system, using the security key you downloaded, by following Amazon's instructions.
 
 ConceptNet is running inside Docker on the system. `docker logs conceptnet5_db_1` and `docker logs conceptnet5_api_1` will show you the logs.
