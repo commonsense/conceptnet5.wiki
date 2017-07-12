@@ -1,3 +1,29 @@
+## Running ConceptNet on Amazon Web Services
+
+Probably the most reliable way to run a copy of ConceptNet is to use the AMI that runs it on Amazon Web Services.
+
+This is not essential. If you have a computer that can run Docker Compose, skip to the "Running ConceptNet using Docker" section. Or, to run ConceptNet outside of a container on a machine that meets the requirements, you can use the standalone [[build process]].
+
+* Go to https://aws.amazon.com/ec2/, sign up if necessary, and log in if necessary.
+* Click "Launch Instance".
+* Choose "Community AMIs", search for "conceptnet-5.5.5", and select that image (`ami-99cec98f`).
+* Choose a machine type to launch. You can run the API on a `t2.medium` or better (currently less than 5 cents per hour). If you want to be able to modify and rebuild the data, however, you'll need an `r4.xlarge` or better.
+* Proceed to "Configure Instance Details". Set "Auto-assign Public IP" to "Enable".
+* Proceed to "Add Storage". Ensure that the disk size is at least 120 GiB for running the API, or 240 GiB if you want to rebuild.
+* Proceed to "Configure Security Group". Add a rule allowing HTTP. The default IP range of `0.0.0.0/0, ::/0` (all addresses) is probably what you want.
+* "Review and Launch". Download the security key that you'll need to log into the system.
+* On your EC2 instances list, take note of the public IP of your new machine. Let's suppose it's `240.240.240.240`.
+* After a few minutes, go to http://240.240.240.240/ and you should get a response from the ConceptNet API. However, you won't be able to query anything, because the database hasn't loaded yet. That will take a few hours.
+* You can SSH to the system, using the security key you downloaded, by following Amazon's instructions.
+
+ConceptNet is running inside Docker on the system. `docker logs conceptnet5_db_1` and `docker logs conceptnet5_api_1` will show you the logs.
+
+A systemd service is responsible for running the ConceptNet containers. You can stop it with `sudo systemctl stop conceptnet`, and restart it with `sudo systemctl start conceptnet`. If you merely stop the containers using Docker, the service will quickly restart them.
+
+The service configuration is in `~/conceptnet5/conceptnet.service`, and the Docker Compose configuration is in `~/conceptnet5/docker-compose.yml`. For more details about the Docker setup, read on.
+
+## Running ConceptNet using Docker
+
 [Docker](https://www.docker.com/) is a platform for making software reproducible, by reproducing the entire Linux environment it runs in.
 
 ConceptNet 5.5 uses Docker as the primary way of making its build process reproducible. If you want, you can ignore Docker and set up all the dependencies of ConceptNet separately, but Docker will make sure you have a container that satisfies all of ConceptNet's dependencies.
