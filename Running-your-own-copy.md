@@ -90,8 +90,8 @@ If you're changing the ConceptNet code, or if you start a build that fails (perh
 Here's what the volumes contain
 
 * `conceptnet5_psql`: The PostgreSQL database, in its loaded, non-portable form. Remove this to build a fresh database.
-* `conceptnet5_cn5data`: Where input data is downloaded to, and where intermediate data goes if you run the full build. If you want to restart the build process from scratch, remove this *and* `conceptnet5_psql`.
-* `conceptnet5_nginx`: the Web server's cache. The Web server takes advantage of the fact that each version of ConceptNet is immutable: once it renders a particular page, it saves it in the cache and never has to render it again. If you change the data or the page layout, remove `conceptnet5_nginx` to clear the cache.
+* `conceptnet5_data`: Where input data is downloaded to, and where intermediate data goes if you run the full build. If you want to restart the build process from scratch, remove this *and* `conceptnet5_psql`.
+* `conceptnet5_cache`: the Web server's cache. The Web server takes advantage of the fact that each version of ConceptNet is immutable: once it renders a particular page, it saves it in the cache and never has to render it again. If you change the data or the page layout, remove `conceptnet5_cache` to clear the cache.
 
 ## Building ConceptNet from raw data
 
@@ -99,11 +99,11 @@ This step is for people who want to make changes to ConceptNet's code or input d
 
 Remove all of ConceptNet's data volumes (see above), then run:
 
-    docker-compose run conceptnet scripts/build.sh
+    docker-compose run conceptnet build.sh
 
 Several hours later, you will have your own edition of ConceptNet, built from your local code.
 
-This step has higher system requirements than the others. You'll need about 240 GB of disk space and 16 GB of RAM.
+This step has higher system requirements than the others. You'll need about 240 GB of disk space and 30 GB of RAM.
 
 ## Reproducing the word embedding evaluation
 
