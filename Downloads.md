@@ -14,4 +14,4 @@ The five fields of each line are:
 * The node at the end of the edge
 * A JSON structure of additional information about the edge, such as its weight
 
-Downloads for previous versions of ConceptNet can be found at: http://conceptnet5.media.mit.edu/downloads/
+ConceptNet also provides pre-computed downloadable term vectors (a replacement for word2vec or GloVe, for example), called [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch). You can find links to ConceptNet Numberbatch downloads in [its own repository](https://github.com/commonsense/conceptnet-numberbatch).
