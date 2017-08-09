@@ -5,13 +5,15 @@ ConceptNet 5 comes largely from the hard work of hundreds of thousands of people
 The complete data in ConceptNet is available under the [Creative Commons
 Attribution-ShareAlike 4.0 license][CC-By-SA].
 
-Additionally, because we track the provenance of the data, you may extract and
-use a subset of its data under the [Creative Commons Attribution 4.0 license][CC-By].
-
 [CC-By-SA]: http://creativecommons.org/licenses/by-sa/4.0/
-[CC-By]: http://creativecommons.org/licenses/by/4.0/
 
-To give credit to ConceptNet, we suggest this text:
+Note that there are two clauses to this license, **attribution** and **share-alike**, and they are both important! You may not use ConceptNet without attribution. You may not use ConceptNet in a data set with an incompatible license. You may not add restrictions such as "non-commercial" or "research use only".
+
+If you use ConceptNet 5 in research, cite this paper:
+
+    Robert Speer and Catherine Havasi. "Representing General Relational Knowledge in ConceptNet 5." LREC 2012.
+
+To give credit to ConceptNet in software that uses it, put this text in a user-visible place:
 
     This work includes data from ConceptNet 5, which was compiled by the
     Commonsense Computing Initiative. ConceptNet 5 is freely available under
@@ -22,7 +24,6 @@ To give credit to ConceptNet, we suggest this text:
     projects, contributors to Wikimedia projects, DBPedia, OpenCyc, Games
     with a Purpose, Princeton University's WordNet, Francis Bond's Open
     Multilingual WordNet, and Jim Breen's JMDict.
-
 
 ## Credits and acknowledgements
 
