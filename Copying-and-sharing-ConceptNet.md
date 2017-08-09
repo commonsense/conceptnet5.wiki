@@ -16,11 +16,12 @@ To give credit to ConceptNet, we suggest this text:
     This work includes data from ConceptNet 5, which was compiled by the
     Commonsense Computing Initiative. ConceptNet 5 is freely available under
     the Creative Commons Attribution-ShareAlike license (CC BY SA 3.0) from
-    http://conceptnet5.media.mit.edu.
+    http://conceptnet.io.
 
     The included data was created by contributors to Commonsense Computing
-    projects, contributors to Wikimedia projects, Games with a Purpose,
-    Princeton University's WordNet, DBPedia, OpenCyc, and Umbel.
+    projects, contributors to Wikimedia projects, DBPedia, OpenCyc, Games
+    with a Purpose, Princeton University's WordNet, Francis Bond's Open
+    Multilingual WordNet, and Jim Breen's JMDict.
 
 
 ## Credits and acknowledgements
@@ -48,10 +49,11 @@ ConceptNet has been developed by:
 Significant amounts of data were imported from:
 
 * WordNet, a project of Princeton University
+* Open Multilingual WordNet, compiled by Francis Bond and Kyonghee Paik
 * Wikipedia and Wiktionary, collaborative projects of the Wikimedia Foundation
 * Luis von Ahn's "Games with a Purpose"
+* JMDict, compiled by Jim Breen
 * DBPedia
-* Umbel, a project of Structured Dynamics LLC
 
 Here is a short, incomplete list of people who have made significant
 contributions to the development of ConceptNet as a data resource, roughly in
@@ -85,30 +87,6 @@ Harshit Surana.
 Verbosity players are anonymous, so in the "sources" list, data from Verbosity
 is simply credited to the pseudonym "verbosity".
 
-
-### UMBEL
-
-UMBEL is available under a Creative Commons Attribution license. Here are
-UMBEL's license terms, adapted from [Umbel's documentation][Umbel]:
-
-UMBEL and its documentation are the joint creative works of [Structured Dynamics
-LLC][SD] and [Ontotext AD][Ontotext], which grant free use rights thereto, only
-limited by the attribution terms described in the [Creative Commons 3.0
-Attribution License][CC-By-3]. The copyrights to UMBEL and its documentation
-remain the sole rights of Structured Dynamics LLC and Ontotext AD.
-
-The UMBEL Reference Concept Ontology is based on a faithful but reduced subset
-extraction of concepts and relationships from the OpenCyc version of the Cyc
-knowledge base. As such, UMBEL is a lightweight reflection of these sources,
-but not nearly as capable nor complete.
-
-Use and relations based on UMBEL may therefore not be an accurate
-representation of what might be obtained in working directly with the source
-Cyc or OpenCyc knowledge bases.
-
-[Umbel]: http://umbel.org/resources/about/
-[SD]: http://structureddynamics.com/
-[Ontotext]: http://www.ontotext.com/index.html
 [CC-By-3]: http://creativecommons.org/licenses/by/3.0/
 
 
@@ -174,3 +152,7 @@ publicity pertaining to distribution of the software and/or database. Title to
 copyright in this software, database and any associated documentation shall at
 all times remain with Princeton University and LICENSEE agrees to preserve
 same.
+
+### Open Multilingual WordNet
+
+Open Multilingual WordNet was compiled by Francis Bond, Kyonghee Paik, and Ryan Foster, from data provided by many multilingual WordNet projects. Here is the [complete list of references](http://compling.hss.ntu.edu.sg/omw/#references) to the projects that created the data.
