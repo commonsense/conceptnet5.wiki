@@ -11,7 +11,8 @@ Note that there are two clauses to this license, **attribution** and **share-ali
 
 If you use ConceptNet 5 in research, cite this paper:
 
-    Robert Speer and Catherine Havasi. "Representing General Relational Knowledge in ConceptNet 5." LREC 2012.
+    Robert Speer and Catherine Havasi. "Representing General Relational Knowledge
+    in ConceptNet 5." LREC 2012.
 
 To give credit to ConceptNet in software that uses it, put this text in a user-visible place:
 
