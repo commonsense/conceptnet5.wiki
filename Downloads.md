@@ -1,4 +1,4 @@
-You can download a pre-built list of all the edges (assertions) in ConceptNet 5.5 in this [gzipped, tab-separated text file](https://s3.amazonaws.com/conceptnet/precomputed-data/2016/assertions/conceptnet-assertions-5.5.0.csv.gz).
+You can download a pre-built list of all the edges (assertions) in ConceptNet 5.5 in this [gzipped, tab-separated text file](https://s3.amazonaws.com/conceptnet/downloads/2017/edges/conceptnet-assertions-5.5.5.csv.gz).
 
 As an example, here's the first line in the file (an Abkhaz word and its antonym):
 
@@ -13,5 +13,9 @@ The five fields of each line are:
 * The node at the start of the edge
 * The node at the end of the edge
 * A JSON structure of additional information about the edge, such as its weight
+
+Current version: [conceptnet-assertions-5.5.5.csv.gz](https://s3.amazonaws.com/conceptnet/downloads/2017/edges/conceptnet-assertions-5.5.5.csv.gz).
+
+Older version: [conceptnet-assertions-5.5.0.csv.gz](https://s3.amazonaws.com/conceptnet/precomputed-data/2016/assertions/conceptnet-assertions-5.5.0.csv.gz).
 
 ConceptNet also provides pre-computed downloadable term vectors (a replacement for word2vec or GloVe, for example), called [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch). You can find links to ConceptNet Numberbatch downloads in [its own repository](https://github.com/commonsense/conceptnet-numberbatch).
