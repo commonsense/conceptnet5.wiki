@@ -69,3 +69,16 @@ Some other files you can build by request (type `snakemake` followed by the file
 
 * `vectors/numberbatch.h5`: the full ConceptNet Numberbatch matrix, with a larger vocabulary and more precision than `vectors/mini.h5`
 * `vectors/evaluation.h5`: evaluation results comparing `numberbatch.h5` to other pre-computed word embeddings
+
+## Running the Web server
+
+If you have built the PostgreSQL database, you can run the web server to serve the API. (You also need to build `vectors/mini.h5` if you want to be able to make `/related` queries.)
+
+You can serve the API by running it as a Python script. You have to be in the `web` subdirectory of the repository, or else it won't be able to find its files:
+
+```sh
+cd web
+python conceptnet_web/api.py
+```
+
+This is not how the actual server on http://conceptnet.io runs -- that server runs as `uwsgi` processes inside the high-performance `nginx` web server. In the `web/server` directory you'll find some configuration for this that you could copy into various system directories, but it's actually all orchestrated via Docker. If you want to run a realistic clone of conceptnet.io, see [[Running your own copy]].
