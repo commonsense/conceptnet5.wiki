@@ -35,7 +35,7 @@ Some common relations:
 | /r/Entails | If A is happening, B is also happening. (This may be merged with HasPrerequisite in a later version.) | run → move
 | /r/MannerOf | A is a specific way to do B. Similar to "IsA", but for verbs. | auction → sale
 | /r/LocatedNear | A and B are typically found near each other. Symmetric. | chair ↔ table
-| /r/HasContext | A is a word used in the context of B, which could be a topic area, technical field, or regional dialect. | astern → ship
+| /r/HasContext | A is a word used in the context of B, which could be a topic area, technical field, or regional dialect. | astern → ship; arvo → Australia
 | /r/dbpedia/... | Some relations have been provisionally imported from DBPedia, and don't correspond to any of the existing relations. For now, these are in the `/r/dbpedia/...` namespace, such as `/r/dbpedia/genre`. The DBPedia relations represented this way are `genre`, `influencedBy`, `knownFor`, `occupation`, `language`, `field`, `product`, `capital`, and `leader`.
 
 ### Negative relations
