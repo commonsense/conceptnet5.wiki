@@ -26,6 +26,41 @@ When used together with some extra code in `conceptnet5.vectors`, ConceptNet Num
 
 [numberbatch]: https://github.com/commonsense/conceptnet-numberbatch
 
+## Using the API
+
+### How do I get started using the ConceptNet API?
+
+We went to some effort to make the API responses look nice in a Web browser. The JSON gets formatted and highlighted, and values that are references to other URLs you can look up become links, so you can just explore by following these links.
+
+Try clicking the link below and you'll be using the ConceptNet API:
+
+http://api.conceptnet.io/c/en/example
+
+Of course you don't have to be a Web browser. If you have `curl` (a small command-line HTTP utility) on your computer, try running this at the command line:
+
+    curl http://api.conceptnet.io/c/en/example
+
+Or in Python, using the `requests` library:
+
+    import requests
+    requests.get('http://api.conceptnet.io/c/en/example').json()
+
+There are more things you can do that won't be quite so obvious just from looking at the responses, so once you've explored a little, go read the [[API]] documentation.
+
+### I queried the API and got a bunch of HTML formatting. How do I just get the JSON?
+
+We were trying to only send you the formatted HTML if it looked like you were using a Web browser, but maybe we're wrong, and maybe you just want the plain JSON anyway. Add `?format=json` to the URL that you query. For example:
+
+http://api.conceptnet.io/c/en/example?format=json
+
+Try going to that URL in Firefox, which has its own built-in JSON formatter. It won't give you a way to follow the links, but other than that, it's pretty nice.
+
+### What format are these API responses in?
+
+[JSON-LD][], a linked data format that on the surface is just reasonable-looking JSON, and under the hood, preserves some of the good parts of RDF and the Semantic Web.
+
+[JSON-LD]: https://json-ld.org/
+
 ## Comparisons to other projects
 
 ### How does ConceptNet compare to WordNet?
