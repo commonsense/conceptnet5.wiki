@@ -66,6 +66,16 @@ At the command line, in the root of the ConceptNet repository (which contains a 
 
 This will start downloading the data and loading it into PostgreSQL, and also start serving the Web interface on localhost. (It uses the standard Web port, port 80. If your machine already runs a Web server, edit `docker-compose.yml` and change the `ports` entry from `"80:80"` to something else like `"8000:80"`.)
 
+You can discover the local address of your docker machine to connect to the ConceptNet instance:
+
+    docker-machine ip
+
+This prints the accessible IP address such as `192.168.99.101`, Allowing access to the ConceptNet Web interface though the configured port, `198.128.99.101:8000`. You can discover the hosted port by inspecting your docker instance once it's ready:
+
+   docker inspect <CONTAINER_ID> 
+
+Within the given JSON response, key `NetworkSettings > Ports > 80/tcp > HostPort` will provide the accessible instance port.
+
 The only problem is that you won't be able to browse ConceptNet, because the database will still be loading. It turns out to unavoidably take a while to load data into a PostgreSQL database. In my experience, you need to wait about 3 hours.
 
 The loading process will output several warnings that aren't important:
