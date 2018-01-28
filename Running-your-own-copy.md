@@ -72,7 +72,7 @@ You can discover the local address of your docker machine to connect to the Conc
 
 This prints the accessible IP address such as `192.168.99.101`, Allowing access to the ConceptNet Web interface though the configured port, `198.128.99.101:8000`. You can discover the hosted port by inspecting your docker instance once it's ready:
 
-   docker inspect <CONTAINER_ID> 
+    docker inspect <CONTAINER_ID> 
 
 Within the given JSON response, key `NetworkSettings > Ports > 80/tcp > HostPort` will provide the accessible instance port.
 
