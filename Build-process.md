@@ -1,16 +1,16 @@
-We recommend following the [[Docker]] process to make the entire ConceptNet build reproducible, with all its dependencies built in.
+Setting up a complete installation of ConceptNet requires some Python code, some associated technology such as PostgreSQL, and various dependencies. This guide attempts to walk you through how to set it up.
 
-If you want to go it alone without Docker, here's what you need:
+You will need:
 
 * A Unix system with command-line tools like `sort` and `grep`
-* Python 3.4 or later, with development headers (`python3-dev`)
+* Python 3.5 or later, with development headers (`python3-dev`)
 * A Python environment where you can install packages without `sudo` (for example, using virtualenv)
-* PostgreSQL 9.5 and the ability to create databases
-  * Set up the permissions so that you can run "createdb conceptnet5" as your current user, without sudo.
+* PostgreSQL 9.5 or later (including 10), and the ability to create databases
+  * Set up PostgreSQL's permissions so that you can run "createdb conceptnet5" as your current user, without sudo.
 * Git
 * 240 GB of free disk space
 * At least 30 GB of available RAM
-* The time and bandwidth to download 12 GB of raw data
+* The time and bandwidth to download 24 GB of raw data
 * The `numpy` and `scipy` libraries
 * The `libhdf5-dev` library for reading and writing HDF5 tables
 * The `libmecab-dev` library for tokenizing Japanese, and its dictionary, `mecab-ipadic-utf8`
@@ -34,7 +34,11 @@ If you are installing a version of ConceptNet 5 prior to 5.5.5, such as to repro
 
 ### Setting up PostgreSQL
 
-Install PostgreSQL 9.5 or later, and make sure your user account has the ability to create databases. (This is outside the scope of this tutorial. See [How to install and use PostgreSQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04).)
+Install PostgreSQL 9.5 or later, and make sure your user account has the ability to create databases. This command, for example, will install PostgreSQL 10 on Ubuntu:
+
+    sudo apt install postgresql-10
+
+(This is outside the scope of this tutorial. See [How to install and use PostgreSQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04).)
 
 Your PostgreSQL user account has to be able to access the database by connecting to a local address, not just using the "Unix domain socket" that the `psql` command uses. You'll either need to set a password on your PostgreSQL account and store that in the `CONCEPTNET_DB_PASSWORD` environment variable, or follow [a guide such as this one](https://gist.github.com/p1nox/4953113) to not require a password when connecting locally.
 
@@ -74,11 +78,19 @@ Some other files you can build by request (type `snakemake` followed by the file
 
 If you have built the PostgreSQL database, you can run the web server to serve the API. (You also need to build `vectors/mini.h5` if you want to be able to make `/related` queries.)
 
-You can serve the API by running it as a Python script. You have to be in the `web` subdirectory of the repository, or else it won't be able to find its files:
+Install the sub-package for the Web server:
 
 ```sh
 cd web
+pip install -e .
+```
+
+You can serve the API by running it as a Python script. You have to be in the `web` subdirectory of the repository (the one we just `cd`ed to above), or else it won't be able to find its files:
+
+```sh
 python conceptnet_web/api.py
 ```
 
-This is not how the actual server on http://conceptnet.io runs -- that server runs as `uwsgi` processes inside the high-performance `nginx` web server. In the `web/server` directory you'll find some configuration for this that you could copy into various system directories, but it's actually all orchestrated via Docker. If you want to run a realistic clone of conceptnet.io, see [[Running your own copy]].
+This is not how the actual server on http://conceptnet.io runs -- that server runs as `uwsgi` processes inside the high-performance `nginx` web server.
+
+Currently, we set up the server using [Puppet](https://github.com/commonsense/conceptnet-puppet). This process is not well-documented yet. If you choose to use our Puppet scripts, keep in mind that they will overwrite a fair amount of your own system configuration -- you probably only want to run the scripts on a fresh machine or on a VM.
