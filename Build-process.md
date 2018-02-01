@@ -34,11 +34,11 @@ If you are installing a version of ConceptNet 5 prior to 5.5.5, such as to repro
 
 ### Setting up PostgreSQL
 
-Install PostgreSQL 9.5 or later, and make sure your user account has the ability to create databases. This command, for example, will install PostgreSQL 10 on Ubuntu:
+Install PostgreSQL 9.5 or later. This command, for example, will install PostgreSQL 10 on Ubuntu:
 
     sudo apt install postgresql-10
 
-(This is outside the scope of this tutorial. See [How to install and use PostgreSQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04).)
+You'll need to configure PostgreSQL's permissions so that you can create and write to a database as your current user. The details of this are outside the scope of this tutorial. See [How to install and use PostgreSQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04).
 
 Your PostgreSQL user account has to be able to access the database by connecting to a local address, not just using the "Unix domain socket" that the `psql` command uses. You'll either need to set a password on your PostgreSQL account and store that in the `CONCEPTNET_DB_PASSWORD` environment variable, or follow [a guide such as this one](https://gist.github.com/p1nox/4953113) to not require a password when connecting locally.
 
