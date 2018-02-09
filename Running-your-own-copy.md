@@ -5,6 +5,10 @@ Probably the most reliable way to run a copy of ConceptNet is to use the AMI tha
 This is not essential. If you have a computer that can run Docker Compose, skip to the "Running ConceptNet using Docker" section. Or, to run ConceptNet outside of a container on a machine that meets the requirements, you can use the standalone [[build process]].
 
 * Go to https://aws.amazon.com/ec2/, sign up if necessary, and log in if necessary.
+* The ConceptNet image is hosted in the "US East (N. Virginia)" region, also known as `us-east-1`. You may be in a different region by default. The black bar in the upper right should look like this, and if it doesn't, you should click the drop-down and choose "US East (N. Virginia)":
+
+![The upper right portion of the AWS console, showing the region selector](https://i.imgur.com/Lq1f71Q.png)
+
 * Click "Launch Instance".
 * Choose "Community AMIs", search for "conceptnet-5.5.5", and select that image (`ami-99cec98f`).
 * Choose a machine type to launch. You can run the API on a `t2.medium` or better (currently less than 5 cents per hour). If you want to be able to modify and rebuild the data, however, you'll need an `r4.xlarge` or better.
