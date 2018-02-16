@@ -22,7 +22,7 @@ Each concept has at least three components: the initial **/c** to make it a conc
 * **/c/en/read/v** is the English word "read", in all its senses that are verbs.
 * **/c/ja/紙** is the Japanese concept meaning "paper".
 
-Wordnet One character code indicating the synset type for example `/c/en/accountably/r`:
+Wordnet one character code indicating the synset type for example `/c/en/accountably/r`:
 
 * `/n`: NOUN 
 * `/v`: VERB 
