@@ -24,11 +24,11 @@ Each concept has at least three components: the initial **/c** to make it a conc
 
 Wordnet One character code indicating the synset type for example `/c/en/accountably/r`:
 
-* **/n**    NOUN 
-* **/v**    VERB 
-* **/a**    ADJECTIVE 
-* **/s**    ADJECTIVE SATELLITE 
-* **/r**    ADVERB 
+* `/n`: NOUN 
+* `/v`: VERB 
+* `/a`: ADJECTIVE 
+* `/s`: ADJECTIVE SATELLITE 
+* `/r`: ADVERB 
 
 ### Assertion URIs
 
