@@ -27,6 +27,8 @@ Would you like to try improving on the parser that created ConceptNet from the O
 * Text that someone probably typed as free text (or if they filled in a template, we didn't keep track of that fact): https://s3.amazonaws.com/conceptnet/downloads/2018/omcs-sentences-free.txt
 * Text from various sources, including free text, templates, games, responses to questions, and so on: https://s3.amazonaws.com/conceptnet/downloads/2018/omcs-sentences-more.txt
 
+Remember: this data comes from various forms of crowdsourcing. Sentences in these files are not necessarily true, useful, or appropriate.
+
 ## Term vectors (embeddings)
 
 ConceptNet also provides pre-computed downloadable term vectors (a replacement for word2vec or GloVe, for example), called [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch). You can find links to ConceptNet Numberbatch downloads in [its own repository](https://github.com/commonsense/conceptnet-numberbatch).
