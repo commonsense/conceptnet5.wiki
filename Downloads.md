@@ -1,3 +1,5 @@
+## Assertions
+
 You can download a pre-built list of all the edges (assertions) in ConceptNet 5.5 in this [gzipped, tab-separated text file](https://s3.amazonaws.com/conceptnet/downloads/2017/edges/conceptnet-assertions-5.5.5.csv.gz).
 
 As an example, here's the first line in the file (an Abkhaz word and its antonym):
@@ -17,5 +19,14 @@ The five fields of each line are:
 Current version: [conceptnet-assertions-5.5.5.csv.gz](https://s3.amazonaws.com/conceptnet/downloads/2017/edges/conceptnet-assertions-5.5.5.csv.gz).
 
 Older version: [conceptnet-assertions-5.5.0.csv.gz](https://s3.amazonaws.com/conceptnet/precomputed-data/2016/assertions/conceptnet-assertions-5.5.0.csv.gz).
+
+## Raw sentences
+
+Would you like to try improving on the parser that created ConceptNet from the Open Mind Common Sense data? Here's a tab-separated table containing the original text.
+
+* Text that someone probably typed as free text (or if they filled in a template, we didn't keep track of that fact): https://s3.amazonaws.com/conceptnet/downloads/2018/omcs-sentences-free.txt
+* Text from various sources, including free text, templates, games, responses to questions, and so on: https://s3.amazonaws.com/conceptnet/downloads/2018/omcs-sentences-more.txt
+
+## Term vectors (embeddings)
 
 ConceptNet also provides pre-computed downloadable term vectors (a replacement for word2vec or GloVe, for example), called [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch). You can find links to ConceptNet Numberbatch downloads in [its own repository](https://github.com/commonsense/conceptnet-numberbatch).
