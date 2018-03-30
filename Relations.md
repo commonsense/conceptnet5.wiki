@@ -4,7 +4,7 @@ In ConceptNet 5, we define a set of relations that can apply to text in any lang
 
 The set of possible relations is chosen to capture common, informative patterns from our various data sources. It may expand in future minor versions of ConceptNet 5.
 
-Some common relations:
+This table lists the relations that currently exist in ConceptNet 5:
 
 | Relation URI | Description | Examples
 | ------------ | ----------- | --------
