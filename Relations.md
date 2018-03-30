@@ -29,6 +29,7 @@ Some common relations:
 | /r/CreatedBy | B is a process or agent that creates A. | cake → bake
 | /r/Synonym | A and B have very similar meanings. They may be translations of each other in different languages. This is the *synonym* relation in WordNet as well. Symmetric. | sunlight ↔ sunshine 
 | /r/Antonym | A and B are opposites in some relevant way, such as being opposite ends of a scale, or fundamentally similar things with a key difference between them. Counterintuitively, two concepts must be quite similar before people consider them antonyms. This is the *antonym* relation in WordNet as well. Symmetric. | black ↔ white; hot ↔ cold
+| /r/DistinctFrom | A and B are distinct member of a set; something that is A is not B. Symmetric. | red ↔ blue; August ↔ September
 | /r/DerivedFrom | A is a word or phrase that appears within B and contributes to B's meaning. | pocketbook → book
 | /r/SymbolOf | A symbolically represents B. | red → fervor
 | /r/DefinedAs | A and B overlap considerably in meaning, and B is a more explanatory version of A. | peace → absence of war
