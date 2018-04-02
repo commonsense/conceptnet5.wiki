@@ -178,7 +178,7 @@ If you contribute to [Wiktionary](https://en.wiktionary.org/) and follow their g
 
 ### What I mean is, can I make my own version of ConceptNet that includes information that I need in my domain?
 
-Well, you can reproduce ConceptNet's build process using [[Docker]] and change the code to import a new source of data. This may or may not accomplish what you want.
+Well, you can reproduce ConceptNet's [[build process]] and change the code to import a new source of data. This may or may not accomplish what you want.
 
 What ConceptNet is designed for is representing general knowledge. Making a useful domain-specific semantic model is a rather different process, in our experience. The software we built on top of ConceptNet to make this possible eventually became our company, [Luminoso](http://www.luminoso.com). Luminoso provides software as a service that creates domain-specific semantic models, which make use of ConceptNet so they can start out knowing what words mean and just have to learn what's different in your domain.
 
