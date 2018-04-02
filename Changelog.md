@@ -1,3 +1,26 @@
+## ConceptNet 5.6 (April 2018)
+
+Data changes:
+
+- Added data from CEDict, an open-data Chinese translation dictionary.
+- Added data from the Unicode CLDR describing emoji in a number of languages. This helps to create a multilingual alignment for a number of words, especially words for emotions. The emoji themselves appear with the language code `mul`, as in [/c/mul/😂](http://conceptnet.io/c/mul/%F0%9F%98%82).
+- Uses the `preprocess_text` function from [wordfreq 2.0](https://github.com/LuminosoInsight/wordfreq/) to perform stronger standardization (normalization) of text. Arabic, Hebrew, Persian, and Urdu terms, for example, will appear consistently without vowel points as they do in natural text, even when dictionary-like sources use vowel points. Serbian/Croatian/Bosnian terms are consistently in the Latin alphabet.
+- The term vectors (word embeddings) for looking up related terms have been updated to account for the new data, which will become a new release of ConceptNet Numberbatch.
+- Fixed bugs in [wikiparsec](https://github.com/LuminosoInsight/wikiparsec), our Wiktionary parser, and updated the data. This removes some spurious assertions that terms were "derived from" a vaguely-related term in another language.
+- Updated the source data from English Wiktionary.
+
+API changes:
+
+- All keys in the API responses should resolve as JSON-LD properties.
+- Objects returned by the API now contain type information.
+
+Build process changes:
+
+- The raw data is hosted on Zenodo, providing a long-term URL for the data needed to start the build process.
+- The build uses `wget` to download data instead of `curl`, so that it's more resilient to network interruptions.
+- We're giving up on Docker, whose design isn't very good for working with moderate amounts of static data. We're instead improving the instructions for running the ConceptNet code on an arbitrary Linux computer, and providing an Amazon Web Services AMI where these instructions have been run.
+- Added the `/x/` namespace for sub-words, which we intend to use for better lookup of term vectors. The code exists for a "morph-fitting" process that uses these when building the vector space, but it's disabled for now.
+
 ## ConceptNet 5.5.5 (July 2017)
 
 Data changes:
