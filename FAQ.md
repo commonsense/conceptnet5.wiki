@@ -10,7 +10,7 @@ ConceptNet is a knowledge graph of things people know and computers should know,
 
 ConceptNet is a resource. You can use it as part of making an AI that understands the meanings of words people use.
 
-ConceptNet is not itself a chatbot. Some chatbot systems have used ConceptNet as a resource, but this is not a primary use case that ConceptNet is designed for.
+ConceptNet is not a chatbot. Some chatbot systems have used ConceptNet as a resource, but this is not a primary use case that ConceptNet is designed for.
 
 ### How can I see what ConceptNet knows?
 
@@ -46,6 +46,25 @@ Or in Python, using the `requests` library:
     requests.get('http://api.conceptnet.io/c/en/example').json()
 
 There are more things you can do that won't be quite so obvious just from looking at the responses, so once you've explored a little, go read the [[API]] documentation.
+
+### The API returns fewer results than I saw on the Web interface. Where are the rest of the results?
+
+There are more pages of results that you can request. The default page size is set to 20 -- this speeds up the responses, and makes sure you _notice_ that there aren't many results.
+
+When the API results are paginated, the response will end with a section that looks like this:
+
+```
+  "view": {
+    "@id": "/c/en/example?offset=0&limit=20",
+    "@type": "PartialCollectionView",
+    "comment": "There are more results. Follow the 'nextPage' link for more.",
+    "firstPage": "/c/en/example?offset=0&limit=20",
+    "nextPage": "/c/en/example?offset=20&limit=20",
+    "paginatedProperty": "edges"
+  }
+```
+
+As the comment states, "nextPage" contains a link to the next page of results. If you're viewing the API response in a Web browser, you can click the link to see more results.
 
 ### I queried the API and got a bunch of HTML formatting. How do I just get the JSON?
 
