@@ -49,7 +49,7 @@ There are more things you can do that won't be quite so obvious just from lookin
 
 ### The API returns fewer results than I saw on the Web interface. Where are the rest of the results?
 
-There are more pages of results that you can request. The default page size is set to 20 -- this speeds up the responses, and makes sure you _notice_ that there aren't many results.
+There are more pages of results. The default page size is set to 20 -- this speeds up the responses, and makes sure you _notice_ that there aren't many results.
 
 When the API results are paginated, the response will end with a section that looks like this:
 
