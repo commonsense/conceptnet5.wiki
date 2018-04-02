@@ -1,4 +1,4 @@
-## ConceptNet 5.5.5 (July 2016)
+## ConceptNet 5.5.5 (July 2017)
 
 Data changes:
 
