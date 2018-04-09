@@ -12,7 +12,7 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 
 ### Running your own copy
 
-* [[Running your own copy]] - How to run your own copy of ConceptNet by reproducing its infrastructure and data, using either Amazon Web Services or Docker
+* [[Running your own copy]] - How to run your own copy of ConceptNet by reproducing its infrastructure and data, using Amazon Web Services
 * [[Build process]] - How to build the ConceptNet data locally on a Unix system, and what you get as a result.
 * [[Copying and sharing ConceptNet]] - ConceptNet is open data, and we want you to copy it and put it to new uses.
 * [[Downloads]]
