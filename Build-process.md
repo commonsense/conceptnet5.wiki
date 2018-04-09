@@ -39,7 +39,7 @@ sudo su conceptnet
 cd ~/conceptnet5
 ```
 
-Congratulations! Now that you've used our automated setup, you get to most of the rest of the directions. Scroll all the way down to "Running the build".
+Congratulations! Now that you've used our automated setup, you get to skip most of the rest of the directions. Scroll all the way down to "Running the build".
 
 
 ## The hard way (bring your own computer system)
