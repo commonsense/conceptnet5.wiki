@@ -1,6 +1,50 @@
 Setting up a complete installation of ConceptNet requires some Python code, some associated technology such as PostgreSQL, and various dependencies. This guide attempts to walk you through how to set it up.
 
-You will need:
+## The easy way (Puppet)
+
+We can automate a lot of this setup with the use of Puppet, a tool for managing the global configuration of computers and getting them into a consistent state.
+
+Because of the way Puppet works, we **do not recommend running it on a computer you use for anything else**. It will change all kinds of system configuration files. It will turn your general-purpose computer into a ConceptNet-running computer.
+
+We recommend running it on a fresh virtual machine that hasn't been used for anything else. If these instructions don't work out for you, you should be able to delete the machine, and lose nothing of value except for your time.
+
+You should have:
+
+* A virtual machine running Ubuntu 16.04 Xenial, ideally freshly deployed
+* 240 GB of disk space
+* 30 GB of RAM
+* The time and bandwidth to download 24 GB of raw data
+* Git
+
+We use Puppet 3, despite that it's outdated, because (a) it's an official Ubuntu package and (b) the current version of Puppet doesn't seem to support the use case of configuring the single machine it's running on. Puppet documentation makes an analogy to "pets vs. cattle", and suggests that Puppet is designed for managing fleets of machines like cattle. This is fine for them. However, ConceptNet machines are pets. You don't need a herd of them. You are probably not going to need more than one.
+
+To set up your virtual machine using Puppet, first get our repository of Puppet configuration:
+
+```sh
+git clone https://github.com/commonsense/conceptnet-puppet
+```
+
+Then follow its setup instructions, which will install Puppet 3 and use it to configure the system to run the ConceptNet build:
+
+```sh
+cd conceptnet-puppet
+sudo sh puppet-setup.sh
+sudo sh puppet-apply.sh
+```
+
+Become the newly-created `conceptnet` user and change your directory to the ConceptNet repository:
+
+```
+sudo su conceptnet
+cd ~/conceptnet5
+```
+
+Congratulations! Now that you've used our automated setup, you get to most of the rest of the directions. Scroll all the way down to "Running the build".
+
+
+## The hard way (bring your own computer system)
+
+If you are running this on an existing computer, you will need:
 
 * A Unix system with command-line tools like `sort` and `grep`
 * Python 3.5 or later, with development headers (`python3-dev`)
@@ -14,8 +58,6 @@ You will need:
 * The `numpy` and `scipy` libraries
 * The `libhdf5-dev` library for reading and writing HDF5 tables
 * The `libmecab-dev` library for tokenizing Japanese, and its dictionary, `mecab-ipadic-utf8`
-
-## Step-by-step setup
 
 ### Installing code and dependencies
 
@@ -54,7 +96,11 @@ Install ConceptNet as a python package in your environment, including the option
 
     pip install -e '.[vectors]'
 
-Finally, run the Snakemake build:
+## Running the build
+
+Now that you've either done the manual installation described in the section above, or used Puppet to automate it, you can run the build process which creates the ConceptNet graph from raw data. This process uses a build tool for reproducible data science called [Snakemake](https://snakemake.readthedocs.io/en/stable/).
+
+Start the build by running:
 
     ./build.sh
 
@@ -76,9 +122,13 @@ Some other files you can build by request (type `snakemake` followed by the file
 
 ## Running the Web server
 
-If you have built the PostgreSQL database, you can run the web server to serve the API. (You also need to build `vectors/mini.h5` if you want to be able to make `/related` queries.)
+If you ran the Puppet installation, then the Web server that serves the API will be running for you, and all you need to do is restart the process:
 
-Install the sub-package for the Web server:
+```
+sudo systemctl restart conceptnet
+```
+
+Otherwise, you've got more installation steps. Install the sub-package for the Web server:
 
 ```sh
 cd web
@@ -91,6 +141,4 @@ You can serve the API by running it as a Python script. You have to be in the `w
 python conceptnet_web/api.py
 ```
 
-This is not how the actual server on http://conceptnet.io runs -- that server runs as `uwsgi` processes inside the high-performance `nginx` web server.
-
-Currently, we set up the server using [Puppet](https://github.com/commonsense/conceptnet-puppet). This process is not well-documented yet. If you choose to use our Puppet scripts, keep in mind that they will overwrite a fair amount of your own system configuration -- you probably only want to run the scripts on a fresh machine or on a VM.
+This will run the API inside Flask's simple Web server. The Puppet version of the setup actually sets up a more efficient web server, using Nginx and uWSGI. You could configure these yourself, but we don't recommend it. You'd be better off getting a VM and running our Puppet process on it.
