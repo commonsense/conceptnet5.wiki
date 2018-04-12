@@ -44,7 +44,7 @@ This table lists the relations that currently exist in ConceptNet 5:
 | /r/CausesDesire| A makes someone want B. | having no food → go to a store
 | /r/MadeOf | A is made of B. | bottle → plastic
 | /r/ReceivesAction | B can be done to A. | button → push
-| /r/InstanceOf | A is an example of B | meringue → dessert
+| /r/InstanceOf | A is an example of B. | meringue → dessert
 
 
 ### Negative relations
