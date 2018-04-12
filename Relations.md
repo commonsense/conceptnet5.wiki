@@ -38,6 +38,14 @@ This table lists the relations that currently exist in ConceptNet 5:
 | /r/LocatedNear | A and B are typically found near each other. Symmetric. | chair ↔ table
 | /r/HasContext | A is a word used in the context of B, which could be a topic area, technical field, or regional dialect. | astern → ship; arvo → Australia
 | /r/dbpedia/... | Some relations have been provisionally imported from DBPedia, and don't correspond to any of the existing relations. For now, these are in the `/r/dbpedia/...` namespace, such as `/r/dbpedia/genre`. The DBPedia relations represented this way are `genre`, `influencedBy`, `knownFor`, `occupation`, `language`, `field`, `product`, `capital`, and `leader`.
+| /r/SimilarTo | A is similar to B. Symmetric. | mixer ↔ food processor
+| /r/EtymologicallyRelatedTo | A and B have a common origin. Symmetric. | folkmusiikki ↔ folk music
+| /r/EtymologicallyDerivedFrom | A is derived from B. | dejta → date
+| /r/CausesDesire| A makes someone want B. | having no food → go to a store
+| /r/MadeOf | A is made of B. | bottle → plastic
+| /r/ReceivesAction | B can be done to A. | button → push
+| /r/InstanceOf | A is an example of B | meringue → dessert
+
 
 ### Negative relations
 
