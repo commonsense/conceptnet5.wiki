@@ -103,20 +103,9 @@ Wiktionary and Wikipedia are collaborative projects, authored by their
 respective online communities. They are currently released under the [Creative
 Commons Attribution-ShareAlike license][CC-By-SA-3].
 
-Wikimedia encourages giving attribution by providing links to the hosted pages
-that the data came from, and DBPedia asks for the same thing in turn. In the
-raw data and the Web API, the sources of Wikimedia contributions can be found
-as URLs following the token `/s/web`.
+Wikimedia encourages giving attribution by providing links to the hosted pages that the data came from, and DBPedia asks for the same thing in turn. In addition to crediting the assertions that came from Wiktionary and DBPedia, we also provide "ExternalURL" edges pointing to the page that they came from. For example, the term [/c/de/sprache](http://conceptnet.io/c/de/sprache) has an ExternalURL link pointing to http://en.wiktionary.org/wiki/Sprache. Its list of individual contributors can be seen by [following its "History" link](https://en.wiktionary.org/w/index.php?title=Sprache&action=history).
 
-For example, an assertion attributed to `/s/web/de.wiktionary.org/wiki/Sprache/`
-uses information extracted from the page that can be seen on the Web at
-http://de.wiktionary.org/wiki/Sprache. Its list of individual contributors can
-be seen at: http://de.wiktionary.org/wiki/Sprache?action=history
-
-Information from DBPedia is credited in a way that is designed to encourage
-interoperability with DBPedia. ConceptNet nodes that use information from
-DBPedia are linked to their DBPedia nodes in RDF N-Triples format. These links
-can be found in the `data/sw_map` directory.
+The URLs of links to DBPedia are the same as the resource names that DBPedia uses, encouraging interoperability with their linked data.
 
 [wiktionary]: http://wiktionary.org/
 [wikipedia]: http://wikipedia.org/
