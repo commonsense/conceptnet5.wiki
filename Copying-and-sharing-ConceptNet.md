@@ -55,6 +55,8 @@ Significant amounts of data were imported from:
 * Wikipedia and Wiktionary, collaborative projects of the Wikimedia Foundation
 * Luis von Ahn's "Games with a Purpose"
 * JMDict, compiled by Jim Breen
+* CC-CEDict, by MDBG
+* The Unicode CLDR
 * DBPedia
 
 Here is a short, incomplete list of people who have made significant
