@@ -104,6 +104,15 @@ Start the build by running:
 
     ./build.sh
 
+### Testing
+
+After building ConceptNet you can test the results of the build process by running:
+
+    ./test.sh
+
+Don't worry if you see a few warnings (like FutureWarning and UserWarning) during the tests; those are 
+expected.  If the last line of output from the tests is "Success" then all is well.
+
 ### What you get
 Here are some useful outputs of the build process:
 
