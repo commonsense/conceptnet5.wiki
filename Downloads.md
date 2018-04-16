@@ -17,9 +17,9 @@ The five fields of each line are:
 * A JSON structure of additional information about the edge, such as its weight
 
 ### Versions
-* Current version: [conceptnet-assertions-5.6.0.csv.gz](https://s3.amazonaws.com/conceptnet/downloads/2018/edges/conceptnet-assertions-5.6.0.csv.gz)
-* [conceptnet-assertions-5.5.5.csv.gz](https://s3.amazonaws.com/conceptnet/downloads/2017/edges/conceptnet-assertions-5.5.5.csv.gz).
-* [conceptnet-assertions-5.5.0.csv.gz](https://s3.amazonaws.com/conceptnet/precomputed-data/2016/assertions/conceptnet-assertions-5.5.0.csv.gz).
+* [Current version: 5.6.0](https://s3.amazonaws.com/conceptnet/downloads/2018/edges/conceptnet-assertions-5.6.0.csv.gz)
+* [Version 5.5.5](https://s3.amazonaws.com/conceptnet/downloads/2017/edges/conceptnet-assertions-5.5.5.csv.gz)
+* [Version 5.5.0](https://s3.amazonaws.com/conceptnet/precomputed-data/2016/assertions/conceptnet-assertions-5.5.0.csv.gz)
 
 ## Raw sentences
 
