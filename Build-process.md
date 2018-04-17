@@ -126,8 +126,8 @@ Here are some useful outputs of the build process:
 
 Some other files you can build by request (type `snakemake` followed by the file name):
 
-* `vectors/numberbatch.h5`: the full ConceptNet Numberbatch matrix, with a larger vocabulary and more precision than `vectors/mini.h5`
-* `vectors/evaluation.h5`: evaluation results comparing `numberbatch.h5` to other pre-computed word embeddings
+* `data/vectors/numberbatch.h5`: the full ConceptNet Numberbatch matrix, with a larger vocabulary and more precision than `vectors/mini.h5`
+* `data/stats/evaluation.h5`: evaluation results comparing `numberbatch.h5` to other pre-computed word embeddings
 
 ## Running the Web server
 
