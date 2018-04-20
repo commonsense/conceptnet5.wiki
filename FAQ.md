@@ -199,7 +199,7 @@ Probably one of the following reasons:
 - [ ] It takes more than a day to import a medium-sized graph such as ConceptNet
 - [ ] It inflates the size of the data it stores by a factor of more than 10
 - [ ] It assumes every user has access to and wants to use a distributed computing cluster
-- [ ] It doesn't run well inside a container
+- [ ] It would be hard for people who want their own copy of ConceptNet to install it
 - [ ] It's not free software
 - [ ] It has a restriction on it that would prevent people from reusing ConceptNet, such as the GPL or "academic use only"
 
