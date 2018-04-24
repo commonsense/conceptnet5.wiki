@@ -1,4 +1,4 @@
-ConceptNet 5.5 has a REST API at [api.conceptnet.io](http://api.conceptnet.io) where you can get data from ConceptNet in JSON-LD format. This is the easiest way to start using ConceptNet.
+ConceptNet 5.6 has a REST API at [api.conceptnet.io](http://api.conceptnet.io) where you can get data from ConceptNet in JSON-LD format. This is the easiest way to start using ConceptNet.
 
 The API is read-only, so you interact with all of these URLs by retrieving them with the HTTP GET command -- you can do this in your Web browser or in your preferred programming language.
 
