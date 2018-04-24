@@ -1,3 +1,13 @@
+## ConceptNet 5.6.2 (April 2018)
+
+- Fixed deprecated uses of `DataFrame.loc` with missing keys in `conceptnet5.vectors`. This fixes warnings that certain steps of the build process will soon raise KeyErrors.
+- Fixed a server error when querying the API for terms related to the empty string.
+- Sped up the `cn5-vectors evaluate` command.
+- Added the SimLex evaluation to `cn5-vectors evaluate`.
+- The main ConceptNet package is now responsible for constructing API responses (but not serving them): the module `conceptnet_web.responses` has been renamed to `conceptnet5.api`. This fixes a circular dependency that appeared when testing `conceptnet5` and `conceptnet_web`.
+
+There is no version 5.6.1; that version number was eaten by a PyPI bug.
+
 ## ConceptNet 5.6 (April 2018)
 
 Data changes:
