@@ -106,7 +106,16 @@ Start the build by running:
 
 ### Testing
 
-After building ConceptNet you can test the results of the build process by running:
+After building ConceptNet you can (optionally) test the results of the build process.  To do so you 
+first need to install a few dependencies by running:
+
+    pip install nose
+    pip install PyLD
+    cd web
+    pip install -e .
+    cd ..
+
+Then you can run the test suite by:
 
     ./test.sh
 
