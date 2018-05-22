@@ -1,3 +1,9 @@
+## ConceptNet 5.6.3 (May 2018)
+
+- Replaced the `pg8000` dependency with `psycopg2-binary`, fixing a denial-of-service vulnerability where a malformed request could make the Web server's database connection stop working.
+
+There are some pending updates to the build process, but we haven't yet updated the data to use them, in the interest of getting the above fix deployed quickly and maintaining the availability of ConceptNet.
+
 ## ConceptNet 5.6.2 (April 2018)
 
 - Fixed deprecated uses of `DataFrame.loc` with missing keys in `conceptnet5.vectors`. This fixes warnings that certain steps of the build process will soon raise KeyErrors.
