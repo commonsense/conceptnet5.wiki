@@ -111,10 +111,19 @@ Unlike the typical corporate knowledge base, ConceptNet has remained true to its
 
 ### How does ConceptNet compare to the Microsoft Concept Graph?
 
-The Microsoft Concept Graph is an odd variation on the proprietary knowledge base: they actually let you download some of the data, but under terms of use that imply you can't do anything with it. It's for "academic use only", with "no derivative works" allowed, which makes me wonder what one is supposed to do with it academically.
-
 The Microsoft Concept Graph is a taxonomy of English nouns, connected with the "IsA" relation, with some automatic word sense disambiguation. Its data comes from machine reading of a Web search index. It resembles an automatically-generated version of OpenCyc.
 
+The Microsoft Concept Graph is proprietary. They actually let you download some of the data, but the only text I can find that resembles terms of use implies that you can't do anything with it. It's for "academic use only", with "no derivative works" allowed, which makes me wonder what one is supposed to do with it academically.
+
+### How does ConceptNet compare to BabelNet?
+
+BabelNet is very similar in structure to ConceptNet, but very different in openness.
+
+BabelNet uses many of the same knowledge sources as ConceptNet. It lacks the Open Mind Common Sense and Games with a Purpose data, which provide ConceptNet with a wide range of noisy but effective relational knowledge. It does, on the other hand, have a representation of WordNet-style word senses that ConceptNet doesn't have.
+
+As of 2018, BabelNet is proprietary and not available to the public. You may find this surprising given how they've touted their openness in the past, and given that it's built on Creative Commons Share-Alike resources, but check their site. You won't find a download link.
+
+They allow you to submit an application to use it for research purposes only, if you meet the requirements of having academic credentials and a current academic affiliation.
 
 ### How does ConceptNet compare to DBPedia?
 
@@ -134,7 +143,7 @@ Right now we use our own Wiktionary parser, which covers fewer Wiktionary sites 
 
 Cyc is an ontology built on a predicate logic representation called CycL. CycL can enable very precise reasoning in a way that machine learning over ConceptNet doesn't. However, Cyc is intolerant of errors, and adding information to Cyc is a difficult task.
 
-OpenCyc provides a hierarchy of types of things, with English names, some of which are automatically generated. It seems to be intended as a preview of the full Cyc system, which is not open.
+OpenCyc provides a hierarchy of types of things, with English names, some of which are automatically generated. It seems to be intended as a preview of the full Cyc system, which is not open (and also no longer exists).
 
 ConceptNet includes a subset of OpenCyc, consisting of the _IsA_ statements that can be reasonably represented in natural language.
 
