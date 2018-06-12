@@ -102,18 +102,10 @@ ConceptNet is linked open data, and that makes it fundamentally a different thin
 
 Google's Knowledge Graph is a brand name on top of the structured knowledge that it takes to run the Google search engine, Google Assistant, and probably other applications. It provides those sidebars of facts you get when you search for things on Google, and it provides answers to questions that you ask the Google Assistant. It seems to focus largely on things you can buy and things you can look up on Wikipedia. (In ConceptNet, we focus more on the general meanings of all words, whether they be nouns, verbs, adjectives, or adverbs, and less on named entities.)
 
-I assume it's a very well-designed knowledge representation for a search engine. And there is only one search engine that it can power.
-
-Google makes press releases about how they're advancing the state of knowledge representation, but fundamentally, the Google Knowledge Graph advances the ability to interact with Google products on Google's terms.
+I assume it's a very well-designed knowledge representation for a search engine. And there is only one search engine that it can power. Fundamentally, the Google Knowledge Graph supports the ability to interact with Google products on Google's terms.
 
 Unlike the typical corporate knowledge base, ConceptNet has remained true to its crowdsourcing roots. While it's a project developed at Luminoso, it is open for anyone to use under a Creative Commons license. This is the fair thing to do, given how much of it depends on public contributions and linked data, but it's also part of Luminoso's ideals. When we let you see and use our state-of-the-art knowledge representation first-hand, it promotes understanding of why Luminoso's products are a better approach to NLP.
 
-
-### How does ConceptNet compare to the Microsoft Concept Graph?
-
-The Microsoft Concept Graph is a taxonomy of English nouns, connected with the "IsA" relation, with some automatic word sense disambiguation. Its data comes from machine reading of a Web search index. It resembles an automatically-generated version of OpenCyc.
-
-The Microsoft Concept Graph is proprietary. They actually let you download some of the data, but the only text I can find that resembles terms of use implies that you can't do anything with it. It's for "academic use only", with "no derivative works" allowed, which makes me wonder what one is supposed to do with it academically.
 
 ### How does ConceptNet compare to BabelNet?
 
@@ -141,11 +133,18 @@ Right now we use our own Wiktionary parser, which covers fewer Wiktionary sites 
 
 ### How does ConceptNet compare to (Open)Cyc?
 
-Cyc is an ontology built on a predicate logic representation called CycL. CycL can enable very precise reasoning in a way that machine learning over ConceptNet doesn't. However, Cyc is intolerant of errors, and adding information to Cyc is a difficult task.
+Cyc was an ontology built on a predicate logic representation called CycL. CycL enabled very precise reasoning in a way that machine learning over ConceptNet doesn't. However, Cyc was intolerant of errors, and adding information to Cyc was a difficult task that kept Cycorp occupied for over 30 years.
 
-OpenCyc provides a hierarchy of types of things, with English names, some of which are automatically generated. It seems to be intended as a preview of the full Cyc system, which is not open (and also no longer exists).
+OpenCyc provides a hierarchy of types of things, with English names, some of which are automatically generated. It seems to be intended as a preview of the full Cyc system, a proprietary system that was shut down in 2017.
 
 ConceptNet includes a subset of OpenCyc, consisting of the _IsA_ statements that can be reasonably represented in natural language.
+
+### How does ConceptNet compare to the Microsoft Concept Graph?
+
+The Microsoft Concept Graph is a proprietary taxonomy of English nouns, connected with the "IsA" relation, with some automatic word sense disambiguation. Its data comes from machine reading of a Web search index. It resembles an automatically-generated version of OpenCyc, and is derived from an earlier project named Probase.
+
+The Microsoft Concept Graph was shut down in 2018.
+
 
 ## Knowledge representation
 
