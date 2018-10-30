@@ -257,6 +257,23 @@ To see what the original OMCS dev team said about ferrets: [/query?node=/c/en/fe
 
 To see assertions about cats (猫) that are entirely in Japanese: [/query?node=/c/ja/猫&other=/c/ja](http://api.conceptnet.io/query?node=/c/ja/%E7%8C%AB&other=/c/ja)
 
+Here's an example in Python of using the API to get all external Linked Data items that are connected to the ConceptNet term "apple":
+
+```python
+>>> import requests
+>>> response = requests.get('http://api.conceptnet.io/query?start=/c/en/apple&rel=/r/ExternalURL&limit=1000')
+>>> obj = response.json()
+>>> [edge['end']['@id'] for edge in obj['edges']]
+['http://dbpedia.org/resource/Apple',
+ 'http://wikidata.dbpedia.org/resource/Q89',
+ 'http://sw.opencyc.org/2012/05/10/concept/en/Apple',
+ 'http://wordnet-rdf.princeton.edu/wn31/107755101-n',
+ 'http://wordnet-rdf.princeton.edu/wn31/112654755-n',
+ 'http://en.wiktionary.org/wiki/apple',
+ 'http://en.wiktionary.org/wiki/Apple',
+ 'http://fr.wiktionary.org/wiki/apple']
+```
+
 ## Looking up related terms
 
 This API endpoint uses word embeddings built from ConceptNet and other inputs to find related terms. The embeddings are a version of [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch), with a reduced vocabulary that makes it more reasonable to load on the server.
