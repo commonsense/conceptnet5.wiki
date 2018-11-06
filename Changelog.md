@@ -1,3 +1,7 @@
+## ConceptNet 5.6.4 (November 2018)
+
+- Added an API for directly looking up the relatedness between two terms. For example: http://api.conceptnet.io/relatedness?node1=/c/en/apple&node2=/c/en/orange
+
 ## ConceptNet 5.6.3 (May 2018)
 
 - Replaced the `pg8000` dependency with `psycopg2-binary`, fixing a denial-of-service vulnerability where a malformed request could make the Web server's database connection stop working.
