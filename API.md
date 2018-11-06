@@ -311,19 +311,17 @@ To see terms related to "tea kettle": [/related/c/en/tea_kettle](http://api.conc
 
 By default, this will return results in any of the 10 [[core languages|Languages]] of ConceptNet. You can filter it for a specific language using the `filter` parameter, which specifies a URI that results must match. Thus, the closest English terms to "tea kettle" can be found at [/related/c/en/tea_kettle?filter=/c/en](http://api.conceptnet.io/related/c/en/tea_kettle?filter=/c/en).
 
-Similarly, if you just want to see how related "tea kettle" is to "coffee pot", you can filter for that single result: [/related/c/en/tea_kettle?filter=/c/en/coffee_pot](http://api.conceptnet.io/related/c/en/tea_kettle?filter=/c/en/coffee_pot).
+### Relatedness of a particular pair of terms
+
+The `/relatedness` API is like `/related`, but instead of ranking the top related terms to your query, it returns the relatedness value for a particular pair of terms.
+
+Example: [/relatedness?node1=/c/en/tea_kettle&node2=/c/en/coffee_pot](http://api.conceptnet.io/relatedness?node1=/c/en/tea_kettle&node2=/c/en/coffee_pot)
 
 ```json
 {
-  "@id": "/c/en/tea_kettle",
-  "related": [
-    {
-      "@id": "/c/en/coffee_pot",
-      "weight": 0.477
-    }
-  ]
-}
-```
+  "@id": "/relatedness?node1=/c/en/tea_kettle&node2=/c/en/coffee_pot",
+  "value": 0.543
+}```
 
 ## Local Python API
 
