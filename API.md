@@ -321,7 +321,8 @@ Example: [/relatedness?node1=/c/en/tea_kettle&node2=/c/en/coffee_pot](http://api
 {
   "@id": "/relatedness?node1=/c/en/tea_kettle&node2=/c/en/coffee_pot",
   "value": 0.543
-}```
+}
+```
 
 ## Local Python API
 
