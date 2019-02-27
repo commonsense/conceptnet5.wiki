@@ -1,7 +1,13 @@
 ## ConceptNet 5.7 (February 2019)
 
+Data changes:
+
 - Added new Japanese crowdsourced knowledge, collected by Naoki Otani, with Kyoto University & Yahoo Research Japan
 - Updated external data sources such as Wiktionary and CLDR
+
+Code changes:
+
+- Revised the DB query that's used when you filter results by language. This should avoid some slow queries that were impacting ConceptNet's availability.
 
 ## ConceptNet 5.6.4 (November 2018)
 
