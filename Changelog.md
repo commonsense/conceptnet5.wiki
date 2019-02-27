@@ -1,3 +1,8 @@
+## ConceptNet 5.7 (February 2019)
+
+- Added new Japanese crowdsourced knowledge, collected by Naoki Otani, with Kyoto University & Yahoo Research Japan
+- Updated external data sources such as Wiktionary and CLDR
+
 ## ConceptNet 5.6.4 (November 2018)
 
 - Added an API for directly looking up the relatedness between two terms. For example: http://api.conceptnet.io/relatedness?node1=/c/en/apple&node2=/c/en/orange
