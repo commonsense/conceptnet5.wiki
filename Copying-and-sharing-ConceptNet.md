@@ -11,8 +11,7 @@ Note that there are two clauses to this license, **attribution** and **share-ali
 
 If you use ConceptNet 5 in research, cite this paper:
 
-    Robert Speer and Catherine Havasi. "Representing General Relational Knowledge
-    in ConceptNet 5." LREC 2012.
+    Robyn Speer, Joshua Chin, and Catherine Havasi. 2017. "ConceptNet 5.5: An Open Multilingual Graph of General Knowledge." In proceedings of AAAI 31.
 
 To give credit to ConceptNet in software that uses it, put this text in a user-visible place:
 
@@ -45,6 +44,8 @@ ConceptNet has been developed by:
   - Tilburg University
   - Nihon Unisys Labs
   - Dentsu Inc.
+  - Kyoto University
+  - Yahoo Research Japan
 
 * Luminoso Technologies, Inc.
 
@@ -67,10 +68,10 @@ order of appearance:
 * Catherine Havasi
 * Hugo Liu
 * Hyemin Chung
-* Rob Speer
+* Robyn Speer
 * Ken Arnold
 * Yen-Ling Kuo
-
+* Naoki Otani
 
 ## Licenses for included resources
 
