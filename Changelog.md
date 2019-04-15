@@ -7,7 +7,7 @@ Data changes:
 
 Code changes:
 
-- We retain fine-grained information about word senses, when it's available, that we were previously truncating to just a part of speech.
+- We retain fine-grained information about word senses, when it's available, that we were previously truncating to just a part of speech. This shows up as a ConceptNet URI such as `/c/en/cat/n/wn/animal` for the WordNet sense of "cat" that is an animal.
 - The Web interface and the `"sense_label"` key in the API show a human-readable name for different word senses when it is available, such as "cat (n, animal)".
 - Revised how DB queries work to use PostgreSQL's `jsonb_path_ops` index. This simplifies the query logic and should allow us to avoid some unacceptably slow queries that the old system created.
 
