@@ -1,4 +1,4 @@
-## ConceptNet 5.7 (February 2019)
+## ConceptNet 5.7 (April 2019)
 
 Data changes:
 
@@ -7,7 +7,11 @@ Data changes:
 
 Code changes:
 
-- Revised the DB query that's used when you filter results by language. This should avoid some slow queries that were impacting ConceptNet's availability.
+- We retain fine-grained information about word senses, when it's available, that we were previously truncating to just a part of speech.
+- The Web interface and the `"sense_label"` key in the API show a human-readable name for different word senses when it is available, such as "cat (n, animal)".
+- Revised how DB queries work to use PostgreSQL's `jsonb_path_ops` index. This simplifies the query logic and should allow us to avoid some unacceptably slow queries that the old system created.
+
+This release replaces an attempted release of ConceptNet 5.7 in February 2019, which had performance problems with its queries.
 
 ## ConceptNet 5.6.4 (November 2018)
 
