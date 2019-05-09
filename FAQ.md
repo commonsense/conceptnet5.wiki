@@ -150,7 +150,7 @@ The Microsoft Concept Graph was shut down in 2018.
 
 ### How many statements (edges) are there in ConceptNet?
 
-Approximately 28 million.
+Approximately 34 million.
 
 ### Does ConceptNet use logical predicates?
 
