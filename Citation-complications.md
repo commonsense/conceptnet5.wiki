@@ -1,0 +1,60 @@
+I'm Robyn Speer. If you see a citation of a different R. Speer related to ConceptNet, that other name is my "deadname" -- that is, a former name that I don't use for any purposes and don't want to propagate, because it doesn't fit my gender identity.
+
+For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, please always cite me as Robyn Speer.
+
+I know that I can't change every paper that's ever cited me and every piece of paper my old name was printed on, so there will always be some erroneous references to me out there. I am, however, working to ensure that all new references to me use my correct name.
+
+Citing me by my deadname is always a bibliographic error. Some of these errors can be fixed.
+
+## Fixing incorrect citations in various situations
+
+If I've pointed you to this page, it may be because I've seen a preprint of your paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case unless you fix it. I need you to fix it, and I hope this page will give you some information about how.
+
+### Situation: I put a preprint on arXiV with the wrong information
+
+This is very easy to fix. arXiV lets you correct a paper, no questions asked. Just change your references and upload a new version.
+
+### Situation: I've already submitted the camera-ready copy
+
+This is still a fine time to catch the mistake and fix it, especially because it's not indexed by Google Scholar yet.
+
+Contact the editor you submitted your paper to, and let them know about the situation. Include your corrected camera-ready copy to help them out. You can link them to this page.
+
+### Situation: This was for a conference and its proceedings have already been printed
+
+That's okay, nobody reads print proceedings. I would still like you to contact the editor with an amended version.
+
+Many NLP conferences are published in the ACL Anthology, which has an [issue tracker](https://github.com/acl-org/acl-anthology/issues) for its electronic proceedings. They _do_ accept corrections to papers they've already published. I'm working on finding a similar process with other publishers, such as AAAI Press and the ACM Digital Library, both of whom have let me know they're working on it.
+
+### Situation: My paper and its references are already literally printed in a published book
+
+Well, that sucks. That's what the one recent publication I can't change is like, also. I wish that I or your editor had noticed sooner.
+
+If this is a book chapter, you probably have a version that you send to people informally, and you can correct that version, at least.
+
+### Situation: I've let my editor know about the change and they say it should be published as a separate "corrigendum"
+
+This isn't sufficient. This is an inadvertent consequence of some overly-cautious policies, and it doesn't help at all in allowing researchers to be trans.
+
+ACL and ACM originally tried to address the issue using their existing correction process, but thankfully there were advocates within their teams who identified what a non-solution this was and kept pressing for a real solution. You should, too.
+
+### Situation: My editor refuses to make the change
+
+Put them in contact with me. You've done enough, and I don't need you to fight the entire fight for me.
+
+## Why does this matter so much?
+
+Your name is what people call you, and changing it was an important step in finding my identity, as it is for many trans people. If you call me by my old name, you're spreading misinformation about me that would attempt to turn me back into a person I'm not.
+
+To change my name academically, it's not even enough for me to let people know my name has changed -- I also need to convince thoroughly unaccountable systems like Google Scholar. At the moment, Scholar is spreading my deadname and (as an unfortunate consequence of some heuristic) _hiding_ citations of me under my new name, even if you search for the exact string "Robyn Speer". There is nobody at Google who intends to fix this. The only thing I can do is to try to change the algorithm's belief, by giving it lots of evidence over a long period of time that it has indexed me incorrectly.
+
+But in the end, this isn't just about Google Scholar. No matter what kind of system it's going into, misinformation about my name harms me. It undoes my progress, and worse.
+
+Transphobes use deadnaming as a weapon -- a personalized slur for each person they hate, with plausible deniability built in -- and I'm sure you're not one of those, but you wouldn't want to give them cover and comfort. Not even accidentally.
+
+
+## When did the change occur?
+
+I came out in an academic context around October 2018, and since then I've done what I can to make the information about my new name available. This date has no relevance to citations, however. All citations of me, no matter when I wrote the paper, should use the name Robyn Speer.
+
+It's a misunderstanding to say that I "became" Robyn Speer when I came out. The respectful assumption you should make is that I have been a woman named Robyn for my whole life, regardless of whether anyone knew. The details of my life are more complex than that, but that's not for you to make guesses about in your bibliography.
