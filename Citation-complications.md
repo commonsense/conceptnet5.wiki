@@ -46,9 +46,9 @@ ACL and ACM originally tried to address the issue using their existing correctio
 
 Put them in contact with me. You've done enough, and I don't need you to fight the entire fight for me.
 
-## I found a bibliographic style guide that says to cite women who change their names with "née [previous name]" in the citation. Should I do this?
+### Situation: The bibliographic style guide says to cite women who change their names with "née [previous name]" in the citation
 
-No. That would be harmful, and it's not necessary. This is not the situation that style guide was written for.
+Don't do this. That would be harmful, and it's not necessary. This is not the situation that style guide was written for.
 
 ## Why does this matter so much?
 
