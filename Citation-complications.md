@@ -46,6 +46,10 @@ ACL and ACM originally tried to address the issue using their existing correctio
 
 Put them in contact with me. You've done enough, and I don't need you to fight the entire fight for me.
 
+## I found a bibliographic style guide that says to cite women who change their names with "née [previous name]" in the citation. Should I do this?
+
+No. That would be harmful, and it's not necessary. This is not the situation that style guide was written for.
+
 ## Why does this matter so much?
 
 Your name is what people call you, and changing it was an important step in finding my identity, as it is for many trans people. If you call me by my old name, you're spreading misinformation about me that would attempt to turn me back into a person I'm not.
@@ -55,10 +59,6 @@ To change my name academically, it's not even enough for me to let people know m
 But in the end, this isn't just about Google Scholar. No matter what kind of system it's going into, misinformation about my name harms me. It undoes my progress, and worse.
 
 Transphobes use deadnaming as a weapon -- a personalized slur for each person they hate, with plausible deniability built in -- and I'm sure you're not one of those, but you wouldn't want to give them cover and comfort. Not even accidentally. Deadnaming is wrong, and if you believe an academic or bureaucratic process requires you to deadname someone, the process is wrong.
-
-### I found a bibliographic style guide that says to cite women who change their names with "née [previous name]" in the citation. Should I do this?
-
-No. That would be harmful, and it's not necessary. This is not the situation that style guide was written for.
 
 ## When did the change occur?
 
