@@ -1,5 +1,7 @@
 I'm Robyn Speer. If you see a citation of a different R. Speer related to ConceptNet, that other name is my "deadname" -- that is, a former name that I don't use for any purposes and don't want to propagate, because it doesn't fit my gender identity.
 
+See [Citing ConceptNet](https://github.com/commonsense/conceptnet5/wiki/FAQ#citing-conceptnet) for my recommendation on what citation to use for ConceptNet, if you need one.
+
 For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, please always cite me as Robyn Speer.
 
 I know that I can't change every paper that's ever cited me and every piece of paper my old name was printed on, so there will always be some erroneous references to me out there. I am, however, working to ensure that all new references to me use my correct name.
