@@ -2,15 +2,13 @@ I'm Robyn Speer. If you see a citation of a different R. Speer related to Concep
 
 See [Citing ConceptNet](https://github.com/commonsense/conceptnet5/wiki/FAQ#citing-conceptnet) for my recommendation on what citation to use for ConceptNet, if you need one.
 
-For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, please always cite me as Robyn Speer.
+For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, or even if you're citing a paper I haven't been able to formally change, please always cite me as Robyn Speer. The citation won't quite match the paper you're seeing, but it's the paper that's wrong.
 
 I know that I can't change every paper that's ever cited me and every piece of paper my old name was printed on, so there will always be some erroneous references to me out there. I am, however, working to ensure that all new references to me use my correct name.
 
-Citing me by my deadname is always a bibliographic error. Some of these errors can be fixed.
-
 ## Fixing incorrect citations in various situations
 
-If I've pointed you to this page, it may be because I've seen a preprint of your paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case unless you fix it. I need you to fix it, and I hope this page will give you some information about how.
+If I've pointed you to this page, it may be because I've seen a preprint of your paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case if you continue propagating my old name. I need you to fix it, and I hope this page will give you some information about how.
 
 ### Situation: I put a preprint on arXiV with the wrong information
 
@@ -26,13 +24,17 @@ Contact the editor you submitted your paper to, and let them know about the situ
 
 That's okay, nobody reads print proceedings. I would still like you to contact the editor with an amended version.
 
-Many NLP conferences are published in the ACL Anthology, which has an [issue tracker](https://github.com/acl-org/acl-anthology/issues) for its electronic proceedings. They _do_ accept corrections to papers they've already published. I'm working on finding a similar process with other publishers, such as AAAI Press and the ACM Digital Library, both of whom have let me know they're working on it.
+Many NLP conferences are published in the ACL Anthology, which has an [issue tracker](https://github.com/acl-org/acl-anthology/issues) for its electronic proceedings. They _do_ accept corrections to papers they've already published, and in this case they will make the corrected version be the canonical version that the DOI resolves to.
+
+I'm working on finding a similar process with other publishers, such as AAAI Press and the ACM Digital Library, both of whom have let me know they're working on it.
 
 ### Situation: My paper and its references are already literally printed in a published book
 
 Well, that sucks. That's what the one recent publication I can't change is like, also. I wish that I or your editor had noticed sooner.
 
 If this is a book chapter, you probably have a version that you send to people informally, and you can correct that version, at least.
+
+If this is a book that will be updated with new editions, please make sure my correct name gets into the next edition.
 
 ### Situation: I've let my editor know about the change and they say it should be published as a separate "corrigendum"
 
@@ -52,11 +54,14 @@ To change my name academically, it's not even enough for me to let people know m
 
 But in the end, this isn't just about Google Scholar. No matter what kind of system it's going into, misinformation about my name harms me. It undoes my progress, and worse.
 
-Transphobes use deadnaming as a weapon -- a personalized slur for each person they hate, with plausible deniability built in -- and I'm sure you're not one of those, but you wouldn't want to give them cover and comfort. Not even accidentally.
+Transphobes use deadnaming as a weapon -- a personalized slur for each person they hate, with plausible deniability built in -- and I'm sure you're not one of those, but you wouldn't want to give them cover and comfort. Not even accidentally. Deadnaming is wrong, and if you believe an academic or bureaucratic process requires you to deadname someone, the process is wrong.
 
+### I found a bibliographic style guide that says to cite women who change their names with "née [previous name]" in the citation. Should I do this?
+
+No. That would be harmful, and it's not necessary. This is not the situation that style guide was written for.
 
 ## When did the change occur?
 
 I came out in an academic context around October 2018, and since then I've done what I can to make the information about my new name available. This date has no relevance to citations, however. All citations of me, no matter when I wrote the paper, should use the name Robyn Speer.
 
-It's a misunderstanding to say that I "became" Robyn Speer when I came out. The respectful assumption you should make is that I have been a woman named Robyn for my whole life, regardless of whether anyone knew. The details of my life are more complex than that, but that's not for you to make guesses about in your bibliography.
+It's a misunderstanding to suppose that I "became" Robyn Speer when I came out. The respectful assumption you should make is that I have been a woman named Robyn for my whole life, regardless of whether anyone knew. The details of my life are more complex than that, but that's not for you to make guesses about via your bibliography.
