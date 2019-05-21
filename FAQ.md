@@ -26,6 +26,77 @@ When used together with some extra code in `conceptnet5.vectors`, ConceptNet Num
 
 [numberbatch]: https://github.com/commonsense/conceptnet-numberbatch
 
+
+## Citing ConceptNet
+
+### Which paper should I cite?
+
+The paper we recommend citing when you're using recent versions of ConceptNet is:
+
+> Robyn Speer, Joshua Chin, and Catherine Havasi. 2017. "[ConceptNet 5.5: An Open Multilingual Graph of General Knowledge](https://arxiv.org/abs/1612.03975)." In proceedings of AAAI 31.
+
+It's okay to cite this paper for versions later than 5.5. We don't get to publish a new paper for every version.
+
+The BibTeX information is:
+
+```
+@paper{speer2017conceptnet,
+    author = {Robyn Speer and Joshua Chin and Catherine Havasi},
+    title = {ConceptNet 5.5: An Open Multilingual Graph of General Knowledge},
+    conference = {AAAI Conference on Artificial Intelligence},
+    year = {2017},
+    pages = {4444--4451},
+    keywords = {ConceptNet; knowledge graph; word embeddings},
+    url = {http://aaai.org/ocs/index.php/AAAI/AAAI17/paper/view/14972}
+}
+```
+
+If you want to cite a more general, older overview:
+
+> Robyn Speer and Catherine Havasi, 2012. [Representing General Relational Knowledge in ConceptNet 5](https://www.aclweb.org/anthology/papers/L/L12/L12-1639/). In _LREC_ (pp. 3679-3686).
+
+ConceptNet has changed a lot over its existence. If you cite a paper by Hugo Liu (one of the original creators of ConceptNet), realize that the citation only applies to the design of ConceptNet from 2005 and earlier.
+
+
+### I'm seeing citations of ConceptNet that cite a different R. Speer -- why should I not use those?
+
+I'm Robyn Speer. The other name is my "deadname", a former name that I don't use for any purposes and don't want to propagate, because it doesn't fit my gender identity.
+
+For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my new name on them. No matter whether you're seeing the amended version, please always cite me as Robyn Speer.
+
+See [[Citation complications]] for further details on this, including what to do if you've accidentally created a new citation of my deadname.
+
+## Building on ConceptNet
+
+### Can I release a project that uses ConceptNet as part of it?
+
+Yes! This is allowed by the Creative Commons Attribution-ShareAlike license, which has two conditions. Here's what they approximately mean for ConceptNet:
+
+- **Attribution**: Visibly give credit to ConceptNet and its creators
+- **ShareAlike**: If you add data to ConceptNet, modify its data, or combine its data into a larger database, the resulting dataset must have the same license terms as ConceptNet.
+
+To give proper attribution to ConceptNet's data, we suggest this text:
+
+> This work includes data from ConceptNet 5, which was compiled by the Commonsense Computing Initiative. ConceptNet 5 is freely available under the Creative Commons Attribution-ShareAlike license (CC BY SA 4.0) from http://conceptnet.io. The included data was created by contributors to Commonsense Computing projects, contributors to Wikimedia projects, Games with a Purpose, Princeton University's WordNet, DBPedia, OpenCyc, and Umbel.
+
+In particular, you **may not** add restrictions on how data built on ConceptNet is used, such as "research purposes only" or "non-commercial".
+
+### I need to use ConceptNet together with a "research purposes only" resource. I really am just using it for research purposes. What do I do?
+
+You can't change ConceptNet's license, not even for the sake of research. I can't change it either, even if I wanted to, because I've agreed to the same license from Wikimedia. But I wouldn't want to change it. The Attribution-ShareAlike license makes sure that ConceptNet remains open data.
+
+Some options you have are:
+
+- Try to get a more permissive license from the creators of the other resource
+- Find a different resource
+- Put either ConceptNet or the other resource in a separate component, whose data is distributed separately
+
+### But I want to make something for ordinary people, not corporations! Why do I have to allow commercial use?
+
+ConceptNet would not exist without commercial use.
+
+Large corporations will get all the data they want anyway. When you put restrictions on data, you don't do anything to large corporations, you only harm people without connections. "Research use only" or "academic use only" is a particularly insidious form of elitism.
+
 ## Using the API
 
 ### How do I get started using the ConceptNet API?
