@@ -48,7 +48,7 @@ Put them in contact with me. You've done enough, and I don't need you to fight t
 
 ### Situation: The bibliographic style guide says to cite women who change their names with "née [previous name]" in the citation
 
-Don't do this. That would be harmful, and it's not necessary. This is not the situation that style guide was written for.
+Don't do this for me. That would be harmful, and it's not necessary. This is not the situation that style guide was written for.
 
 ## Why does this matter so much?
 
