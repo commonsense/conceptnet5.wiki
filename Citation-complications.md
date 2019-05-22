@@ -2,7 +2,7 @@ I'm Robyn Speer. If you see a citation of a different R. Speer related to Concep
 
 See [Citing ConceptNet](https://github.com/commonsense/conceptnet5/wiki/FAQ#citing-conceptnet) for my recommendation on what citation to use for ConceptNet, if you need one.
 
-For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, or even if you're citing a paper I haven't been able to formally change, please always cite me as Robyn Speer. The citation won't quite match the paper you're seeing, but it's the paper that's wrong.
+For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, or even if you're citing a paper I haven't been able to formally change, please always cite me as Robyn Speer. If the citation doesn't match the paper you're seeing, it's because the citation is right and the paper is wrong.
 
 I know that I can't change every paper that's ever cited me and every piece of paper my old name was printed on, and I'm not trying to do that. There will always be some erroneous references to me out there. I am, however, working to ensure that all new references to me (starting in 2019) use my correct name.
 
