@@ -6,9 +6,13 @@ For me to continue in research as a trans woman, I need to be able to choose my 
 
 I know that I can't change every paper that's ever cited me and every piece of paper my old name was printed on, and I'm not trying to do that. There will always be some erroneous references to me out there. I am, however, working to ensure that all new references to me (starting in 2019) use my correct name.
 
-## Fixing incorrect citations in various situations
+## Fixing incorrect citations
 
-If I've pointed you to this page, it may be because I've seen a preprint of your paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case if you continue propagating my old name. I need you to fix it, and I hope this page will give you some information about how.
+If I've pointed you to this page, it may be because I've seen a preprint of your paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case if you continue propagating my old name.
+
+You're a researcher too, so: imagine if "negative citations" were a thing. Imagine if someone could cite you in a way that _harms_ your work, making you less visible and less included in the research community. This is what citing a trans person by their deadname does. You would do everything you can to avoid negative citations of you, right?
+
+I understand that it's unintentional. I need you to fix it, and I hope this page will give you some information about how to do this in various situations.
 
 ### Situation: I put a preprint on arXiV with the wrong information
 
