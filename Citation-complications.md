@@ -10,8 +10,6 @@ I know that I can't change every paper that's ever cited me and every piece of p
 
 If I've pointed you to this page, it may be because I've seen a preprint of your paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case if you continue propagating my old name.
 
-You're a researcher too, so: imagine if "negative citations" were a thing. Imagine if someone could cite you in a way that _harms_ your work, making you less visible and less included in the research community. This is what citing a trans person by their deadname does. You would do everything you can to avoid negative citations of you, right?
-
 I understand that it's unintentional. I need you to fix it, and I hope this page will give you some information about how to do this in various situations.
 
 ### Situation: I put a preprint on arXiV with the wrong information
@@ -63,6 +61,8 @@ To change my name academically, it's not even enough for me to let people know m
 But in the end, this isn't just about Google Scholar. No matter what kind of system it's going into, misinformation about my name harms me. It undoes my progress, and worse.
 
 Transphobes use deadnaming as a weapon -- a personalized slur for each person they hate, with plausible deniability built in -- and I'm sure you're not one of those, but you wouldn't want to give them cover and comfort. Not even accidentally. Deadnaming is wrong, and if you believe an academic or bureaucratic process requires you to deadname someone, the process is wrong.
+
+Imagine if "negative citations" were a thing. Imagine if someone could cite you in a way that _harms_ your work, making you less visible and less included in the research community. This is what citing a trans person by their deadname does. You would do everything you can to avoid negative citations of you, right?
 
 ## When did the change occur?
 
