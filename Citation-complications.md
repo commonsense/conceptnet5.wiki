@@ -54,6 +54,8 @@ Don't do this for me. That would be harmful, and it's not necessary. This is not
 
 ## Why does this matter so much?
 
+Imagine if "negative citations" were a thing. Imagine if someone could cite you in a way that _harms_ your work, making you less visible and less included in the research community. You'd avoid research communities that use negative citations, right? But when you cite a trans person by their deadname, it really does have the effect of a negative citation.
+
 Your name is what people call you, and changing it was an important step in finding my identity, as it is for many trans people. If you call me by my old name, you're spreading misinformation about me that would attempt to turn me back into a person I'm not.
 
 To change my name academically, it's not even enough for me to let people know my name has changed -- I also need to convince thoroughly unaccountable systems like Google Scholar. At the moment, Scholar is spreading my deadname and (as an unfortunate consequence of some heuristic) _hiding_ citations of me under my new name, even if you search for the exact string "Robyn Speer". There is nobody at Google who intends to fix this. The only thing I can do is to try to change the algorithm's belief, by giving it lots of evidence over a long period of time that it has indexed me incorrectly.
@@ -61,8 +63,6 @@ To change my name academically, it's not even enough for me to let people know m
 But in the end, this isn't just about Google Scholar. No matter what kind of system it's going into, misinformation about my name harms me. It undoes my progress, and worse.
 
 Transphobes use deadnaming as a weapon -- a personalized slur for each person they hate, with plausible deniability built in -- and I'm sure you're not one of those, but you wouldn't want to give them cover and comfort. Not even accidentally. Deadnaming is wrong, and if you believe an academic or bureaucratic process requires you to deadname someone, the process is wrong.
-
-Imagine if "negative citations" were a thing. Imagine if someone could cite you in a way that _harms_ your work, making you less visible and less included in the research community. This is what citing a trans person by their deadname does. You would do everything you can to avoid negative citations of you, right?
 
 ## When did the change occur?
 
