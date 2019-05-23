@@ -8,7 +8,7 @@ I know that I can't change every paper that's ever cited me and every piece of p
 
 ## Fixing incorrect citations
 
-If I've pointed you to this page, it may be because I've seen a preprint of your paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case if you continue propagating my old name.
+If I've pointed you to this page, it may be because I've seen your new paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case if you continue propagating my old name.
 
 I understand that it's unintentional. I need you to fix it, and I hope this page will give you some information about how to do this in various situations.
 
