@@ -1,6 +1,6 @@
 I'm Robyn Speer. If you see a citation of a different R. Speer related to ConceptNet, that other name is my "deadname" -- that is, a former name that I don't use for any purposes and don't want to propagate, because it doesn't fit my gender identity.
 
-See [Citing ConceptNet](https://github.com/commonsense/conceptnet5/wiki/FAQ#citing-conceptnet) for my recommendation on what citation to use for ConceptNet, if you need one.
+See [Citing ConceptNet](https://github.com/commonsense/conceptnet5/wiki/FAQ#citing-conceptnet) for my recommendation on what citation to use for ConceptNet.
 
 For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, or even if you're citing a paper I haven't been able to formally change, please always cite me as Robyn Speer. If the citation doesn't match the paper you're seeing, it's because the citation is right and the paper is wrong.
 
@@ -50,7 +50,7 @@ Put them in contact with me. You've done enough, and I don't need you to fight t
 
 ### Situation: The bibliographic style guide says to cite women who change their names with "née [previous name]" in the citation
 
-Don't do this for me. That would be harmful, and it's not necessary. This is not the situation that style guide was written for.
+Don't do this for me. That would be harmful, and it's not necessary. This isn't the situation that style guide was written for.
 
 ## Why does this matter so much?
 
