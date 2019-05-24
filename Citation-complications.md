@@ -24,7 +24,7 @@ Contact the editor you submitted your paper to, and let them know about the situ
 
 ### Situation: This was for a conference and its proceedings have already been printed
 
-That's okay, nobody reads print proceedings. I would still like you to contact the editor with an amended version.
+That's okay, nobody reads print proceedings. I would like you to contact the editor with an amended version that can go into the electronic proceedings.
 
 Many NLP conferences are published in the ACL Anthology, which has an [issue tracker](https://github.com/acl-org/acl-anthology/issues) for its electronic proceedings. They _do_ accept corrections to papers they've already published, and in this case they will make the corrected version be the canonical version that the DOI resolves to.
 
