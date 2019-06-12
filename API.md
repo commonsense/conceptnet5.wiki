@@ -339,3 +339,9 @@ If you have the ConceptNet code and data installed on your computer, you can als
 ## Version info
 
 In ConceptNet 5.5, we refactored the API to follow JSON-LD format and to make it obvious what the URI of every term is. ConceptNet 5.1 through 5.4 used a slightly different API, whose historical documentation you can find [here](https://github.com/commonsense/conceptnet5/wiki/API/2349f2bbd1d7fb726b3bbdc14cbeb18f0a40ef18).
+
+## Rate limits
+
+You can make 3600 requests per hour to the ConceptNet API, with bursts of 120 requests per minute allowed. The `/related` and `/relatedness` endpoints count as two requests when you call them.
+
+This means you should design your usage of the API to average less than 1 request per second.
