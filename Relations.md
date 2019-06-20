@@ -4,12 +4,11 @@ In ConceptNet 5, we define a set of relations that can apply to text in any lang
 
 The set of possible relations is chosen to capture common, informative patterns from our various data sources. It may expand in future minor versions of ConceptNet 5.
 
-This table lists the relations that currently exist in ConceptNet 5:
+This table lists the 34 relations that currently exist in ConceptNet 5:
 
 | Relation URI | Description | Examples
 | ------------ | ----------- | --------
 | /r/RelatedTo | The most general relation. There is some positive relationship between A and B, but ConceptNet can't determine what that relationship is based on the data. This was called "ConceptuallyRelatedTo" in ConceptNet 2 through 4. Symmetric. | learn ↔ erudition
-| /r/ExternalURL | Points to a URL outside of ConceptNet, where further Linked Data about this term can be found. Similar to RDF's `seeAlso` relation. | knowledge → http://dbpedia.org/page/Knowledge
 | /r/FormOf | A is an inflected form of B; B is the root word of A. | slept → sleep
 | /r/IsA | A is a subtype or a specific instance of B; every A is a B. This can include specific instances; the distinction between subtypes and instances is often blurry in language. This is the *hyponym* relation in WordNet. | car → vehicle; Chicago → city
 | /r/PartOf | A is a part of B. This is the *part meronym* relation in WordNet. | gearshift → car
@@ -33,22 +32,22 @@ This table lists the relations that currently exist in ConceptNet 5:
 | /r/DerivedFrom | A is a word or phrase that appears within B and contributes to B's meaning. | pocketbook → book
 | /r/SymbolOf | A symbolically represents B. | red → fervor
 | /r/DefinedAs | A and B overlap considerably in meaning, and B is a more explanatory version of A. | peace → absence of war
-| /r/Entails | If A is happening, B is also happening. (This may be merged with HasPrerequisite in a later version.) | run → move
 | /r/MannerOf | A is a specific way to do B. Similar to "IsA", but for verbs. | auction → sale
 | /r/LocatedNear | A and B are typically found near each other. Symmetric. | chair ↔ table
 | /r/HasContext | A is a word used in the context of B, which could be a topic area, technical field, or regional dialect. | astern → ship; arvo → Australia
-| /r/dbpedia/... | Some relations have been provisionally imported from DBPedia, and don't correspond to any of the existing relations. For now, these are in the `/r/dbpedia/...` namespace, such as `/r/dbpedia/genre`. The DBPedia relations represented this way are `genre`, `influencedBy`, `knownFor`, `occupation`, `language`, `field`, `product`, `capital`, and `leader`.
 | /r/SimilarTo | A is similar to B. Symmetric. | mixer ↔ food processor
 | /r/EtymologicallyRelatedTo | A and B have a common origin. Symmetric. | folkmusiikki ↔ folk music
 | /r/EtymologicallyDerivedFrom | A is derived from B. | dejta → date
 | /r/CausesDesire| A makes someone want B. | having no food → go to a store
 | /r/MadeOf | A is made of B. | bottle → plastic
 | /r/ReceivesAction | B can be done to A. | button → push
-| /r/InstanceOf | A is an example of B. | meringue → dessert
+| /r/ExternalURL | Instead of relating to ConceptNet nodes, this pseudo-relation points to a URL outside of ConceptNet, where further Linked Data about this term can be found. Similar to RDF's `seeAlso` relation. | knowledge → http://dbpedia.org/page/Knowledge
 
+### Deprecated relations
 
-### Negative relations
+Some relations still occur in the database, but are there only because we haven't sorted their data into the more appropriate relations they should be under, or decided to finally remove it.
 
-Relations can be prefixed with "Not" to express a negative assertion, such as `/r/NotIsA` `/c/en/mammal` `/c/en/plant`. The negative relations that we have data for are NotDesires, NotUsedFor, NotCapableOf, and NotHasProperty.
-
-### 
+- `/r/dbpedia/*` relations represent abandoned attempts to expand the knowledge we get from DBPedia.
+- `/r/InstanceOf` expresses "A is an example of B", but because natural language rarely distinguishes this from "A is a type of B", it should be merged with `/r/IsA`.
+- `/r/Entails` says that "if A is happening, B is also happening". Instances of Entails should either become MannerOf or HasPrerequisite.
+- Some sources collected negative assertions about relations that do not hold, such as (`/r/NotIsA`, `/c/en/mammal`, `/c/en/plant`). These are expressed as negative versions of those relations. The negative relations that we have data for are NotDesires, NotUsedFor, NotCapableOf, and NotHasProperty.
