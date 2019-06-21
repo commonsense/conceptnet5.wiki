@@ -28,6 +28,4 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 
 If you have a bug report or feature request for ConceptNet, please post it on our [GitHub issues page](https://github.com/commonsense/conceptnet5/issues).
 
-To get help using ConceptNet, and to get announcements of upgrades and API downtime, you should join the [conceptnet-users mailing list](https://groups.google.com/forum/#!forum/conceptnet-users).
-
-ConceptNet has a chat room on Gitter: https://gitter.im/commonsense/conceptnet5
+To get help using ConceptNet, we recommend visiting our chat room on Gitter: https://gitter.im/commonsense/conceptnet5
