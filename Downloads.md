@@ -1,6 +1,6 @@
 ## Assertions
 
-You can download a pre-built list of all the edges (assertions) in ConceptNet 5.6 in this [gzipped, tab-separated text file](https://s3.amazonaws.com/conceptnet/downloads/2018/edges/conceptnet-assertions-5.6.0.csv.gz).
+You can download a pre-built list of all the edges (assertions) in ConceptNet 5.7 in this [gzipped, tab-separated text file](https://s3.amazonaws.com/conceptnet/downloads/2019/edges/conceptnet-assertions-5.7.0.csv.gz).
 
 As an example, here's the first line in the file (an Abkhaz word and its antonym):
 
@@ -17,7 +17,8 @@ The five fields of each line are:
 * A JSON structure of additional information about the edge, such as its weight
 
 ### Versions
-* [Current version: 5.6.0](https://s3.amazonaws.com/conceptnet/downloads/2018/edges/conceptnet-assertions-5.6.0.csv.gz)
+* [Current version: 5.7.0](https://s3.amazonaws.com/conceptnet/downloads/2019/edges/conceptnet-assertions-5.7.0.csv.gz)
+* [5.6.0](https://s3.amazonaws.com/conceptnet/downloads/2018/edges/conceptnet-assertions-5.6.0.csv.gz)
 * [Version 5.5.5](https://s3.amazonaws.com/conceptnet/downloads/2017/edges/conceptnet-assertions-5.5.5.csv.gz)
 * [Version 5.5.0](https://s3.amazonaws.com/conceptnet/precomputed-data/2016/assertions/conceptnet-assertions-5.5.0.csv.gz)
 
