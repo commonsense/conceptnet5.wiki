@@ -68,8 +68,6 @@ Transphobes use deadnaming as a weapon -- a personalized slur for each person th
 
 I came out in an academic context around October 2018, and since then I've done what I can to make the information about my new name available. This date has no relevance to citations, however. All citations of me, no matter when I wrote the paper, should use the name Robyn Speer.
 
-It's a misunderstanding to suppose that I "became" Robyn Speer when I came out. The respectful assumption you should make is that I have been a woman named Robyn for my whole life, regardless of whether anyone knew. The details of my life are more complex than that, but that's not for you to make guesses about via your bibliography.
-
 ## Thanks
 
 I'm glad that you've read this page, and I hope together we can make academic publishing a more welcoming place for trans authors.
