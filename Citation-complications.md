@@ -2,13 +2,15 @@ I'm Robyn Speer. If you see a citation of a different R. Speer related to Concep
 
 See [Citing ConceptNet](https://github.com/commonsense/conceptnet5/wiki/FAQ#citing-conceptnet) for my recommendation on what citation to use for ConceptNet.
 
-For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, or even if you're citing a paper I haven't been able to formally change, please always cite me as Robyn Speer. If the citation doesn't match the paper you're seeing, it's because the citation is right and the paper is wrong.
+This [excellent blog post by Jonah Coman](https://medium.com/@MxComan/trans-citation-practices-a-quick-and-dirty-guideline-9f4168117115) is a great overview of the context of citing trans academics.
+
+For me to continue in research as a trans woman, I need to be able to choose my name and keep my publication history. I've amended many of my recent papers to have my name on them. No matter whether you're seeing the amended version, or even if you're citing a paper I haven't been able to formally change, please always cite me as Robyn Speer. Never cite the other name. If the citation doesn't match the paper you're seeing, it's because the citation is right and the paper is wrong.
 
 I know that I can't change every paper that's ever cited me and every piece of paper my old name was printed on, and I'm not trying to do that. There will always be some erroneous references to me out there. I am, however, working to ensure that all new references to me (starting in 2019) use my correct name.
 
 ## Fixing incorrect citations
 
-If I've pointed you to this page, it may be because I've seen your new paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there. But that's going to remain the case if you continue propagating my old name.
+If I've pointed you to this page, it may be because I've seen your new paper and it cites me by the wrong name. In this situation, I want you to understand: I'm not angry at you just for having old information, and I'm deeply sorry for the inconvenience. I truly appreciate that you cited me, and I understand that lots of wrong information about my name is still out there, such as in other people's references. But that's going to remain the case if you continue propagating my old name.
 
 I understand that it's unintentional. I need you to fix it, and I hope this page will give you some information about how to do this in various situations.
 
@@ -28,7 +30,9 @@ That's okay, nobody reads print proceedings. I would like you to contact the edi
 
 Many NLP conferences are published in the ACL Anthology, which has an [issue tracker](https://github.com/acl-org/acl-anthology/issues) for its electronic proceedings. They _do_ accept corrections to papers they've already published, and in this case they will make the corrected version be the canonical version that the DOI resolves to.
 
-I'm working on finding a similar process with other publishers, such as AAAI Press and the ACM Digital Library, both of whom have let me know they're working on it.
+I've found that the ACM Digital Library also allows corrections like this, if you make a specific request and link to this page. Currently, you may have to exchange multiple e-mails to reach someone who is able to make the correction. ACM has let me know of a broader discussion they are having on how to defend trans authors from deadnaming.
+
+I'm working on finding a similar process with other publishers, such as AAAI Press.
 
 ### Situation: My paper and its references are already literally printed in a published book
 
@@ -51,6 +55,14 @@ Put them in contact with me. You've done enough, and I don't need you to fight t
 ### Situation: The bibliographic style guide says to cite women who change their names with "née [previous name]" in the citation
 
 Don't do this for me. That would be harmful, and it's not necessary. This isn't the situation that style guide was written for.
+
+### Situation: I am required to cite trans authors according to the APA citation style
+
+The APA style for trans authors is awful, and you must disobey it.
+
+This citation style appears to have been formulated based on a latent distrust of trans people, and clearly involved no input from trans authors (as of August 2019). It seems to punish authors for changing their name, and bizarrely, it punishes the ones who keep the same initials the hardest.
+
+Instead of following the APA style, cite me the way you would cite a cisgender (non-trans) woman who had been named Robyn Speer her entire life.
 
 ## Why does this matter so much?
 
