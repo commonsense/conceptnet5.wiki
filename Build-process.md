@@ -106,21 +106,19 @@ Start the build by running:
 
 ### Testing
 
-After building ConceptNet you can (optionally) test the results of the build process.  To do so you 
-first need to install a few dependencies by running:
+You can test that the ConceptNet code and build process work as expected by running the test suite using _pytest_. The actual database doesn't necessarily have to be built, because the tests run a small example build as part of their setup.
 
-    pip install nose
-    pip install PyLD
-    cd web
-    pip install -e .
-    cd ..
+First install the test dependencies:
 
-Then you can run the test suite by:
+    pip install pytest PyLD
 
-    ./test.sh
+Then you can run the test suite:
 
-Don't worry if you see a few warnings (like FutureWarning and UserWarning) during the tests; those are 
-expected.  If the last line of output from the tests is "Success" then all is well.
+    pytest
+
+If you have built the full ConceptNet database, you can add tests that are usually skipped that test that the database is working correctly:
+
+    pytest --fulldb
 
 ### What you get
 Here are some useful outputs of the build process:
