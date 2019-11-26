@@ -71,6 +71,10 @@ order of appearance:
 * Robyn Speer
 * Ken Arnold
 * Yen-Ling Kuo
+* Joshua Chin
+* Joanna Lowry-Duda
+* Robert Beaudoin
+* Vanya Cohen
 * Naoki Otani
 
 ## Licenses for included resources
