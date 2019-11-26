@@ -74,8 +74,8 @@ order of appearance:
 * Joshua Chin
 * Joanna Lowry-Duda
 * Robert Beaudoin
-* Vanya Cohen
 * Naoki Otani
+* Vanya Cohen
 
 ## Licenses for included resources
 
