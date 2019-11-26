@@ -30,7 +30,7 @@ That's okay, nobody reads print proceedings. I would like you to contact the edi
 
 Many NLP conferences are published in the ACL Anthology, which has an [issue tracker](https://github.com/acl-org/acl-anthology/issues) for its electronic proceedings. They _do_ accept corrections to papers they've already published, and in this case they will make the corrected version be the canonical version that the DOI resolves to.
 
-I've found that the ACM Digital Library also allows corrections like this, if you make a specific request and link to this page. Currently, you may have to exchange multiple e-mails to reach someone who is able to make the correction. ACM has let me know of a broader discussion they are having on how to defend trans authors from deadnaming.
+The ACM Digital Library also allows corrections like this. As of November 21, 2019, ACM has passed the "ACM Publications Policy on Author Name Changes", which explicitly allows authors to change their names, including retroactive changes to match their gender identity. If your editor can't make the change happen, try making a request to publication-policies@hq.acm.org and citing that policy.
 
 I'm working on finding a similar process with other publishers, such as AAAI Press.
 
