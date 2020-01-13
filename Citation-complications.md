@@ -24,15 +24,17 @@ This is still a fine time to catch the mistake and fix it, especially because it
 
 Contact the editor you submitted your paper to, and let them know about the situation. Include your corrected camera-ready copy to help them out. You can link them to this page.
 
+If the publication you're submitting to is published by ACM, mention that you'd like to correct your citation so that it satisfies the [ACM Policy on Author Name Changes](https://www.acm.org/publications/policies/author-name-changes). My name is a case of "Updated Identity" and your work is a "citing work" under that policy.
+
 ### Situation: This was for a conference and its proceedings have already been printed
 
 That's okay, nobody reads print proceedings. I would like you to contact the editor with an amended version that can go into the electronic proceedings.
 
+Publications in the ACM Digital Library can be amended under the [ACM Policy on Author Name Changes](https://www.acm.org/publications/policies/author-name-changes). If your editor doesn't make the change happen, try making a request to publication-policies@hq.acm.org and citing that policy.
+
 Many NLP conferences are published in the ACL Anthology, which has an [issue tracker](https://github.com/acl-org/acl-anthology/issues) for its electronic proceedings. They _do_ accept corrections to papers they've already published, and in this case they will make the corrected version be the canonical version that the DOI resolves to.
 
-The ACM Digital Library also allows corrections like this. As of November 21, 2019, ACM has passed the "ACM Publications Policy on Author Name Changes", which explicitly allows authors to change their names, including retroactive changes to match their gender identity. If your editor can't make the change happen, try making a request to publication-policies@hq.acm.org and citing that policy.
-
-I'm working on finding a similar process with other publishers, such as AAAI Press.
+I'm working on finding a similar process with other publishers, such as AAAI Press (which has sometimes agreed to one-off changes) and IEEE (which, so far, refuses to cooperate with anyone's name change).
 
 ### Situation: My paper and its references are already literally printed in a published book
 
@@ -44,7 +46,7 @@ If this is a book that will be updated with new editions, please make sure my co
 
 ### Situation: I've let my editor know about the change and they say it should be published as a separate "corrigendum"
 
-This isn't sufficient. This is an inadvertent consequence of some overly-cautious policies, and it doesn't help at all in allowing researchers to be trans.
+This isn't sufficient. This is an inadvertent consequence of some overly-cautious policies, and it doesn't help at all in allowing researchers to be trans. Name changes are not corrections to the scientific content of the paper.
 
 ACL and ACM originally tried to address the issue using their existing correction process, but thankfully there were advocates within their teams who identified what a non-solution this was and kept pressing for a real solution. You should, too.
 
