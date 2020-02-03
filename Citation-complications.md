@@ -26,15 +26,16 @@ Contact the editor you submitted your paper to, and let them know about the situ
 
 If the publication you're submitting to is published by ACM, mention that you'd like to correct your citation so that it satisfies the [ACM Policy on Author Name Changes](https://www.acm.org/publications/policies/author-name-changes). My name is a case of "Updated Identity" and your work is a "citing work" under that policy.
 
+
 ### Situation: This was for a conference and its proceedings have already been printed
 
 That's okay, nobody reads print proceedings. I would like you to contact the editor with an amended version that can go into the electronic proceedings.
 
 Publications in the ACM Digital Library can be amended under the [ACM Policy on Author Name Changes](https://www.acm.org/publications/policies/author-name-changes). If your editor doesn't make the change happen, try making a request to publication-policies@hq.acm.org and citing that policy.
 
-Many NLP conferences are published in the ACL Anthology, which has an [issue tracker](https://github.com/acl-org/acl-anthology/issues) for its electronic proceedings. They _do_ accept corrections to papers they've already published, and in this case they will make the corrected version be the canonical version that the DOI resolves to.
+Many NLP conferences are published in the ACL Anthology, which has a process for submitting [revisions](https://www.aclweb.org/anthology/info/corrections/) to papers -- new versions of papers that stand alone and don't change the scientific content. You can use the revision process to correct my name, as some authors including myself already have. They will make the corrected version be the canonical version that the DOI resolves to.
 
-I'm working on finding a similar process with other publishers, such as AAAI Press (which has sometimes agreed to one-off changes) and IEEE (which, so far, refuses to cooperate with anyone's name change).
+I'm working on finding a similar process with other publishers, such as AAAI Press (which has sometimes agreed to one-off changes).
 
 ### Situation: My paper and its references are already literally printed in a published book
 
@@ -44,27 +45,27 @@ If this is a book chapter, you probably have a version that you send to people i
 
 If this is a book that will be updated with new editions, please make sure my correct name gets into the next edition.
 
-### Situation: I've let my editor know about the change and they say it should be published as a separate "corrigendum"
+### Situation: I've let my editor know about the change and they say it should be published as a separate "corrigendum" or "erratum"
 
 This isn't sufficient. This is an inadvertent consequence of some overly-cautious policies, and it doesn't help at all in allowing researchers to be trans. Name changes are not corrections to the scientific content of the paper.
 
-ACL and ACM originally tried to address the issue using their existing correction process, but thankfully there were advocates within their teams who identified what a non-solution this was and kept pressing for a real solution. You should, too.
+ACL and ACM originally tried to address the issue using their existing errata process, but thankfully there were advocates within their teams who identified what a non-solution this was and kept pressing for a real solution. You should, too.
+
+### Situation: I published my paper with IEEE
+
+IEEE's policies do not support name changes. The only way we can proceed is clear: we have to get IEEE to change its policies.
+
+This means I need you on my side in a battle in which we're outmatched. I'll need you to pressure your editor and everyone we can reach up the chain of command to make the change. I'll need you to call them out when they refuse. Remember that it's not your fault alone: your editor's responsibility in this process was to catch the error before publishing it in a place where it's supposedly immutable.
+
+If this whole process sounds exhausting to you, I agree. A lesson to learn for the future is: never publish with IEEE.
 
 ### Situation: My editor refuses to make the change
 
-Put them in contact with me. You've done enough, and I don't need you to fight the entire fight for me.
+If it's not IEEE, then probably the best thing to do would be for you to put your editor in contact with me. I recognize that you at least tried. Some editors have come around after talking to me directly.
 
 ### Situation: The bibliographic style guide says to cite women who change their names with "née [previous name]" in the citation
 
 Don't do this for me. That would be harmful, and it's not necessary. This isn't the situation that style guide was written for.
-
-### Situation: I am required to cite trans authors according to the APA citation style
-
-The APA style for trans authors is awful, and you must disobey it.
-
-This citation style appears to have been formulated based on a latent distrust of trans people, and clearly involved no input from trans authors (as of August 2019). It seems to punish authors for changing their name, and bizarrely, it punishes the ones who keep the same initials the hardest.
-
-Instead of following the APA style, cite me the way you would cite a cisgender (non-trans) woman who had been named Robyn Speer her entire life.
 
 ## Why does this matter so much?
 
