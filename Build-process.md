@@ -1,58 +1,21 @@
 Setting up a complete installation of ConceptNet requires some Python code, some associated technology such as PostgreSQL, and various dependencies. This guide attempts to walk you through how to set it up.
 
-## The easy way (Puppet)
+This is **no longer our recommended way** to run ConceptNet. We would rather automate the dependencies, instead of having to describe all the steps here. The [conceptnet-deployment][] repository describes how to set up ConceptNet using either Packer or Puppet, which will take care of almost all of these steps for you.
 
-We can automate a lot of this setup with the use of Puppet, a tool for managing the global configuration of computers and getting them into a consistent state.
-
-Because of the way Puppet works, we **do not recommend running it on a computer you use for anything else**. It will change all kinds of system configuration files. It will turn your general-purpose computer into a ConceptNet-running computer.
-
-We recommend running it on a fresh virtual machine that hasn't been used for anything else. If these instructions don't work out for you, you should be able to delete the machine, and lose nothing of value except for your time.
-
-You should have:
-
-* A virtual machine running Ubuntu 16.04 Xenial, ideally freshly deployed
-* 240 GB of disk space
-* 30 GB of RAM
-* The time and bandwidth to download 24 GB of raw data
-* Git
-
-We use Puppet 3, despite that it's outdated, because (a) it's an official Ubuntu package and (b) the current version of Puppet doesn't seem to support the use case of configuring the single machine it's running on. Puppet documentation makes an analogy to "pets vs. cattle", and suggests that Puppet is designed for managing fleets of machines like cattle. This is fine for them. However, ConceptNet machines are pets. You don't need a herd of them. You are probably not going to need more than one.
-
-To set up your virtual machine using Puppet, first get our repository of Puppet configuration:
-
-```sh
-git clone https://github.com/commonsense/conceptnet-puppet
-```
-
-Then follow its setup instructions, which will install Puppet 3 and use it to configure the system to run the ConceptNet build:
-
-```sh
-cd conceptnet-puppet
-sudo sh puppet-setup.sh
-sudo sh puppet-apply.sh
-```
-
-Become the newly-created `conceptnet` user and change your directory to the ConceptNet repository:
-
-```
-sudo su conceptnet
-cd ~/conceptnet5
-```
-
-Congratulations! Now that you've used our automated setup, you get to skip most of the rest of the directions. Scroll all the way down to "Running the build".
+[conceptnet-deployment]: https://github.com/commonsense/conceptnet-deployment
 
 
-## The hard way (bring your own computer system)
+## Okay but I still want to do this the hard way
 
 If you are running this on an existing computer, you will need:
 
 * A Unix system with command-line tools like `sort` and `grep`
-* Python 3.5 or later, with development headers (`python3-dev`)
+* Python 3.7 or later, with development headers (`python3-dev`)
 * A Python environment where you can install packages without `sudo` (for example, using virtualenv)
-* PostgreSQL 9.5 or later (including 10), and the ability to create databases
+* PostgreSQL 10 or later, and the ability to create databases
   * Set up PostgreSQL's permissions so that you can run "createdb conceptnet5" as your current user, without sudo.
 * Git
-* 240 GB of free disk space
+* 300 GB of free disk space
 * At least 30 GB of available RAM
 * The time and bandwidth to download 24 GB of raw data
 * The `numpy` and `scipy` libraries
@@ -76,11 +39,11 @@ If you are installing a version of ConceptNet 5 prior to 5.5.5, such as to repro
 
 ### Setting up PostgreSQL
 
-Install PostgreSQL 9.5 or later. This command, for example, will install PostgreSQL 10 on Ubuntu:
+Install PostgreSQL 10 or later. This command, for example, will install PostgreSQL 10 on Ubuntu:
 
     sudo apt install postgresql-10
 
-You'll need to configure PostgreSQL's permissions so that you can create and write to a database as your current user. The details of this are outside the scope of this tutorial. See [How to install and use PostgreSQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04).
+You'll need to configure PostgreSQL's permissions so that you can create and write to a database as your current user. The details of this are outside the scope of this tutorial. See [How to install and use PostgreSQL on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04), though this article is dated.
 
 Your PostgreSQL user account has to be able to access the database by connecting to a local address, not just using the "Unix domain socket" that the `psql` command uses. You'll either need to set a password on your PostgreSQL account and store that in the `CONCEPTNET_DB_PASSWORD` environment variable, or follow [a guide such as this one](https://gist.github.com/p1nox/4953113) to not require a password when connecting locally.
 
@@ -157,4 +120,4 @@ You can serve the API by running it as a Python script. You have to be in the `w
 python conceptnet_web/api.py
 ```
 
-This will run the API inside Flask's simple Web server. The Puppet version of the setup actually sets up a more efficient web server, using Nginx and uWSGI. You could configure these yourself, but we don't recommend it. You'd be better off getting a VM and running our Puppet process on it.
+This will run the API inside Flask's simple Web server. The Puppet version of the setup actually sets up a more efficient web server, using Nginx and uWSGI. You could configure these yourself, but at this point you're probably better off using [conceptnet-deployment].
