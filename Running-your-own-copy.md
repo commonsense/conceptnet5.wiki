@@ -12,7 +12,7 @@ It's also possible to run ConceptNet on a computer that's not owned by Amazon, o
 ![The upper right portion of the AWS console, showing the region selector](https://i.imgur.com/Lq1f71Q.png)
 
 * Click "Launch Instance".
-* Choose "Community AMIs", search for "conceptnet", and select "ConceptNet 5.8.1".
+* Choose "Community AMIs", search for "conceptnet", and select "ConceptNet 5.8.1" (ami-0f0c8ef6acb420f69).
 * Choose a machine type to launch.
   * You can run the API on a `t3a.medium` or `t2.medium` or similar (currently less than 4 cents per hour).
   * We run the real server on an `m4.large` so that it has the capacity to respond to a reasonable number of API requests.
