@@ -9,6 +9,7 @@ You can browse what ConceptNet knows at http://conceptnet.io.
 * [[FAQ]]
 * [[Changelog]]
 * [[Web API|API]] - A quick way to get started with ConceptNet 5, this REST API lets you query the knowledge about any node in ConceptNet, and even make some inferences about which nodes are related.
+* [[Citation complications]] - how to cite ConceptNet, and what to do if you already did it wrong
 
 ### Running your own copy
 
